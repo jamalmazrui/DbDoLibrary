@@ -1,0 +1,22 @@
+; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
+; Written by publishLibrary 2026-11-30. Each url is a GitHub release asset checked after it was published.
+format=1
+app=DbDo
+
+[WCAG]
+title=WCAG in a database
+kind=knowledge base
+offer=recommended
+ship=yes
+summary=The latest WCAG standard with its W3C supporting documents, searchable by full text
+version=2026.11.29.3
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.11.29.3/WCAG.zip
+size=1619844
+sha256=c73360d911b6612bc826676565294c2ee93351b9fb5875130239c257e261db71
+dbSize=6647808
+dbSha256=c8cf844108f87db170ebe64f43c35eb51c40497d5208c8f2004458a25aa9e284
+license=W3C Document License (2023)
+licenseUrl=https://www.w3.org/copyright/document-license-2023/
+source=W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository
+sourceUrl=https://github.com/w3c/wcag
+notice=Includes material copied from Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation 12 December 2024 (https://www.w3.org/TR/WCAG22/), and from its Understanding, Techniques and ACT rule documents. Copyright 2020-2024 World Wide Web Consortium (W3C). Used under the W3C Document License: https://www.w3.org/copyright/document-license-2023/
