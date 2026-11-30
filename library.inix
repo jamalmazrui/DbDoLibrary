@@ -4,10 +4,10 @@ format=1
 app=DbDo
 
 [AccessICT]
-title=Access ICT
+title=AccessICT
 kind=knowledge base
-offer=extra
-summary=Free guidance on accessible information and communication technology, searchable by full text
+offer=recommended
+summary=Over 300 free guides, checklists and standards on accessible technology, searched by full text.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.11.29.1/AccessICT.zip
 size=38261667
@@ -19,11 +19,10 @@ source=Jamal Mazrui's Access ICT collection
 sourceUrl=https://github.com/JamalMazrui/AccessICT
 
 [BlindCreations]
-title=Blind Creations
+title=BlindCreations
 kind=knowledge base
 offer=recommended
-ship=yes
-summary=Apps, books, creators and presenters from the blind community
+summary=About a hundred apps, a hundred books and the creators behind them, made by or for blind people.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.11.29.1/BlindCreations.zip
 size=149902
@@ -35,11 +34,10 @@ licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
 [BlindSkills]
-title=Blind Skills
+title=BlindSkills
 kind=knowledge base
 offer=recommended
-ship=yes
-summary=Accessibility skills for AI agents, gathered from public GitHub repositories
+summary=84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.11.29.1/BlindSkills.zip
 size=36177
@@ -51,11 +49,11 @@ licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Skills directory
 
 [BookTrail]
-title=Book Trail
+title=BookTrail
 kind=trail
 offer=recommended
 ship=yes
-summary=A starting point for cataloging your own books
+summary=Your own book catalog of what you have read, are reading and mean to read.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookTrail-2026.11.29.1/BookTrail.zip
 size=15271
@@ -66,11 +64,10 @@ license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
 
 [chinook]
-title=Chinook
+title=chinook
 kind=sample
 offer=extra
-ship=yes
-summary=A well-known sample database of a music store, for learning SQL
+summary=The sample music store database that many SQL tutorials use, for practicing queries.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/chinook-2026.11.29.1/chinook.zip
 size=26727
@@ -81,11 +78,10 @@ license=A widely shared sample database, included under Jamal Mazrui's standing 
 source=The Chinook sample database
 
 [ContactTrail]
-title=Contact Trail
+title=ContactTrail
 kind=trail
-offer=recommended
-ship=yes
-summary=A starting point for keeping your contacts
+offer=extra
+summary=Your own address book of people and groups; JobTrail already keeps the contacts of a job search.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/ContactTrail-2026.11.29.1/ContactTrail.zip
 size=18443
@@ -96,10 +92,10 @@ license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
 
 [DescribedFilms]
-title=Described Films
+title=DescribedFilms
 kind=knowledge base
-offer=extra
-summary=Films with audio description
+offer=recommended
+summary=About 10,000 English movies with audio description and the services that carry them.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/DescribedFilms-2026.11.29.1/DescribedFilms.zip
 size=2055827
@@ -111,10 +107,10 @@ source=The Audio Description Project of the American Council of the Blind
 sourceUrl=https://adp.acb.org
 
 [DisabilityEmployment]
-title=Disability Employment
+title=DisabilityEmployment
 kind=knowledge base
-offer=extra
-summary=Publications on disability and employment, searchable by full text
+offer=recommended
+summary=Over 450 publications on the employment of people with disabilities, searched by full text.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.11.29.1/DisabilityEmployment.zip
 size=9875824
@@ -125,11 +121,11 @@ license=Public documents from government agencies and nonprofits, shared for the
 source=Jamal Mazrui's Disability Employment collection
 
 [JobTrail]
-title=Job Trail
+title=JobTrail
 kind=trail
 offer=recommended
 ship=yes
-summary=A starting point for tracking a job search
+summary=Your own job search tracker for applications, contacts and the work search record.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.11.29.1/JobTrail.zip
 size=54513
@@ -140,11 +136,11 @@ license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
 
 [MusicTrail]
-title=Music Trail
+title=MusicTrail
 kind=trail
 offer=recommended
 ship=yes
-summary=A starting point for exploring and keeping music
+summary=100 great albums of ten genres and the musicians who made them.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.11.29.1/MusicTrail.zip
 size=76755
@@ -155,11 +151,10 @@ license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
 
 [northwind]
-title=Northwind
+title=northwind
 kind=sample
 offer=extra
-ship=yes
-summary=A well-known sample database of a trading company, for learning SQL
+summary=The sample trading company database that many SQL tutorials use, for practicing queries.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/northwind-2026.11.29.1/northwind.zip
 size=23847
@@ -170,11 +165,11 @@ license=A widely shared sample database, included under Jamal Mazrui's standing 
 source=Microsoft's Northwind sample database
 
 [RadioTrail]
-title=Radio Trail
+title=RadioTrail
 kind=trail
 offer=recommended
 ship=yes
-summary=Radio stations to find and tune in
+summary=About 50,000 internet radio stations to find by name, place or genre and play.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.11.29.1/RadioTrail.zip
 size=19173902
@@ -186,11 +181,10 @@ source=Radio Browser
 sourceUrl=https://www.radio-browser.info/
 
 [RecipeTrail]
-title=Recipe Trail
+title=RecipeTrail
 kind=trail
-offer=recommended
-ship=yes
-summary=A starting point for keeping recipes
+offer=extra
+summary=Your own recipe box, with a shopping list made from the recipes you mark.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.11.29.1/RecipeTrail.zip
 size=21212
@@ -201,11 +195,11 @@ license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
 
 [TalkingBookTopics]
-title=Talking Book Topics
+title=TalkingBookTopics
 kind=knowledge base
 offer=recommended
 ship=yes
-summary=Talking books the National Library Service announced since 1997, searchable by full text
+summary=Some sixty thousand talking books the National Library Service announced since 1997, searched by full text.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TalkingBookTopics-2026.11.29.1/TalkingBookTopics.zip
 size=41878570
@@ -216,11 +210,10 @@ license=Public domain (a U.S. government work of the National Library Service)
 source=Talking Book Topics, National Library Service for the Blind and Print Disabled
 
 [TechTraining]
-title=Tech Training
+title=TechTraining
 kind=knowledge base
 offer=recommended
-ship=yes
-summary=Free audio and video tech and accessibility presentations
+summary=About 1,170 free audio and video presentations on technology and accessibility, ready to play.
 version=2026.11.29.1
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.11.29.1/TechTraining.zip
 size=259989
@@ -232,11 +225,11 @@ licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Tech Training directory
 
 [WCAG]
-title=WCAG in a database
+title=WCAG
 kind=knowledge base
 offer=recommended
 ship=yes
-summary=The latest WCAG standard with its W3C supporting documents, searchable by full text
+summary=WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text.
 version=2026.11.29.3
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.11.29.3/WCAG.zip
 size=1619844
