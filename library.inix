@@ -3,6 +3,234 @@
 format=1
 app=DbDo
 
+[AccessICT]
+title=Access ICT
+kind=knowledge base
+offer=extra
+summary=Free guidance on accessible information and communication technology, searchable by full text
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.11.29.1/AccessICT.zip
+size=38261667
+sha256=e502c41416a73b6c3b5ec8601fec46bbe47f7b4b1c6b59bb0c064d933f738cc9
+dbSize=115572736
+dbSha256=c80926e442f5a97b9bff3de27d5cc5a353eb172086f83d0e5d514132228c52ca
+license=Public guidance from government agencies and nonprofits, shared for their educational purposes
+source=Jamal Mazrui's Access ICT collection
+sourceUrl=https://github.com/JamalMazrui/AccessICT
+
+[BlindCreations]
+title=Blind Creations
+kind=knowledge base
+offer=recommended
+ship=yes
+summary=Apps, books, creators and presenters from the blind community
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.11.29.1/BlindCreations.zip
+size=149902
+sha256=e4ba6bd03e49eb399af32b0774aa1a19b6508125f319c19caaf7054bc45bc330
+dbSize=614400
+dbSha256=719c6a3e5d84f7781d8ba3c2fb1417419620e12d5080d3f2b7f49bf030474b8e
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
+
+[BlindSkills]
+title=Blind Skills
+kind=knowledge base
+offer=recommended
+ship=yes
+summary=Accessibility skills for AI agents, gathered from public GitHub repositories
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.11.29.1/BlindSkills.zip
+size=36177
+sha256=95b6986c37bbd8ea2a5d760612801dfa023b39fe82031e86c110e61f517207a6
+dbSize=192512
+dbSha256=a98acc8ca2513516cdd8ccc1ce761e05e3e251b8a9a0589e2299fde609c94578
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Jamal Mazrui's Blind Skills directory
+
+[BookTrail]
+title=Book Trail
+kind=trail
+offer=recommended
+ship=yes
+summary=A starting point for cataloging your own books
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookTrail-2026.11.29.1/BookTrail.zip
+size=15271
+sha256=541b7a61bbbc741413c41290b8e710a50c2407d5b5365627f0a5f8cfe05d9514
+dbSize=98304
+dbSha256=dc9d94da5e17a645aa075248a8f46c6f3c003339f7660b08f61434b9954db6b1
+license=MIT License (DbDo)
+source=DbDo, by Jamal Mazrui
+
+[chinook]
+title=Chinook
+kind=sample
+offer=extra
+ship=yes
+summary=A well-known sample database of a music store, for learning SQL
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/chinook-2026.11.29.1/chinook.zip
+size=26727
+sha256=a1a81e19b1a8509de74e1f4b70b29f7f58ac97fc71fbf975a08abfcc3f9f8636
+dbSize=225280
+dbSha256=5501e2351991bf0b1f0a6eb95a0e7bee23fd1382ca8bc1c3b2f1119f81b3312b
+license=A widely shared sample database, included under Jamal Mazrui's standing authorization
+source=The Chinook sample database
+
+[ContactTrail]
+title=Contact Trail
+kind=trail
+offer=recommended
+ship=yes
+summary=A starting point for keeping your contacts
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/ContactTrail-2026.11.29.1/ContactTrail.zip
+size=18443
+sha256=d4a292de3900480dca5760677ff9371a47c326a9e83dff3b05804417d00050b0
+dbSize=110592
+dbSha256=01a3e5655a176779a17854c874fed1500baef1174fcc4406f19b39d3fd2e4758
+license=MIT License (DbDo)
+source=DbDo, by Jamal Mazrui
+
+[DescribedFilms]
+title=Described Films
+kind=knowledge base
+offer=extra
+summary=Films with audio description
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/DescribedFilms-2026.11.29.1/DescribedFilms.zip
+size=2055827
+sha256=1ad0040befc73120a4bfe6efcf9ba1e5844a779d99ef74efabb60ceab2510d59
+dbSize=8826880
+dbSha256=a1208a0b3b2e631dce4602ea3f433e9e3f081827068a2886b54d587c27bf36eb
+license=Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource
+source=The Audio Description Project of the American Council of the Blind
+sourceUrl=https://adp.acb.org
+
+[DisabilityEmployment]
+title=Disability Employment
+kind=knowledge base
+offer=extra
+summary=Publications on disability and employment, searchable by full text
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.11.29.1/DisabilityEmployment.zip
+size=9875824
+sha256=2e20b299b6921a5f92082933d4dad8a7593dcae5344b5af5a4158af1cedbd5c5
+dbSize=31277056
+dbSha256=a21c130b58f7db357ea6f4f8a9d76e0d2bbb61df0d9bc99b73579c064b528ed4
+license=Public documents from government agencies and nonprofits, shared for their educational purposes
+source=Jamal Mazrui's Disability Employment collection
+
+[JobTrail]
+title=Job Trail
+kind=trail
+offer=recommended
+ship=yes
+summary=A starting point for tracking a job search
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.11.29.1/JobTrail.zip
+size=54513
+sha256=1e5e61d97b225d15d7ac511e6d3b93907feac4ba91aec57eede01b0553b12c87
+dbSize=319488
+dbSha256=f38ff6f803a9e06e00a6b959baa4e19a5f22a037ec9c70895c1f0439bca7bbec
+license=MIT License (DbDo)
+source=DbDo, by Jamal Mazrui
+
+[MusicTrail]
+title=Music Trail
+kind=trail
+offer=recommended
+ship=yes
+summary=A starting point for exploring and keeping music
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.11.29.1/MusicTrail.zip
+size=76755
+sha256=3a09e36d57c3d61c2283fd8163f0616830873a3231fa70b63b4b6a6ef740dede
+dbSize=327680
+dbSha256=1db7aea7071fd396fa7086d54a28afd61a9298debc83a610de78673352d540ee
+license=MIT License (DbDo)
+source=DbDo, by Jamal Mazrui
+
+[northwind]
+title=Northwind
+kind=sample
+offer=extra
+ship=yes
+summary=A well-known sample database of a trading company, for learning SQL
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/northwind-2026.11.29.1/northwind.zip
+size=23847
+sha256=aa243a3b5f134d9205effccb831b0583ec76c771d1cfa18471557163be2ea91f
+dbSize=204800
+dbSha256=2da09874d215723abe1b1f51b7478a261cf046576407beff9dd860b74b82655a
+license=A widely shared sample database, included under Jamal Mazrui's standing authorization
+source=Microsoft's Northwind sample database
+
+[RadioTrail]
+title=Radio Trail
+kind=trail
+offer=recommended
+ship=yes
+summary=Radio stations to find and tune in
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.11.29.1/RadioTrail.zip
+size=19173902
+sha256=42e31b7f4bcb940fe824e056e8931eb0584da36e8e2ff6252ee85ffd4fb6d352
+dbSize=68829184
+dbSha256=d94b510ae599d62866b6032c15be372ceca496e11149e29af6dd69c6052a9d65
+license=Public domain (Radio Browser station data)
+source=Radio Browser
+sourceUrl=https://www.radio-browser.info/
+
+[RecipeTrail]
+title=Recipe Trail
+kind=trail
+offer=recommended
+ship=yes
+summary=A starting point for keeping recipes
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.11.29.1/RecipeTrail.zip
+size=21212
+sha256=049972e1cf0b30c40658f9a2949ae38a57ed03173ab46742a6da86348879a6be
+dbSize=135168
+dbSha256=eee7eab70f0bce57be67fab68f9415c385026430fdf2030210a743a0a74e9fcf
+license=MIT License (DbDo)
+source=DbDo, by Jamal Mazrui
+
+[TalkingBookTopics]
+title=Talking Book Topics
+kind=knowledge base
+offer=recommended
+ship=yes
+summary=Talking books the National Library Service announced since 1997, searchable by full text
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TalkingBookTopics-2026.11.29.1/TalkingBookTopics.zip
+size=41878570
+sha256=7dfa296b2df6f86b2dcfa5cd2bad4f13f3877cda94db4aada39e59d2e8f13f74
+dbSize=147763200
+dbSha256=7c7025c3bdcad4b9b4a0786ce5c46ba7dcb3893ed37fba0db4ad0089deb30e90
+license=Public domain (a U.S. government work of the National Library Service)
+source=Talking Book Topics, National Library Service for the Blind and Print Disabled
+
+[TechTraining]
+title=Tech Training
+kind=knowledge base
+offer=recommended
+ship=yes
+summary=Free audio and video tech and accessibility presentations
+version=2026.11.29.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.11.29.1/TechTraining.zip
+size=259989
+sha256=28f658693348f62c4f89d19002cfedb79954ea87a5d60a40ea17ca6e6fecdb71
+dbSize=1146880
+dbSha256=c094fc3cf073824014aac01cee18cec883764faf055a3f3264075204b0dc8179
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Jamal Mazrui's Tech Training directory
+
 [WCAG]
 title=WCAG in a database
 kind=knowledge base
