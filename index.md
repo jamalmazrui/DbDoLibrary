@@ -1,0 +1,433 @@
+---
+title: "DbDo Library"
+subtitle: "A Directory of 16 Free Databases for DbDo, the Database Program Built for Working by Ear"
+description: "Free knowledge bases and ready-made databases for DbDo, each heading a direct download, with what each holds, its size, license and source, and the spoken tutorials that teach DbDo."
+author: "Jamal Mazrui"
+date: "December 2026"
+lang: en-US
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+keywords:
+  - blind
+  - databases
+  - knowledge bases
+  - screen readers
+  - DbDo
+---
+
+## Introduction {#introduction}
+
+DbDo Library is a directory of 16 free databases for DbDo, a database program for Windows designed for people who work by ear with a screen reader, by speech or braille. Some are knowledge bases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
+
+Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order. 6 of them come with DbDo itself; the rest are a download away.
+
+In DbDo, Control+Shift+O, Open Template Database, lists every one, marked not installed until you have it; choose one, and DbDo downloads it and opens it. Control+Shift+G, Get Database, also installs, updates and removes them, and brings in a database anyone shares by its path or web address.
+
+After the databases come DbDo's spoken tutorials, 10 walks that teach the program by walking through the databases, then notes and two appendixes, which list the databases again by title and by size. In time, this directory may also list databases that DbDo users build and share.
+
+The databases belong to their sources, under the licenses each names. This directory's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Table of Contents {#table-of-contents}
+
+- [Introduction](#introduction)
+- [By the Numbers](#by-the-numbers)
+- [Getting DbDo](#getting-the-app)
+- [Knowledge Bases (8)](#kind-knowledge-base)
+- [Trails (6)](#kind-trail)
+- [Samples (2)](#kind-sample)
+- [DbDo Tutorials (10)](#tutorials)
+- [Notes](#notes)
+- [Appendix A: Databases by Title](#appendix-a-databases-by-title)
+- [Appendix B: Databases by Size](#appendix-b-databases-by-size)
+
+## By the Numbers {#by-the-numbers}
+
+- 16 databases in 3 groups: 8 knowledge bases, 6 trails, 2 samples.
+- 6 databases come with DbDo; the other 10 are downloaded from inside it or from this page.
+- Together they are a 111 MB download that unzips to 361 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- 4 databases are searched by whole words with full-text search.
+- 10 spoken tutorials run 43 minutes in all.
+
+## Getting DbDo {#getting-the-app}
+
+DbDo is free and open source, for Windows. [The DbDo installer](https://github.com/JamalMazrui/DbDo/releases/latest/download/DbDo_setup.exe) downloads the latest version directly; it installs DbDo with its own databases and offers what it works best with, such as scripts for your screen reader. [DbDo on GitHub](https://github.com/JamalMazrui/DbDo) has its source, its guide and its history.
+
+A database here is a SQLite file, so any program that reads SQLite can open it too; DbDo is the one built for a screen reader.
+
+## Knowledge Bases (8) {#kind-knowledge-base}
+
+Collections to search and read, most of them searched by whole words with full-text search.
+
+### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.1.3/AccessICT.zip) {#db-accessict}
+
+Over 300 free guides, checklists and standards on accessible technology, searched by full text.
+
+**Download:** 38 MB zip
+
+**License:** Public guidance from government agencies and nonprofits, shared for their educational purposes
+
+**Size:** 114 MB unzipped
+
+**Source:** [Jamal Mazrui's Access ICT collection](https://github.com/JamalMazrui/AccessICT)
+
+**Version:** 2026.12.1.3
+
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.1.6/BlindCreations.zip) {#db-blindcreations}
+
+About a hundred apps, a hundred books and the creators behind them, made by or for blind people.
+
+**Download:** 150 KB zip
+
+**License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+**Size:** 614 KB unzipped
+
+**Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
+
+**Version:** 2026.12.1.6
+
+### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.1.5/BlindSkills.zip) {#db-blindskills}
+
+84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
+
+**Download:** 36 KB zip
+
+**License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+**Size:** 193 KB unzipped
+
+**Source:** Jamal Mazrui's Blind Skills directory
+
+**Version:** 2026.12.1.5
+
+### [DescribedFilms](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DescribedFilms-2026.12.1.2/DescribedFilms.zip) {#db-describedfilms}
+
+About 10,000 English movies with audio description and the services that carry them.
+
+**Download:** 2.1 MB zip
+
+**License:** Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource
+
+**Size:** 8.8 MB unzipped
+
+**Source:** [The Audio Description Project of the American Council of the Blind](https://adp.acb.org)
+
+**Version:** 2026.12.1.2
+
+### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.1.2/DisabilityEmployment.zip) {#db-disabilityemployment}
+
+Over 450 publications on the employment of people with disabilities, searched by full text.
+
+**Download:** 9.9 MB zip
+
+**License:** Public documents from government agencies and nonprofits, shared for their educational purposes
+
+**Size:** 31 MB unzipped
+
+**Source:** Jamal Mazrui's Disability Employment collection
+
+**Version:** 2026.12.1.2
+
+### [TalkingBookTopics](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TalkingBookTopics-2026.12.1.4/TalkingBookTopics.zip) {#db-talkingbooktopics}
+
+Some sixty thousand talking books the National Library Service announced since 1997, searched by full text.
+
+**Comes with DbDo:** yes
+
+**Download:** 43 MB zip
+
+**License:** Public domain (a U.S. government work of the National Library Service)
+
+**Size:** 152 MB unzipped
+
+**Source:** Talking Book Topics, National Library Service for the Blind and Print Disabled
+
+**Version:** 2026.12.1.4
+
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.1.2/TechTraining.zip) {#db-techtraining}
+
+About 1,170 free audio and video presentations on technology and accessibility, ready to play.
+
+**Download:** 260 KB zip
+
+**License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+**Size:** 1.1 MB unzipped
+
+**Source:** Jamal Mazrui's Tech Training directory
+
+**Version:** 2026.12.1.2
+
+### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.2.1/WCAG.zip) {#db-wcag}
+
+WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text.
+
+**Comes with DbDo:** yes
+
+**Download:** 1.6 MB zip
+
+**License:** [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/)
+
+**Size:** 6.6 MB unzipped
+
+**Source:** [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag)
+
+**Version:** 2026.12.2.1
+
+## Trails (6) {#kind-trail}
+
+Databases for your own records, each with examples to show the way: a job search, books, music, radio and more.
+
+### [BookTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookTrail-2026.12.1.2/BookTrail.zip) {#db-booktrail}
+
+Your own book catalog of what you have read, are reading and mean to read.
+
+**Comes with DbDo:** yes
+
+**Download:** 15 KB zip
+
+**License:** MIT License (DbDo)
+
+**Size:** 98 KB unzipped
+
+**Source:** DbDo, by Jamal Mazrui
+
+**Version:** 2026.12.1.2
+
+### [ContactTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ContactTrail-2026.12.1.2/ContactTrail.zip) {#db-contacttrail}
+
+Your own address book of people and groups; JobTrail already keeps the contacts of a job search.
+
+**Download:** 19 KB zip
+
+**License:** MIT License (DbDo)
+
+**Size:** 111 KB unzipped
+
+**Source:** DbDo, by Jamal Mazrui
+
+**Version:** 2026.12.1.2
+
+### [JobTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.12.1.5/JobTrail.zip) {#db-jobtrail}
+
+Your own job search tracker for applications, contacts and the work search record.
+
+**Comes with DbDo:** yes
+
+**Download:** 61 KB zip
+
+**License:** MIT License (DbDo)
+
+**Size:** 336 KB unzipped
+
+**Source:** DbDo, by Jamal Mazrui
+
+**Version:** 2026.12.1.5
+
+### [MusicTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.12.1.2/MusicTrail.zip) {#db-musictrail}
+
+100 great albums of ten genres and the musicians who made them.
+
+**Comes with DbDo:** yes
+
+**Download:** 77 KB zip
+
+**License:** MIT License (DbDo)
+
+**Size:** 328 KB unzipped
+
+**Source:** DbDo, by Jamal Mazrui
+
+**Version:** 2026.12.1.2
+
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.3/RadioTrail.zip) {#db-radiotrail}
+
+About 18,500 English-language internet radio stations to find by name, place or genre and play.
+
+**Comes with DbDo:** yes
+
+**Download:** 16 MB zip
+
+**License:** Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
+
+**Size:** 45 MB unzipped
+
+**Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
+
+**Version:** 2026.12.2.3
+
+### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.1.2/RecipeTrail.zip) {#db-recipetrail}
+
+Your own recipe box, with a shopping list made from the recipes you mark.
+
+**Download:** 21 KB zip
+
+**License:** MIT License (DbDo)
+
+**Size:** 135 KB unzipped
+
+**Source:** DbDo, by Jamal Mazrui
+
+**Version:** 2026.12.1.2
+
+## Samples (2) {#kind-sample}
+
+The sample databases many SQL lessons use, for practicing queries.
+
+### [chinook](https://github.com/JamalMazrui/DbDoLibrary/releases/download/chinook-2026.12.1.2/chinook.zip) {#db-chinook}
+
+The sample music store database that many SQL tutorials use, for practicing queries.
+
+**Download:** 27 KB zip
+
+**License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
+
+**Size:** 225 KB unzipped
+
+**Source:** The Chinook sample database
+
+**Version:** 2026.12.1.2
+
+### [northwind](https://github.com/JamalMazrui/DbDoLibrary/releases/download/northwind-2026.12.1.2/northwind.zip) {#db-northwind}
+
+The sample trading company database that many SQL tutorials use, for practicing queries.
+
+**Download:** 24 KB zip
+
+**License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
+
+**Size:** 205 KB unzipped
+
+**Source:** Microsoft's Northwind sample database
+
+**Version:** 2026.12.1.2
+
+## DbDo Tutorials (10) {#tutorials}
+
+10 spoken walks, 43 minutes in all, teach DbDo through the databases above. Two voices take them: a host who says what she does, and a second voice playing the screen reader, so you hear what you would hear. Each heading opens the walk's recording, an mp3 file; Transcript is every word, with the keys pressed.
+
+### [0 - Overview](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/0_Overview.mp3) {#walk-0}
+
+What DbDo is, the ready-made databases and knowledge bases that come with it, how a database is shared, three keys of the screen reader's own, and the table of contents.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#0---overview)
+
+**Length:** 5 minutes
+
+### [1 - User Interface](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/1_User_Interface.mp3) {#walk-1}
+
+How DbDo is laid out and how its keys are chosen, shown in RadioTrail: rows and columns, the Say keys, the menus, the rules behind every key, and the four places help lives.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#1---user-interface)
+
+**Length:** 4 minutes
+
+### [2 - Install and Tune In](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/2_Install_and_Tune_In.mp3) {#walk-2}
+
+DbDo installed with what it works best with, opened from anywhere, and on its first run a station from RadioTrail found by name and playing.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#2---install-and-tune-in)
+
+**Length:** 4 minutes
+
+### [3 - Find a Station](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/3_Find_a_Station.mp3) {#walk-3}
+
+RadioTrail searched for words, filtered to the stations that mention the Seattle Seahawks, narrowed to Washington, put in order, and one played; then stations marked to keep.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#3---find-a-station)
+
+**Length:** 5 minutes
+
+### [4 - Track Job Leads](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/4_Track_Job_Leads.mp3) {#walk-4}
+
+JobTrail, a job search kept as linked tables: an interview's outcome recorded, a new opening added, a note kept, and from a job to the contact and documents linked to it.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#4---track-job-leads)
+
+**Length:** 4 minutes
+
+### [5 - Catalog Your Books](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/5_Catalog_Your_Books.mp3) {#walk-5}
+
+BookTrail, a catalog of books in every form: the next book to read, a count of how books came, a reading log written as a document, and how bookFido fills it from your own libraries.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#5---catalog-your-books)
+
+**Length:** 4 minutes
+
+### [6 - Explore Music](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/6_Explore_Music.mp3) {#walk-6}
+
+MusicTrail, the greatest albums of ten genres: from an album to the band that recorded it, on to the band's members, and back; an album's article opened; and a genre heard in rank order.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#6---explore-music)
+
+**Length:** 4 minutes
+
+### [7 - Search a Library](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/7_Search_a_Library.mp3) {#walk-7}
+
+TalkingBookTopics, sixty thousand books the National Library Service announced, searched by whole words: a phrase, two words at once, a word left out, a word's start; a saved search that puts the best matches first; one of the magazine's own news articles read as a web page; and books marked and written up as a wish list; and the same search in WCAG, the web accessibility guidelines.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#7---search-a-library)
+
+**Length:** 5 minutes
+
+### [8 - Analyze a Dataset](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/8_Analyze_a_Dataset.mp3) {#walk-8}
+
+The passengers of the Titanic, the dataset the pandas tutorials teach with, brought in from a CSV file and asked the same questions: what each column holds, who was older than 35, the average age of men and women, and a chart of ages to hand on.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#8---analyze-a-dataset)
+
+**Length:** 5 minutes
+
+### [9 - Conclusion](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/9_Conclusion.mp3) {#walk-9}
+
+What to carry away, the words DbDo uses, and the help built in.
+
+[Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#9---conclusion)
+
+**Length:** 3 minutes
+
+## Notes {#notes}
+
+- **Made from the library's own list.** This page is written from library.inix, the list DbDo reads to offer its databases, so the two always agree. Each download is a release of [the library's repository](https://github.com/JamalMazrui/DbDoLibrary), checked after it was published.
+- **A new version replaces an old one.** When a database is rebuilt, its version and download change, and DbDo's Get Database offers the update.
+- **Your own copy is yours.** A database you have changed is not overwritten by an update unless you choose it.
+
+## Appendix A: Databases by Title {#appendix-a-databases-by-title}
+
+- [AccessICT](#db-accessict)
+- [BlindCreations](#db-blindcreations)
+- [BlindSkills](#db-blindskills)
+- [BookTrail](#db-booktrail)
+- [chinook](#db-chinook)
+- [ContactTrail](#db-contacttrail)
+- [DescribedFilms](#db-describedfilms)
+- [DisabilityEmployment](#db-disabilityemployment)
+- [JobTrail](#db-jobtrail)
+- [MusicTrail](#db-musictrail)
+- [northwind](#db-northwind)
+- [RadioTrail](#db-radiotrail)
+- [RecipeTrail](#db-recipetrail)
+- [TalkingBookTopics](#db-talkingbooktopics)
+- [TechTraining](#db-techtraining)
+- [WCAG](#db-wcag)
+
+## Appendix B: Databases by Size {#appendix-b-databases-by-size}
+
+Largest first, by size unzipped.
+
+- [TalkingBookTopics](#db-talkingbooktopics) (152 MB)
+- [AccessICT](#db-accessict) (114 MB)
+- [RadioTrail](#db-radiotrail) (45 MB)
+- [DisabilityEmployment](#db-disabilityemployment) (31 MB)
+- [DescribedFilms](#db-describedfilms) (8.8 MB)
+- [WCAG](#db-wcag) (6.6 MB)
+- [TechTraining](#db-techtraining) (1.1 MB)
+- [BlindCreations](#db-blindcreations) (614 KB)
+- [JobTrail](#db-jobtrail) (336 KB)
+- [MusicTrail](#db-musictrail) (328 KB)
+- [chinook](#db-chinook) (225 KB)
+- [northwind](#db-northwind) (205 KB)
+- [BlindSkills](#db-blindskills) (193 KB)
+- [RecipeTrail](#db-recipetrail) (135 KB)
+- [ContactTrail](#db-contacttrail) (111 KB)
+- [BookTrail](#db-booktrail) (98 KB)
