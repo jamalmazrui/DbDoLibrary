@@ -169,15 +169,15 @@ title=RadioTrail
 kind=trail
 offer=recommended
 ship=yes
-summary=About 19,000 English-language internet radio stations to find by name, place or genre and play.
-version=2026.12.2.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.2/RadioTrail.zip
-size=16490291
-sha256=ef07bc813f3bd8f3f07820535f88e80f71d84e4632f1e69b2d8629083cbfc5aa
-dbSize=46440448
-dbSha256=f9caa3504bcacd858dc0326b4520ac99cfb2227133ab32ec0a7eea8d7efa0aa8
-license=Public domain (Radio Browser station data)
-source=Radio Browser
+summary=About 18,500 English-language internet radio stations to find by name, place or genre and play.
+version=2026.12.2.3
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.3/RadioTrail.zip
+size=16071931
+sha256=baa06de80e12623f92c90fdf0e89fc9ac9c296c048c10d17b00d7ebe6c959baa
+dbSize=45256704
+dbSha256=21c855431fc30442f6929a13781276fe0eba8b1ff52b7ff0cad530ebf8cedffa
+license=Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
+source=Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata
 sourceUrl=https://www.radio-browser.info/
 
 [RecipeTrail]
