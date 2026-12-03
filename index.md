@@ -44,7 +44,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 16 databases in 3 groups: 8 knowledge bases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 10 are downloaded from inside it or from this page.
-- Together they are a 111 MB download that unzips to 361 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 110 MB download that unzips to 358 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 4 databases are searched by whole words with full-text search.
 - 10 spoken tutorials run 43 minutes in all.
 
@@ -74,7 +74,7 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.1.6/BlindCreations.zip) {#db-blindcreations}
 
-About a hundred apps, a hundred books and the creators behind them, made by or for blind people.
+About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
 **Download:** 150 KB zip
 
@@ -240,21 +240,21 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.1.2
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.3/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.4/RadioTrail.zip) {#db-radiotrail}
 
-About 18,500 English-language internet radio stations to find by name, place or genre and play.
+About 17,400 English-language internet radio stations to find by name, place or genre and play.
 
 **Comes with DbDo:** yes
 
-**Download:** 16 MB zip
+**Download:** 15 MB zip
 
 **License:** Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 
-**Size:** 45 MB unzipped
+**Size:** 42 MB unzipped
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.2.3
+**Version:** 2026.12.2.4
 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.1.2/RecipeTrail.zip) {#db-recipetrail}
 
@@ -417,7 +417,7 @@ Largest first, by size unzipped.
 
 - [TalkingBookTopics](#db-talkingbooktopics) (152 MB)
 - [AccessICT](#db-accessict) (114 MB)
-- [RadioTrail](#db-radiotrail) (45 MB)
+- [RadioTrail](#db-radiotrail) (42 MB)
 - [DisabilityEmployment](#db-disabilityemployment) (31 MB)
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
 - [WCAG](#db-wcag) (6.6 MB)
