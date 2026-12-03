@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-02. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-03. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -23,12 +23,12 @@ title=BlindCreations
 kind=knowledge base
 offer=recommended
 summary=About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
-version=2026.12.1.6
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.1.6/BlindCreations.zip
-size=150469
-sha256=62944775299bb0c5283deed582fe795128a10493d8ded71e83213846c991b663
+version=2026.12.3.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.3.1/BlindCreations.zip
+size=151514
+sha256=981b4e6ce6f731e673e90dbe8d03c950425c94ed1f3a3fe483352060bd10bfdd
 dbSize=614400
-dbSha256=12147f3b0373fc7646d5f4b8515f5466f84cdb19b875740f1c1407726195daf9
+dbSha256=9e79725b6db732b0c15f2f4705a9215b4a92ffe7b4f5fa999726db0aad08e5d3
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
