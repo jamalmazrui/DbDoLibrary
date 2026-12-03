@@ -1,6 +1,6 @@
 ---
 title: "DbDo Library"
-subtitle: "A Directory of 16 Free Databases for DbDo, the Database Program Built for Working by Ear"
+subtitle: "A Directory of 16 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
 description: "Free knowledge bases and ready-made databases for DbDo, each heading a direct download, with what each holds, its size, license and source, and the spoken tutorials that teach DbDo."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -17,13 +17,13 @@ keywords:
 
 ## Introduction {#introduction}
 
-DbDo Library is a directory of 16 free databases for DbDo, a database program for Windows designed for people who work by ear with a screen reader, by speech or braille. Some are knowledge bases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
+DbDo Library is a directory of 16 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledge bases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
 
 Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order. 6 of them come with DbDo itself; the rest are a download away.
 
 In DbDo, Control+Shift+O, Open Template Database, lists every one, marked not installed until you have it; choose one, and DbDo downloads it and opens it. Control+Shift+G, Get Database, also installs, updates and removes them, and brings in a database anyone shares by its path or web address.
 
-After the databases come DbDo's spoken tutorials, 10 walks that teach the program by walking through the databases, then notes and two appendixes, which list the databases again by title and by size. In time, this directory may also list databases that DbDo users build and share.
+After the databases come DbDo's spoken tutorials, 10 walks that teach the program by walking through the databases, then notes and two appendixes, which list the databases again by title and by size.
 
 The databases belong to their sources, under the licenses each names. This directory's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -32,6 +32,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - [Introduction](#introduction)
 - [By the Numbers](#by-the-numbers)
 - [Getting DbDo](#getting-the-app)
+- [Getting a Database](#getting-a-database)
 - [Knowledge Bases (8)](#kind-knowledge-base)
 - [Trails (6)](#kind-trail)
 - [Samples (2)](#kind-sample)
@@ -54,6 +55,13 @@ DbDo is free and open source, for Windows. [The DbDo installer](https://github.c
 
 A database here is a SQLite file, so any program that reads SQLite can open it too; DbDo is the one built for a screen reader.
 
+## Getting a Database {#getting-a-database}
+
+Each heading below links to a database's zip file. There are two ways to bring one into DbDo:
+
+- **Copy its address, then paste it.** On a database's heading, press Shift+F10 for the browser's context menu and choose Copy link (in Chrome, Copy link address). In DbDo, press Control+Shift+G for Get Database, paste the address into Source path or url with Control+V, and press Control+Enter. DbDo downloads the database, checks it and opens it.
+- **Download it, then install it.** Press Enter on a database's heading to download its zip file. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the zip you downloaded. DbDo checks the database, copies it into its own folder and opens it.
+
 ## Knowledge Bases (8) {#kind-knowledge-base}
 
 Collections to search and read, most of them searched by whole words with full-text search.
@@ -61,8 +69,6 @@ Collections to search and read, most of them searched by whole words with full-t
 ### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.1.3/AccessICT.zip) {#db-accessict}
 
 Over 300 free guides, checklists and standards on accessible technology, searched by full text.
-
-**Download:** 38 MB zip
 
 **License:** Public guidance from government agencies and nonprofits, shared for their educational purposes
 
@@ -76,8 +82,6 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Download:** 150 KB zip
-
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 **Size:** 614 KB unzipped
@@ -89,8 +93,6 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.1.5/BlindSkills.zip) {#db-blindskills}
 
 84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
-
-**Download:** 36 KB zip
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -104,8 +106,6 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 About 10,000 English movies with audio description and the services that carry them.
 
-**Download:** 2.1 MB zip
-
 **License:** Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource
 
 **Size:** 8.8 MB unzipped
@@ -117,8 +117,6 @@ About 10,000 English movies with audio description and the services that carry t
 ### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.1.2/DisabilityEmployment.zip) {#db-disabilityemployment}
 
 Over 450 publications on the employment of people with disabilities, searched by full text.
-
-**Download:** 9.9 MB zip
 
 **License:** Public documents from government agencies and nonprofits, shared for their educational purposes
 
@@ -134,8 +132,6 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Comes with DbDo:** yes
 
-**Download:** 43 MB zip
-
 **License:** Public domain (a U.S. government work of the National Library Service)
 
 **Size:** 152 MB unzipped
@@ -147,8 +143,6 @@ Some sixty thousand talking books the National Library Service announced since 1
 ### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.1.2/TechTraining.zip) {#db-techtraining}
 
 About 1,170 free audio and video presentations on technology and accessibility, ready to play.
-
-**Download:** 260 KB zip
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -163,8 +157,6 @@ About 1,170 free audio and video presentations on technology and accessibility, 
 WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text.
 
 **Comes with DbDo:** yes
-
-**Download:** 1.6 MB zip
 
 **License:** [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/)
 
@@ -184,8 +176,6 @@ Your own book catalog of what you have read, are reading and mean to read.
 
 **Comes with DbDo:** yes
 
-**Download:** 15 KB zip
-
 **License:** MIT License (DbDo)
 
 **Size:** 98 KB unzipped
@@ -197,8 +187,6 @@ Your own book catalog of what you have read, are reading and mean to read.
 ### [ContactTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ContactTrail-2026.12.1.2/ContactTrail.zip) {#db-contacttrail}
 
 Your own address book of people and groups; JobTrail already keeps the contacts of a job search.
-
-**Download:** 19 KB zip
 
 **License:** MIT License (DbDo)
 
@@ -214,8 +202,6 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Comes with DbDo:** yes
 
-**Download:** 61 KB zip
-
 **License:** MIT License (DbDo)
 
 **Size:** 336 KB unzipped
@@ -229,8 +215,6 @@ Your own job search tracker for applications, contacts and the work search recor
 100 great albums of ten genres and the musicians who made them.
 
 **Comes with DbDo:** yes
-
-**Download:** 77 KB zip
 
 **License:** MIT License (DbDo)
 
@@ -246,8 +230,6 @@ About 17,400 English-language internet radio stations to find by name, place or 
 
 **Comes with DbDo:** yes
 
-**Download:** 15 MB zip
-
 **License:** Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 
 **Size:** 42 MB unzipped
@@ -259,8 +241,6 @@ About 17,400 English-language internet radio stations to find by name, place or 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.1.2/RecipeTrail.zip) {#db-recipetrail}
 
 Your own recipe box, with a shopping list made from the recipes you mark.
-
-**Download:** 21 KB zip
 
 **License:** MIT License (DbDo)
 
@@ -278,8 +258,6 @@ The sample databases many SQL lessons use, for practicing queries.
 
 The sample music store database that many SQL tutorials use, for practicing queries.
 
-**Download:** 27 KB zip
-
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
 **Size:** 225 KB unzipped
@@ -291,8 +269,6 @@ The sample music store database that many SQL tutorials use, for practicing quer
 ### [northwind](https://github.com/JamalMazrui/DbDoLibrary/releases/download/northwind-2026.12.1.2/northwind.zip) {#db-northwind}
 
 The sample trading company database that many SQL tutorials use, for practicing queries.
-
-**Download:** 24 KB zip
 
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
