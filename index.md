@@ -224,7 +224,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.1.2
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.4/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.5/RadioTrail.zip) {#db-radiotrail}
 
 About 17,400 English-language internet radio stations to find by name, place or genre and play.
 
@@ -236,7 +236,7 @@ About 17,400 English-language internet radio stations to find by name, place or 
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.2.4
+**Version:** 2026.12.2.5
 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.1.2/RecipeTrail.zip) {#db-recipetrail}
 
