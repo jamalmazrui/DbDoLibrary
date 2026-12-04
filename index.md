@@ -1,6 +1,6 @@
 ---
 title: "DbDo Library"
-subtitle: "A Directory of 19 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
+subtitle: "A Directory of 20 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
 description: "Free knowledge bases and ready-made databases for DbDo, each heading a direct download, with what each holds, its size, license and source, and the spoken tutorials that teach DbDo."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -17,7 +17,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-DbDo Library is a directory of 19 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledge bases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
+DbDo Library is a directory of 20 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledge bases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
 
 Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order. 6 of them come with DbDo itself; the rest are a download away.
 
@@ -33,7 +33,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - [By the Numbers](#by-the-numbers)
 - [Getting DbDo](#getting-the-app)
 - [Getting a Database](#getting-a-database)
-- [Knowledge Bases (11)](#kind-knowledge-base)
+- [Knowledge Bases (12)](#kind-knowledge-base)
 - [Trails (6)](#kind-trail)
 - [Samples (2)](#kind-sample)
 - [DbDo Tutorials (10)](#tutorials)
@@ -43,10 +43,10 @@ The databases belong to their sources, under the licenses each names. This direc
 
 ## By the Numbers {#by-the-numbers}
 
-- 19 databases in 3 groups: 11 knowledge bases, 6 trails, 2 samples.
-- 6 databases come with DbDo; the other 13 are downloaded from inside it or from this page.
-- Together they are a 112 MB download that unzips to 371 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
-- 4 databases are searched by whole words with full-text search.
+- 20 databases in 3 groups: 12 knowledge bases, 6 trails, 2 samples.
+- 6 databases come with DbDo; the other 14 are downloaded from inside it or from this page.
+- Together they are a 119 MB download that unzips to 390 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- 5 databases are searched by whole words with full-text search.
 - 10 spoken tutorials run 43 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -62,11 +62,11 @@ Each heading below links to a database's zip file. There are two ways to bring o
 - **Copy its address, then paste it.** On a database's heading, press Shift+F10 for the browser's context menu and choose Copy link (in Chrome, Copy link address). In DbDo, press Control+Shift+G for Get Database, paste the address into Source path or url with Control+V, and press Control+Enter. DbDo downloads the database, checks it and opens it.
 - **Download it, then install it.** Press Enter on a database's heading to download its zip file. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the zip you downloaded. DbDo checks the database, copies it into its own folder and opens it.
 
-## Knowledge Bases (11) {#kind-knowledge-base}
+## Knowledge Bases (12) {#kind-knowledge-base}
 
 Collections to search and read, most of them searched by whole words with full-text search.
 
-### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.1.3/AccessICT.zip) {#db-accessict}
+### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.3.1/AccessICT.zip) {#db-accessict}
 
 Over 300 free guides, checklists and standards on accessible technology, searched by full text.
 
@@ -76,7 +76,19 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 **Source:** [Jamal Mazrui's Access ICT collection](https://github.com/JamalMazrui/AccessICT)
 
-**Version:** 2026.12.1.3
+**Version:** 2026.12.3.1
+
+### [AliMazrui](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AliMazrui-2026.12.3.2/AliMazrui.zip) {#db-alimazrui}
+
+Writings by and about Ali Mazrui, political scientist: essays, family newsletters, poems and tributes, searched by full text.
+
+**License:** [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
+
+**Size:** 18 MB unzipped
+
+**Source:** [The Ali Mazrui Sharable Collection, by Jamal Mazrui](https://github.com/JamalMazrui/AliMazrui)
+
+**Version:** 2026.12.3.2
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.3.1/BlindCreations.zip) {#db-blindcreations}
 
@@ -114,7 +126,7 @@ About 10,000 English movies with audio description and the services that carry t
 
 **Version:** 2026.12.1.2
 
-### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.1.2/DisabilityEmployment.zip) {#db-disabilityemployment}
+### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.3.1/DisabilityEmployment.zip) {#db-disabilityemployment}
 
 Over 450 publications on the employment of people with disabilities, searched by full text.
 
@@ -124,7 +136,7 @@ Over 450 publications on the employment of people with disabilities, searched by
 
 **Source:** Jamal Mazrui's Disability Employment collection
 
-**Version:** 2026.12.1.2
+**Version:** 2026.12.3.1
 
 ### [LifeSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.3.1/LifeSkills.zip) {#db-lifeskills}
 
@@ -138,17 +150,17 @@ Free, secular practice in planning, learning, money, stress and more: 10 practic
 
 **Version:** 2026.12.3.1
 
-### [MichaelJackson](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MichaelJackson-2026.12.3.2/MichaelJackson.zip) {#db-michaeljackson}
+### [MichaelJackson](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MichaelJackson-2026.12.3.3/MichaelJackson.zip) {#db-michaeljackson}
 
 Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: releases, tracks, recordings, songs and credits.
 
 **License:** [CC0 1.0 for the MusicBrainz data; facts from Wikipedia under CC BY-SA 4.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 12 MB unzipped
+**Size:** 13 MB unzipped
 
 **Source:** [MusicBrainz, Wikipedia and YouTube](https://musicbrainz.org)
 
-**Version:** 2026.12.3.2
+**Version:** 2026.12.3.3
 
 ### [SpeechImpact](https://github.com/JamalMazrui/DbDoLibrary/releases/download/SpeechImpact-2026.12.3.1/SpeechImpact.zip) {#db-speechimpact}
 
@@ -407,6 +419,7 @@ What to carry away, the words DbDo uses, and the help built in.
 ## Appendix A: Databases by Title {#appendix-a-databases-by-title}
 
 - [AccessICT](#db-accessict)
+- [AliMazrui](#db-alimazrui)
 - [BlindCreations](#db-blindcreations)
 - [BlindSkills](#db-blindskills)
 - [BookTrail](#db-booktrail)
@@ -434,7 +447,8 @@ Largest first, by size unzipped.
 - [AccessICT](#db-accessict) (114 MB)
 - [RadioTrail](#db-radiotrail) (42 MB)
 - [DisabilityEmployment](#db-disabilityemployment) (31 MB)
-- [MichaelJackson](#db-michaeljackson) (12 MB)
+- [AliMazrui](#db-alimazrui) (18 MB)
+- [MichaelJackson](#db-michaeljackson) (13 MB)
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
 - [WCAG](#db-wcag) (6.6 MB)
 - [TechTraining](#db-techtraining) (1.1 MB)
