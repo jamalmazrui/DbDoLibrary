@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-03. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-04. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -221,12 +221,12 @@ kind=trail
 offer=recommended
 ship=yes
 summary=About 17,400 English-language internet radio stations to find by name, place or genre and play.
-version=2026.12.2.5
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.2.5/RadioTrail.zip
-size=14769924
-sha256=d218cbeaa56cc41db7e2fee12c4cfeb7f4332da36d744c73ca51d694e572a7c8
-dbSize=41758720
-dbSha256=60f740267e9b46da66ebe89127d2e78e290498b786208ef5d88a47e579a81d79
+version=2026.12.4.2
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.4.2/RadioTrail.zip
+size=15577992
+sha256=14bbc38c0fb6f96c3dbe3abb322eeaa5c56b53ffbe6afca72aca00fe91e4c653
+dbSize=44224512
+dbSha256=459d71c82916c173eecae413ba734fdbfc186378d86cbe0affa4e472927a8ee8
 license=Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 source=Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata
 sourceUrl=https://www.radio-browser.info/
