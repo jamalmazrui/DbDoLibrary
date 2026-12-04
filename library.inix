@@ -35,6 +35,23 @@ source=The Ali Mazrui Sharable Collection, by Jamal Mazrui
 sourceUrl=https://github.com/JamalMazrui/AliMazrui
 notice=The Ali Mazrui Sharable Collection, distributed by his son, Jamal Mazrui, under CC BY-ND 4.0. Each document is converted to Markdown for reading by ear or by touch, a change of format only; its PDF in the repository is the document as published.
 
+[ArtAwards]
+title=ArtAwards
+kind=knowledge base
+offer=extra
+summary=Artists who won a top prize in painting, sculpture, craft, photography, illustration, cartooning or architecture, each win linked to its prize.
+version=2026.12.4.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/ArtAwards-2026.12.4.1/ArtAwards.zip
+size=90506
+sha256=dae5d9acbfdde56be52a2039634737e953e5aa5c1445c8a1d23325a769ebed2f
+dbSize=655360
+dbSha256=22b2da9f2ed380f7de1d9879df8d425a7bddb0f840490be7a0b6e210e3285656
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui
+sourceUrl=https://www.wikidata.org/
+notice=ArtAwards, made for Jamal Mazrui: facts about prize winners from Wikipedia, shared under CC BY-SA 4.0, and from Wikidata, which is public domain. Each record links the page its facts come from. It holds no works, pictures, recordings, synopses or reviews.
+
 [BlindCreations]
 title=BlindCreations
 kind=knowledge base
@@ -64,6 +81,23 @@ dbSha256=5d7d41908c4b6edafc39d969ee7047796f1b310152427cb96de5ae5a78426276
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Skills directory
+
+[BookAwards]
+title=BookAwards
+kind=knowledge base
+offer=extra
+summary=English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery, the National Book Award or another top book prize, each win linked to its prize.
+version=2026.12.4.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.4.1/BookAwards.zip
+size=400832
+sha256=27046f62ad201f492b2f7623a256f18170147cecbf529f0f7b11711908ede91f
+dbSize=1916928
+dbSha256=0e54d488f65dee23612c9c584c31ed77d33b68b65db2821f6b4813c07df8080f
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui
+sourceUrl=https://www.wikidata.org/
+notice=BookAwards, made for Jamal Mazrui: facts about prize winners from Wikipedia, shared under CC BY-SA 4.0, and from Wikidata, which is public domain. Each record links the page its facts come from. It holds no works, pictures, recordings, synopses or reviews.
 
 [BookTrail]
 title=BookTrail
@@ -137,6 +171,23 @@ dbSha256=163fe6ced53dd14cfc726a26ee0eff0744790cc3858001e6e204532b86657a89
 license=Public documents from government agencies and nonprofits, shared for their educational purposes
 source=Jamal Mazrui's Disability Employment collection
 
+[FilmAwards]
+title=FilmAwards
+kind=knowledge base
+offer=extra
+summary=English-language films that won Best Picture at the Oscars, the BAFTAs or the Golden Globes, or another top film prize, each win linked to its prize.
+version=2026.12.4.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/FilmAwards-2026.12.4.1/FilmAwards.zip
+size=268324
+sha256=897156e7e6b140ec840e3029442350e8e217d22a4942c1ba8ce46c3a4022ce8d
+dbSize=1396736
+dbSha256=d10f8bcc00815e32e203a899cabe2c7705697417e4238b35c78f1e13b3d4161e
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui
+sourceUrl=https://www.wikidata.org/
+notice=FilmAwards, made for Jamal Mazrui: facts about prize winners from Wikipedia, shared under CC BY-SA 4.0, and from Wikidata, which is public domain. Each record links the page its facts come from. It holds no works, pictures, recordings, synopses or reviews.
+
 [JobTrail]
 title=JobTrail
 kind=trail
@@ -185,6 +236,23 @@ licenseUrl=https://creativecommons.org/publicdomain/zero/1.0/
 source=MusicBrainz, Wikipedia and YouTube
 sourceUrl=https://musicbrainz.org
 notice=Releases, tracks, recordings, songs and credits from MusicBrainz (musicbrainz.org), the open music encyclopedia of the MetaBrainz Foundation, whose core data is in the public domain under CC0. Events, videos and screen works from Wikipedia (CC BY-SA 4.0) and YouTube. Each record's url is its source.
+
+[MusicAwards]
+title=MusicAwards
+kind=knowledge base
+offer=extra
+summary=English-language songs, recordings and albums that won a Grammy or another top music prize, each win linked to its prize.
+version=2026.12.4.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicAwards-2026.12.4.1/MusicAwards.zip
+size=442402
+sha256=a1a0fdac8342d56af4d7b73f43f5b7c0025fc707df98bf1cd986087d8bde8768
+dbSize=2576384
+dbSha256=03a5801178d3c8f078ab3ca7df9f407145fe904068081a9ff29cdb61c236e5f1
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui
+sourceUrl=https://www.wikidata.org/
+notice=MusicAwards, made for Jamal Mazrui: facts about prize winners from Wikipedia, shared under CC BY-SA 4.0, and from Wikidata, which is public domain. Each record links the page its facts come from. It holds no works, pictures, recordings, synopses or reviews.
 
 [MusicTrail]
 title=MusicTrail
@@ -261,6 +329,23 @@ licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Presidential libraries, the National Archives, the State Department's Office of the Historian, the Miller Center and the Internet Archive
 sourceUrl=https://data.millercenter.org/
 notice=SpeechImpact, made for Jamal Mazrui: its summaries of each speech's effect are original, shared under CC BY-SA 4.0. The speech texts are public domain, from the Miller Center and the State Department's Foreign Relations of the United States. The recordings are not included: each is linked where its archive offers it for free listening.
+
+[SportsAwards]
+title=SportsAwards
+kind=knowledge base
+offer=extra
+summary=Athletes who won a most valuable player award or another top sports prize, from the NBA and the NFL to the Ballon d'Or, each win linked.
+version=2026.12.4.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/SportsAwards-2026.12.4.1/SportsAwards.zip
+size=139604
+sha256=84f198fb8ecd23a048bf3d4e2c7fdab33af457c867496ee4190cccad5b314186
+dbSize=1089536
+dbSha256=6855f92a93c6f1eb93a1ba58bb282f276b56352e572c8610decf84be2e78b426
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui
+sourceUrl=https://www.wikidata.org/
+notice=SportsAwards, made for Jamal Mazrui: facts about prize winners from Wikipedia, shared under CC BY-SA 4.0, and from Wikidata, which is public domain. Each record links the page its facts come from. It holds no works, pictures, recordings, synopses or reviews.
 
 [TalkingBookTopics]
 title=TalkingBookTopics
