@@ -114,17 +114,17 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.7.1
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.7.2/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.7.3/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 606 KB unzipped
+**Size:** 610 KB unzipped
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.7.2
+**Version:** 2026.12.7.3
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.7.2/BlindSkills.zip) {#db-blindskills}
 
@@ -296,7 +296,7 @@ About 1,170 free audio and video presentations on technology and accessibility, 
 
 **Version:** 2026.12.7.1
 
-### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.7.1/WCAG.zip) {#db-wcag}
+### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.7.2/WCAG.zip) {#db-wcag}
 
 WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text.
 
@@ -308,7 +308,7 @@ WCAG 2.2, the official web accessibility guidelines, with the W3C documents that
 
 **Source:** [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag)
 
-**Version:** 2026.12.7.1
+**Version:** 2026.12.7.2
 
 ## Trails (6) {#kind-trail}
 
@@ -564,7 +564,7 @@ Largest first, by size unzipped.
 - [SportsAwards](#db-sportsawards) (2.3 MB)
 - [ArtAwards](#db-artawards) (2.0 MB)
 - [TechTraining](#db-techtraining) (1.1 MB)
-- [BlindCreations](#db-blindcreations) (606 KB)
+- [BlindCreations](#db-blindcreations) (610 KB)
 - [SpeechImpact](#db-speechimpact) (512 KB)
 - [JobTrail](#db-jobtrail) (336 KB)
 - [MusicTrail](#db-musictrail) (328 KB)
