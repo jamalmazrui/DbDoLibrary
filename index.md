@@ -78,7 +78,7 @@ The resolutions of the American Council of the Blind's conventions, its official
 
 **Version:** 2026.12.8.1
 
-### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.8.2/AccessICT.zip) {#db-accessict}
+### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.9.1/AccessICT.zip) {#db-accessict}
 
 Over 300 free guides, checklists and standards on accessible technology, searched by full text.
 
@@ -88,9 +88,9 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 **Source:** [Jamal Mazrui's Access ICT collection](https://github.com/JamalMazrui/AccessICT)
 
-**Version:** 2026.12.8.2
+**Version:** 2026.12.9.1
 
-### [AliMazrui](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AliMazrui-2026.12.8.2/AliMazrui.zip) {#db-alimazrui}
+### [AliMazrui](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AliMazrui-2026.12.9.1/AliMazrui.zip) {#db-alimazrui}
 
 Writings by and about Ali Mazrui, political scientist: essays, family newsletters, poems and tributes, searched by full text.
 
@@ -100,7 +100,7 @@ Writings by and about Ali Mazrui, political scientist: essays, family newsletter
 
 **Source:** [The Ali Mazrui Sharable Collection, by Jamal Mazrui](https://github.com/JamalMazrui/AliMazrui)
 
-**Version:** 2026.12.8.2
+**Version:** 2026.12.9.1
 
 ### [ArtAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ArtAwards-2026.12.8.2/ArtAwards.zip) {#db-artawards}
 
@@ -174,7 +174,7 @@ About 10,000 English movies with audio description and the services that carry t
 
 **Version:** 2026.12.8.2
 
-### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.8.2/DisabilityEmployment.zip) {#db-disabilityemployment}
+### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.9.1/DisabilityEmployment.zip) {#db-disabilityemployment}
 
 Over 450 publications on the employment of people with disabilities, searched by full text.
 
@@ -184,7 +184,7 @@ Over 450 publications on the employment of people with disabilities, searched by
 
 **Source:** Jamal Mazrui's Disability Employment collection
 
-**Version:** 2026.12.8.2
+**Version:** 2026.12.9.1
 
 ### [FilmAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/FilmAwards-2026.12.8.2/FilmAwards.zip) {#db-filmawards}
 
