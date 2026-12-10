@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-08. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-09. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -25,12 +25,12 @@ title=AccessICT
 kind=knowledge base
 offer=recommended
 summary=Over 300 free guides, checklists and standards on accessible technology, searched by full text.
-version=2026.12.8.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.8.2/AccessICT.zip
-size=38058255
-sha256=035dfc5001a90bbf64a6099e4e276be1d79f359b38a0c10c10141c97c19af0e1
+version=2026.12.9.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.9.1/AccessICT.zip
+size=38055031
+sha256=7a39403477d115913bf895ea49f4b92f6fe7c31ec8b6738d08471ccb02979697
 dbSize=114335744
-dbSha256=70981dc7ebd65701d41d4d93a4daad51ca99c687195cd7b39860faaae2ebaf1d
+dbSha256=a2ea00e7d9e634311d378fbed4c9b84b93549c048c2e56e0c129b1d5ff401b7d
 license=Public guidance from government agencies and nonprofits, shared for their educational purposes
 source=Jamal Mazrui's Access ICT collection
 sourceUrl=https://github.com/JamalMazrui/AccessICT
@@ -40,12 +40,12 @@ title=AliMazrui
 kind=knowledge base
 offer=recommended
 summary=Writings by and about Ali Mazrui, political scientist: essays, family newsletters, poems and tributes, searched by full text.
-version=2026.12.8.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AliMazrui-2026.12.8.2/AliMazrui.zip
-size=6928905
-sha256=2e4751aaf776c345e66d72be2bc4a4cf34b4cb8c06251d2cd9a206ce4af0d766
+version=2026.12.9.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AliMazrui-2026.12.9.1/AliMazrui.zip
+size=6927285
+sha256=80a491c24d1424ec5f39fd7194a681bc74c288d6ba2369112e605034368719c7
 dbSize=17702912
-dbSha256=72229c7ccf624d6b7965273bdd289057185f02bb6ec4cdabd306f8dd05134f46
+dbSha256=6bfc6942c672f4f042101b53d85b00d5bee274cab3baa956417b0998466a735c
 license=CC BY-ND 4.0
 licenseUrl=https://creativecommons.org/licenses/by-nd/4.0/
 source=The Ali Mazrui Sharable Collection, by Jamal Mazrui
@@ -196,12 +196,12 @@ title=DisabilityEmployment
 kind=knowledge base
 offer=recommended
 summary=Over 450 publications on the employment of people with disabilities, searched by full text.
-version=2026.12.8.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.8.2/DisabilityEmployment.zip
-size=9878048
-sha256=c0a36427b2207f7171e1a1ea0b7fdac613ab5b40f766b186f2978417d6d0490f
+version=2026.12.9.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.9.1/DisabilityEmployment.zip
+size=9876379
+sha256=033b2b8ca8109664ed633cfb4ce142483400aa98637716748bac36516a908eb9
 dbSize=31277056
-dbSha256=621dadd10bf13b401f9573526b3e1340252efaf3c7b84bae0ae24604d0eeddde
+dbSha256=1dd1e3d8c35ed5c7cc83bcb9458b71e63eb97283db7f1d2aeb75e35b2205edff
 license=Public documents from government agencies and nonprofits, shared for their educational purposes
 source=Jamal Mazrui's Disability Employment collection
 
