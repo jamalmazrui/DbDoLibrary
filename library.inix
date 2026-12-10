@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-09. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-10. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -74,12 +74,12 @@ title=Beatles
 kind=knowledge base
 offer=extra
 summary=The Beatles' songs, releases in 44 markets, recordings and credits, people, and a dated history, all linked.
-version=2026.12.8.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/Beatles-2026.12.8.2/Beatles.zip
-size=2415990
-sha256=2da63ffe31f870ba000908475c9f031ccea597a5546340530d80c5cce16c4e9e
+version=2026.12.10.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/Beatles-2026.12.10.1/Beatles.zip
+size=2413464
+sha256=291993124dd7f3340421c30eb8411c11a1fe6b3964799e489cb25445511ee63b
 dbSize=23785472
-dbSha256=c3ac4d1744d8ecb4cbdc56ba4066171b01ceeacafb3f3a1d06b24e2edaae1416
+dbSha256=f28b02dba2d107d3a7702aa0561c50a74ad8dcee509a72efdc5c9b8a9e1bcf82
 license=Facts and links only; no source's writing is copied. Wikipedia facts under CC BY-SA 4.0; MusicBrainz data CC0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=The Beatles Bible, Wikipedia, thebeatles.com, Open Library, JPGR, YouTube and MusicBrainz
