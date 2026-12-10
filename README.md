@@ -17,7 +17,7 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
 - **WCAG** -- WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text. (1.6 MB download; version 2026.12.8.2; license: [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/); source: [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag))
   681 records in 6 tables, searched by full text; 11 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
-## Recommended (10)
+## Recommended (11)
 
 - **ACBResolutions** -- The resolutions of the American Council of the Blind's conventions, its official policy year by year, searched by full text. (1.3 MB download; version 2026.12.8.1; license: [Public policy statements of the American Council of the Blind, shared as the public documents they are meant to be](https://www.acb.org/resolutions); source: [The American Council of the Blind's resolutions pages and its Braille Forum](https://www.acb.org/resolutions))
   946 records in 4 tables, searched by full text; 7 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
@@ -29,6 +29,8 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
   553 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 - **BlindSkills** -- 84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking. (37 KB download; version 2026.12.8.3; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Blind Skills directory)
   83 records in 1 table; 4 views, 2 reports, 4 saved searches and scripts, and statistics and graphics examples.
+- **BlindVibeCoding** -- A toolbox for building apps with AI by ear: 41 prompts, 188 agent skills, 10 project files, 25 guidelines, 64 resources and 8 workflows. (409 KB download; version 2026.12.10.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo))
+  336 records in 6 tables, searched by full text; 7 views, 3 reports, 6 saved searches and scripts, and statistics and graphics examples.
 - **DescribedFilms** -- About 10,000 English movies with audio description and the services that carry them. (2.1 MB download; version 2026.12.8.2; license: Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource; source: [The Audio Description Project of the American Council of the Blind](https://adp.acb.org))
   27,539 records in 2 tables; 5 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 - **DisabilityEmployment** -- Over 450 publications on the employment of people with disabilities, searched by full text. (9.9 MB download; version 2026.12.9.1; license: Public documents from government agencies and nonprofits, shared for their educational purposes; source: Jamal Mazrui's Disability Employment collection)
