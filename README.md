@@ -1,74 +1,7 @@
-﻿# DbDo Library
+# DbDo Library
 
-The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, each with a sentence on what it holds. In DbDo, Control+Shift+O, Open Template Database, lists every one, marked not installed until you have it; choose one, and DbDo downloads it and opens it. Control+Shift+G, Get Database, also installs, updates and removes them, and brings in a database anyone shares by its path or web address. Each database is one SQLite file in a zip, published as a release of this repository and listed in library.inix, which DbDo reads.
+A Directory of 30 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch
 
-## Comes with DbDo (6)
+Read the full guide as a web page at https://jamalmazrui.github.io/DbDoLibrary/
 
-- **BookTrail** -- Your own book catalog of what you have read, are reading and mean to read. (18 KB download; version 2026.12.8.2; license: MIT License (DbDo); source: DbDo, by Jamal Mazrui)
-  6 records in 1 table, searched by full text; 5 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
-- **JobTrail** -- Your own job search tracker for applications, contacts and the work search record. (60 KB download; version 2026.12.8.2; license: MIT License (DbDo); source: DbDo, by Jamal Mazrui)
-  24 records in 5 tables, searched by full text; 5 views, 7 reports, 10 saved searches and scripts, and statistics and graphics examples.
-- **MusicTrail** -- 100 great albums of ten genres and the musicians who made them. (80 KB download; version 2026.12.8.2; license: MIT License (DbDo); source: DbDo, by Jamal Mazrui)
-  370 records in 2 tables; 6 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
-- **RadioTrail** -- About 18,700 English-language internet radio stations to find by name, place or genre and play. (14.7 MB download; version 2026.12.8.2; license: Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md; source: [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/))
-  18,662 records in 1 table, searched by full text; 6 views, 3 reports, 3 saved searches and scripts, and statistics and graphics examples.
-- **TalkingBookTopics** -- Some sixty thousand talking books the National Library Service announced since 1997, searched by full text. (43.1 MB download; version 2026.12.8.2; license: Public domain (a U.S. government work of the National Library Service); source: Talking Book Topics, National Library Service for the Blind and Print Disabled)
-  95,979 records in 5 tables, searched by full text; 5 views, 1 report, 9 saved searches and scripts, and statistics and graphics examples.
-- **WCAG** -- WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text. (1.6 MB download; version 2026.12.8.2; license: [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/); source: [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag))
-  681 records in 6 tables, searched by full text; 11 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
-
-## Recommended (10)
-
-- **ACBResolutions** -- The resolutions of the American Council of the Blind's conventions, its official policy year by year, searched by full text. (1.3 MB download; version 2026.12.8.1; license: [Public policy statements of the American Council of the Blind, shared as the public documents they are meant to be](https://www.acb.org/resolutions); source: [The American Council of the Blind's resolutions pages and its Braille Forum](https://www.acb.org/resolutions))
-  946 records in 4 tables, searched by full text; 7 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
-- **AccessICT** -- Over 300 free guides, checklists and standards on accessible technology, searched by full text. (38.1 MB download; version 2026.12.8.2; license: Public guidance from government agencies and nonprofits, shared for their educational purposes; source: [Jamal Mazrui's Access ICT collection](https://github.com/JamalMazrui/AccessICT))
-  359 records in 2 tables, searched by full text; 3 views, 1 report, 3 saved searches and scripts, and statistics and graphics examples.
-- **AliMazrui** -- Writings by and about Ali Mazrui, political scientist: essays, family newsletters, poems and tributes, searched by full text. (6.9 MB download; version 2026.12.8.2; license: [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/); source: [The Ali Mazrui Sharable Collection, by Jamal Mazrui](https://github.com/JamalMazrui/AliMazrui))
-  162 records in 2 tables, searched by full text; 3 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
-- **BlindCreations** -- About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people. (152 KB download; version 2026.12.8.3; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories)
-  553 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
-- **BlindSkills** -- 84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking. (37 KB download; version 2026.12.8.3; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Blind Skills directory)
-  83 records in 1 table; 4 views, 2 reports, 4 saved searches and scripts, and statistics and graphics examples.
-- **DescribedFilms** -- About 10,000 English movies with audio description and the services that carry them. (2.1 MB download; version 2026.12.8.2; license: Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource; source: [The Audio Description Project of the American Council of the Blind](https://adp.acb.org))
-  27,539 records in 2 tables; 5 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
-- **DisabilityEmployment** -- Over 450 publications on the employment of people with disabilities, searched by full text. (9.9 MB download; version 2026.12.8.2; license: Public documents from government agencies and nonprofits, shared for their educational purposes; source: Jamal Mazrui's Disability Employment collection)
-  557 records in 2 tables, searched by full text; 3 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
-- **LifeSkills** -- Free, secular practice in planning, learning, money, stress and more: 10 practice paths and 42 free sources. (64 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Jamal Mazrui's LifeSkills catalogue](https://github.com/JamalMazrui/DbDo))
-  52 records in 2 tables, searched by full text; 4 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
-- **NFBResolutions** -- The resolutions of the National Federation of the Blind's conventions, its official policy year by year, searched by full text. (2.0 MB download; version 2026.12.8.1; license: [Public policy statements of the National Federation of the Blind, shared as the public documents they are meant to be](https://nfb.org/resolutions); source: [The National Federation of the Blind's resolutions pages and its Braille Monitor](https://nfb.org/resolutions))
-  1,274 records in 4 tables, searched by full text; 7 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
-- **TechTraining** -- About 1,170 free audio and video presentations on technology and accessibility, ready to play. (398 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Tech Training directory)
-  1,167 records in 1 table, searched by full text; 4 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
-
-## Extras (14)
-
-- **ArtAwards** -- Artists who won a top prize in painting, sculpture, craft, photography, illustration, cartooning or architecture, each win linked to its prize. (361 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  1,711 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-- **Beatles** -- The Beatles' songs, releases in 44 markets, recordings and credits, people, and a dated history, all linked. (2.4 MB download; version 2026.12.8.2; license: [Facts and links only; no source's writing is copied. Wikipedia facts under CC BY-SA 4.0; MusicBrainz data CC0](https://creativecommons.org/licenses/by-sa/4.0/); source: [The Beatles Bible, Wikipedia, thebeatles.com, Open Library, JPGR, YouTube and MusicBrainz](https://www.beatlesbible.com))
-  14,579 records in 8 tables, searched by full text; 10 views, 3 reports, 8 saved searches and scripts, and statistics and graphics examples.
-- **BookAwards** -- English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery, the National Book Award or another top book prize, each win linked to its prize. (796 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  2,776 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-- **chinook** -- The sample music store database that many SQL tutorials use, for practicing queries. (30 KB download; version 2026.12.8.2; license: A widely shared sample database, included under Jamal Mazrui's standing authorization; source: The Chinook sample database)
-  158 records in 9 tables; 5 views, 1 report, 1 saved search or script, and statistics and graphics examples.
-- **ContactTrail** -- Your own address book of people and groups; JobTrail already keeps the contacts of a job search. (20 KB download; version 2026.12.8.2; license: MIT License (DbDo); source: DbDo, by Jamal Mazrui)
-  16 records in 2 tables; 4 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
-- **FilmAwards** -- English-language films that won Best Picture at the Oscars, the BAFTAs or the Golden Globes, or another top film prize, each win linked to its prize. (598 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  1,526 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-- **JournalismAwards** -- Journalists and newsrooms that won a Pulitzer Prize or another top prize for English-language journalism, each win with its outlet and citation. (968 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  5,178 records in 3 tables, searched by full text; 5 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-- **MichaelJackson** -- Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: releases, tracks, recordings, songs and credits. (1.9 MB download; version 2026.12.8.2; license: [CC0 1.0 for the MusicBrainz data; facts from Wikipedia under CC BY-SA 4.0](https://creativecommons.org/publicdomain/zero/1.0/); source: [MusicBrainz, Wikipedia and YouTube](https://musicbrainz.org))
-  8,891 records in 8 tables, searched by full text; 5 views, 2 reports, 10 saved searches and scripts, and statistics and graphics examples.
-- **MusicAwards** -- English-language songs, recordings and albums that won a Grammy or another top music prize, each win linked to its prize. (588 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  1,964 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-- **northwind** -- The sample trading company database that many SQL tutorials use, for practicing queries. (27 KB download; version 2026.12.8.2; license: A widely shared sample database, included under Jamal Mazrui's standing authorization; source: Microsoft's Northwind sample database)
-  101 records in 8 tables; 5 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
-- **RecipeTrail** -- Your own recipe box, with a shopping list made from the recipes you mark. (25 KB download; version 2026.12.8.2; license: MIT License (DbDo); source: DbDo, by Jamal Mazrui)
-  37 records in 2 tables, searched by full text; 5 views, 1 report, 3 saved searches and scripts, and statistics and graphics examples.
-- **ScienceAwards** -- Scientists who won a Nobel Prize, the Fields Medal, the Turing Award or another top prize in the natural or social sciences, mathematics, medicine or computing, each win with its citation. (1.9 MB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [the Nobel Prize's open data and the prizes' official winners' lists, Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  7,807 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-- **SpeechImpact** -- Speeches with a documented effect on what followed, from Roosevelt to Johnson: the recording, the whole text, what each did and the evidence. (178 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0 for the summaries; the speech texts are U.S. government works in the public domain](https://creativecommons.org/licenses/by-sa/4.0/); source: [Presidential libraries, the National Archives, the State Department's Office of the Historian, the Miller Center and the Internet Archive](https://data.millercenter.org/))
-  30 records in 2 tables, searched by full text; 3 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
-- **SportsAwards** -- Athletes who won a most valuable player award or another top sports prize, from the NBA and the NFL to the Ballon d'Or, each win linked. (362 KB download; version 2026.12.8.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
-  1,644 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
-
-This page is written by DbDo's build from the same list the app reads, so the two always agree.
+See DbDoLibrary.md in this repository for the Markdown source.
