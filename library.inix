@@ -116,6 +116,23 @@ license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Skills directory
 
+[BlindVibeCoding]
+title=BlindVibeCoding
+kind=knowledge base
+offer=recommended
+summary=A toolbox for building apps with AI by ear: 41 prompts, 188 agent skills, 10 project files, 25 guidelines, 64 resources and 8 workflows.
+version=2026.12.10.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.10.1/BlindVibeCoding.zip
+size=409476
+sha256=7fadb8b248a154961a2ee64b1e24f7d4a164a9b4ff8a8f7336070070937412eb
+dbSize=1585152
+dbSha256=561f7383cf4285a9945d1c6fecefd2986e40f496e3a20d77e9307357f7247968
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Jamal Mazrui's Blind Vibe Coding collection
+sourceUrl=https://github.com/JamalMazrui/DbDo
+notice=BlindVibeCoding, by Jamal Mazrui: its prompts, configuration files, guidelines, workflows and descriptions are shared under CC BY-SA 4.0. The Homer Skills are included in full under the MIT license. Every other skill and resource belongs to its publisher under its own license; the database holds only its facts, its description and its link.
+
 [BookAwards]
 title=BookAwards
 kind=knowledge base
