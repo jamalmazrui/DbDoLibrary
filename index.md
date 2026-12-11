@@ -137,19 +137,19 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.10.1
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.10.2/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.10.3/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 557 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 562 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 623 KB unzipped
+**Size:** 627 KB unzipped
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.10.2
+**Version:** 2026.12.10.3
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.8.3/BlindSkills.zip) {#db-blindskills}
 
@@ -459,7 +459,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.8.2
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.10.1/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.10.2/RadioTrail.zip) {#db-radiotrail}
 
 About 18,700 English-language internet radio stations to find by name, place or genre and play.
 
@@ -473,7 +473,7 @@ About 18,700 English-language internet radio stations to find by name, place or 
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.10.1
+**Version:** 2026.12.10.2
 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.8.2/RecipeTrail.zip) {#db-recipetrail}
 
@@ -669,7 +669,7 @@ Largest first, by size unzipped.
 - [ArtAwards](#db-artawards) (2.0 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [TechTraining](#db-techtraining) (1.4 MB)
-- [BlindCreations](#db-blindcreations) (623 KB)
+- [BlindCreations](#db-blindcreations) (627 KB)
 - [SpeechImpact](#db-speechimpact) (520 KB)
 - [MusicTrail](#db-musictrail) (340 KB)
 - [JobTrail](#db-jobtrail) (336 KB)
