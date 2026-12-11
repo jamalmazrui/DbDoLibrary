@@ -48,7 +48,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - Together they are a 131 MB download that unzips to 460 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 7 databases are searched by whole words with full-text search.
 - Together they carry 170 views, 48 reports and 141 saved searches and scripts, each one a key or a menu away in DbDo.
-- 10 spoken tutorials run 43 minutes in all.
+- 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
 
@@ -137,7 +137,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.10.1
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.8.3/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.10.1/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
@@ -149,7 +149,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.8.3
+**Version:** 2026.12.10.1
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.8.3/BlindSkills.zip) {#db-blindskills}
 
@@ -165,7 +165,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Version:** 2026.12.8.3
 
-### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.10.2/BlindVibeCoding.zip) {#db-blindvibecoding}
+### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.10.3/BlindVibeCoding.zip) {#db-blindvibecoding}
 
 A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
 
@@ -177,7 +177,7 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 **Source:** [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.10.2
+**Version:** 2026.12.10.3
 
 ### [BookAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.8.2/BookAwards.zip) {#db-bookawards}
 
@@ -523,7 +523,7 @@ The sample trading company database that many SQL tutorials use, for practicing 
 
 ## DbDo Tutorials (10) {#tutorials}
 
-10 spoken walks, 43 minutes in all, teach DbDo through the databases above. Two voices take them: a host who says what she does, and a second voice playing the screen reader, so you hear what you would hear. Each heading opens the walk's recording, an mp3 file; Transcript is every word, with the keys pressed.
+10 spoken walks, 45 minutes in all, teach DbDo through the databases above. Two voices take them: a host who says what she does, and a second voice playing the screen reader, so you hear what you would hear. Each heading opens the walk's recording, an mp3 file; Transcript is every word, with the keys pressed.
 
 ### [0 - Overview](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/0_Overview.mp3) {#walk-0}
 
@@ -603,7 +603,7 @@ What to carry away, the words DbDo uses, and the help built in.
 
 [Transcript](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md#9---conclusion)
 
-**Length:** 3 minutes
+**Length:** 5 minutes
 
 ## Notes {#notes}
 
