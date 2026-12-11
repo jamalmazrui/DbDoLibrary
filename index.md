@@ -141,7 +141,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 553 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 556 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
