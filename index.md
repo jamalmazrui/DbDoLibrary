@@ -137,11 +137,11 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.10.1
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.10.1/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.10.2/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 556 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 557 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -149,7 +149,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.10.1
+**Version:** 2026.12.10.2
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.8.3/BlindSkills.zip) {#db-blindskills}
 
@@ -459,13 +459,13 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.8.2
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.8.2/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.10.1/RadioTrail.zip) {#db-radiotrail}
 
 About 18,700 English-language internet radio stations to find by name, place or genre and play.
 
 **Comes with DbDo:** yes
 
-**Holds:** 18,662 records in 1 table, searched by full text; 6 views, 3 reports, 3 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 18,660 records in 1 table, searched by full text; 6 views, 3 reports, 3 saved searches and scripts, and statistics and graphics examples.
 
 **License:** Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 
@@ -473,7 +473,7 @@ About 18,700 English-language internet radio stations to find by name, place or 
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.8.2
+**Version:** 2026.12.10.1
 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.8.2/RecipeTrail.zip) {#db-recipetrail}
 
