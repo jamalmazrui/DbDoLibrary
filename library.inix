@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-10. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-11. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -91,12 +91,12 @@ title=BlindCreations
 kind=knowledge base
 offer=recommended
 summary=About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
-version=2026.12.10.3
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.10.3/BlindCreations.zip
-size=153403
-sha256=bd0d63934294a8a876775dd654058f01c0c231c1a5c93a8c6165d8acaf24cd89
-dbSize=626688
-dbSha256=209f21a059205edcc7c1f919c2a92bba11e0650429988b60f88b71c24bc4d4e6
+version=2026.12.11.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.11.1/BlindCreations.zip
+size=154683
+sha256=5ed4faf134f9afc1d3b08f4cf8d21cbe2852cae5f5c3dcadb99ccf41433e97cb
+dbSize=634880
+dbSha256=27e8e389fa9f4731f67bd871017ed733fd0f538ec9148316bfea746e0028ed9a
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
@@ -221,6 +221,40 @@ dbSize=31277056
 dbSha256=1dd1e3d8c35ed5c7cc83bcb9458b71e63eb97283db7f1d2aeb75e35b2205edff
 license=Public documents from government agencies and nonprofits, shared for their educational purposes
 source=Jamal Mazrui's Disability Employment collection
+
+[Doors]
+title=Doors
+kind=knowledge base
+offer=extra
+summary=The Doors' whole music career: releases, tracks, recordings, songs and their writers, the members and everyone credited, and concerts.
+version=2026.12.11.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/Doors-2026.12.11.1/Doors.zip
+size=1080327
+sha256=42875b6f03ae505836861c464c81fd24e4ff4996dcf7770fd4b834c15f5d7863
+dbSize=9244672
+dbSha256=d8b2405d2335b7d2f8447e4e6b2eeb0591da4204203471b898c1ec864083adbc
+license=CC0 1.0
+licenseUrl=https://creativecommons.org/publicdomain/zero/1.0/
+source=MusicBrainz
+sourceUrl=https://musicbrainz.org
+notice=Releases, tracks, recordings, songs, credits and events from MusicBrainz (musicbrainz.org), the open music encyclopedia of the MetaBrainz Foundation, whose core data is in the public domain under CC0. Each record's url is its source.
+
+[Eagles]
+title=Eagles
+kind=knowledge base
+offer=extra
+summary=The Eagles' whole music career: releases, tracks, recordings, songs and their writers, the members and everyone credited, and concerts.
+version=2026.12.11.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/Eagles-2026.12.11.1/Eagles.zip
+size=425232
+sha256=95f03a69bab8943ee02001b33dc24ed71065c60e4ad4a5b391a8741144dcbaa0
+dbSize=3313664
+dbSha256=df4909b40ae02d33876bf2b0c5492ed72cc4c3368e60918e4d64f040205b16c9
+license=CC0 1.0
+licenseUrl=https://creativecommons.org/publicdomain/zero/1.0/
+source=MusicBrainz
+sourceUrl=https://musicbrainz.org
+notice=Releases, tracks, recordings, songs, credits and events from MusicBrainz (musicbrainz.org), the open music encyclopedia of the MetaBrainz Foundation, whose core data is in the public domain under CC0. Each record's url is its source.
 
 [FilmAwards]
 title=FilmAwards
@@ -397,6 +431,23 @@ dbSize=155648
 dbSha256=ce5de21dff57181bd6247811e0ecba7e3754e0bc8bc5d4b65451a2b20f70c148
 license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
+
+[RollingStones]
+title=RollingStones
+kind=knowledge base
+offer=extra
+summary=The Rolling Stones' whole music career: releases, tracks, recordings, songs and their writers, the members and everyone credited, and concerts.
+version=2026.12.11.2
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RollingStones-2026.12.11.2/RollingStones.zip
+size=5082066
+sha256=9f1e4467ff6918de15c9c4c2906a20f5005b65e330cafb47f9c36a6a1b031012
+dbSize=41648128
+dbSha256=ac65fdacc5d7f7ad3ac45fd948e9ef04013f2c72dc4eab474ae983dfbca9dbf3
+license=CC0 1.0
+licenseUrl=https://creativecommons.org/publicdomain/zero/1.0/
+source=MusicBrainz
+sourceUrl=https://musicbrainz.org
+notice=Releases, tracks, recordings, songs, credits and events from MusicBrainz (musicbrainz.org), the open music encyclopedia of the MetaBrainz Foundation, whose core data is in the public domain under CC0. Each record's url is its source.
 
 [ScienceAwards]
 title=ScienceAwards
