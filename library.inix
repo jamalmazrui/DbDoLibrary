@@ -52,6 +52,23 @@ source=The Ali Mazrui Sharable Collection, by Jamal Mazrui
 sourceUrl=https://github.com/JamalMazrui/AliMazrui
 notice=The Ali Mazrui Sharable Collection, distributed by his son, Jamal Mazrui, under CC BY-ND 4.0. Each document is converted to Markdown for reading by ear or by touch, a change of format only; its PDF in the repository is the document as published.
 
+[AmericanPlaces]
+title=AmericanPlaces
+kind=knowledge base
+offer=extra
+summary=Every state, county, city, town and ZIP code area of the United States and Puerto Rico, with population, area, and the places nearest each, how far and which way.
+version=2026.12.12.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/AmericanPlaces-2026.12.12.1/AmericanPlaces.zip
+size=15730213
+sha256=8c3a338a114f8c3ebc09d9f492232fdb0f1f405af80130723f16b2a4035c40be
+dbSize=66514944
+dbSha256=42c1e036fea2a2f797788785a43c16ab4638230df5c730eed4e55e906636b778
+license=Public domain: works of the U.S. government, from the Census Bureau
+licenseUrl=https://www.usa.gov/government-copyright
+source=U.S. Census Bureau: Gazetteer files and population estimates
+sourceUrl=https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html
+notice=AmericanPlaces, made for Jamal Mazrui from the U.S. Census Bureau's 2025 Gazetteer files and 2025 population estimates. The nearest places, their distances and directions are worked out from the centers the Gazetteer gives.
+
 [ArtAwards]
 title=ArtAwards
 kind=knowledge base
@@ -91,12 +108,12 @@ title=BestBooks
 kind=knowledge base
 offer=extra
 summary=The books Publishers Weekly and TIME named the best of the year, each linked to the lists that chose it, with a status to keep your own reading list.
-version=2026.12.12.3
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.12.3/BestBooks.zip
-size=81021
-sha256=e4ef4a0e683b8235ef7a2a49ff3f4eee56f98e7419e9f715fe2583ff9c794c84
-dbSize=446464
-dbSha256=aea81fe0a8f596f0083b6ba0914ad46300b0b63b848b37036987e6463b185998
+version=2026.12.12.4
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.12.4/BestBooks.zip
+size=103883
+sha256=55ebeb2d28029ff9bc324f3594dfc888908916cf17698ae50a99a92fe83d6111
+dbSize=520192
+dbSha256=1ba9ffbdd7e1cfd27d7de910de4fa8b246d67fcec520f43812feff30773922af
 license=CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Publishers Weekly's Best Books lists and TIME's lists of the best books of the year
