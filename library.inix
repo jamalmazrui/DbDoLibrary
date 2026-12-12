@@ -422,15 +422,18 @@ sourceUrl=https://www.radio-browser.info/
 title=RecipeTrail
 kind=trail
 offer=extra
-summary=Your own recipe box, with a shopping list made from the recipes you mark.
-version=2026.12.11.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.11.1/RecipeTrail.zip
-size=24831
-sha256=fc2cb4546957ff164a99aac949876134402c72ce8261171f95e3d7279a62cccf
-dbSize=155648
-dbSha256=c05c352f448e1e1775888cc204c390b2bb40d3640f539014d3e31eb4d4f6bef1
-license=MIT License (DbDo)
-source=DbDo, by Jamal Mazrui
+summary=Recipes of the Swahili coast of Mombasa, Kenya, and of Yorkshire, England, with a shopping list made from the recipes you mark.
+version=2026.12.11.3
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.11.3/RecipeTrail.zip
+size=75414
+sha256=304daa18a97d610e0c49077820a358ec9486835e927e1f797d8966b383c04a04
+dbSize=331776
+dbSha256=4b052f0f88bf8b10f190998f3914dceb9b9bfa26bb3a5adda69e7ed125964f67
+license=CC BY-SA 4.0 for the recipes from the Wikibooks Cookbook; public domain for those from the 1905 cookery book; DbDo's MIT License for the rest
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=The Wikibooks Cookbook, and The "Ideal" Cookery Book (1905) through Project Gutenberg
+sourceUrl=https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents
+notice=Most recipes come from the Wikibooks Cookbook, written by its contributors and shared under CC BY-SA 4.0; a few Yorkshire ones come from The "Ideal" Cookery Book of 1905, in the public domain, through Project Gutenberg. Each recipe's notes name and link its source. Changes: turned into Markdown, and ingredients split into their own table.
 
 [RollingStones]
 title=RollingStones
