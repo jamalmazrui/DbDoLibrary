@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-11. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-12. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -121,12 +121,12 @@ title=BlindVibeCoding
 kind=knowledge base
 offer=recommended
 summary=A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
-version=2026.12.11.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.11.1/BlindVibeCoding.zip
-size=417245
-sha256=f514612c86a72dac5232eae9eff5b549b1585ed772d67662c4901d63b4b51cf0
+version=2026.12.12.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.12.1/BlindVibeCoding.zip
+size=416982
+sha256=69b3d32a2a713b27d49a81ee3f1cf6c870a15bcc9ddca5c90248832e2cb77542
 dbSize=1617920
-dbSha256=669f7f4e9969d72063dc5255e11007be62557e39309bd01cb08291fe5aa69c86
+dbSha256=4e735212bf28fc5241afedb5201451fc2ba18eeec73d53f7fe6e3d1b7141d984
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Vibe Coding collection
