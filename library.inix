@@ -373,6 +373,23 @@ source=MusicBrainz, Wikipedia and YouTube
 sourceUrl=https://musicbrainz.org
 notice=Releases, tracks, recordings, songs and credits from MusicBrainz (musicbrainz.org), the open music encyclopedia of the MetaBrainz Foundation, whose core data is in the public domain under CC0. Events, videos and screen works from Wikipedia (CC BY-SA 4.0) and YouTube. Each record's url is its source.
 
+[MLB]
+title=MLB
+kind=knowledge base
+offer=extra
+summary=Major League Baseball from 1871 on, with the Negro Leagues: every player, team season, batting, pitching and fielding line, manager, award, Hall of Fame ballot, postseason series and ballpark.
+version=2026.12.12.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MLB-2026.12.12.1/MLB.zip
+size=34307024
+sha256=7d8f851b77ca5bdbb2dc5072cd11664ca7d18fed434507989198a192828ad222
+dbSize=143462400
+dbSha256=976f6ebd29c33a1a8d5d1c7c2a2a5bde12e138c3e16b4bd3553af9bfb5a52e5d
+license=Creative Commons Attribution-ShareAlike 3.0 Unported
+licenseUrl=https://creativecommons.org/licenses/by-sa/3.0/
+source=The Lahman Baseball Database (SABR), through SABR's Lahman release and the Baseball Databank copy at github.com/aarbizu/baseballdatabank
+sourceUrl=https://sabr.org/lahman-database/
+notice=MLB, made for Jamal Mazrui from the Lahman Baseball Database (seasons 1871 to 2025), copyright Sean Lahman and SABR, through SABR's Lahman release and the Baseball Databank copy at github.com/aarbizu/baseballdatabank, under CC BY-SA 3.0; this database is shared under the same license. Negro Leagues statistics are licensed by the Lahman database from Seamheads.com. The ballparks and home games are based on Retrosheet's: the information used here was obtained free of charge from and is copyrighted by Retrosheet; interested parties may contact Retrosheet at www.retrosheet.org. Career summaries and the averages are worked out by the builder.
+
 [MusicAwards]
 title=MusicAwards
 kind=knowledge base
