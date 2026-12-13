@@ -42,7 +42,7 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
 - **TechTraining** -- About 1,170 free audio and video presentations on technology and accessibility, ready to play. (398 KB download; version 2026.12.11.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Tech Training directory)
   1,167 records in 1 table, searched by full text; 4 views, 2 saved searches and scripts, and statistics and graphics examples.
 
-## Extras (21)
+## Extras (22)
 
 - **AmericanPlaces** -- Every state, county, city, town and ZIP code area of the United States and Puerto Rico, with population, area, and the places nearest each, how far and which way. (15.7 MB download; version 2026.12.12.1; license: [Public domain: works of the U.S. government, from the Census Bureau](https://www.usa.gov/government-copyright); source: [U.S. Census Bureau: Gazetteer files and population estimates](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html))
   69,415 records in 4 tables, searched by full text; 13 views, 4 saved searches and scripts, and statistics and graphics examples.
@@ -68,6 +68,8 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
   5,178 records in 3 tables, searched by full text; 5 views, 5 saved searches and scripts, and statistics and graphics examples.
 - **MichaelJackson** -- Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: releases, tracks, recordings, songs and credits. (1.9 MB download; version 2026.12.12.1; license: [CC0 1.0 for the MusicBrainz data; facts from Wikipedia under CC BY-SA 4.0](https://creativecommons.org/publicdomain/zero/1.0/); source: [MusicBrainz, Wikipedia and YouTube](https://musicbrainz.org))
   8,891 records in 8 tables, searched by full text; 5 views, 10 saved searches and scripts, and statistics and graphics examples.
+- **MLB** -- Major League Baseball from 1871 on, with the Negro Leagues: every player, team season, batting, pitching and fielding line, manager, award, Hall of Fame ballot, postseason series and ballpark. (34.3 MB download; version 2026.12.12.1; license: [Creative Commons Attribution-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/); source: [The Lahman Baseball Database (SABR), through SABR's Lahman release and the Baseball Databank copy at github.com/aarbizu/baseballdatabank](https://sabr.org/lahman-database/))
+  433,236 records in 12 tables, searched by full text; 11 views, 1 saved search or script, and statistics and graphics examples.
 - **MusicAwards** -- English-language songs, recordings and albums that won a Grammy or another top music prize, each win linked to its prize. (1.0 MB download; version 2026.12.12.3; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/))
   2,419 records in 4 tables, searched by full text; 8 views, 5 saved searches and scripts, and statistics and graphics examples.
 - **northwind** -- The sample trading company database that many SQL tutorials use, for practicing queries. (27 KB download; version 2026.12.11.1; license: A widely shared sample database, included under Jamal Mazrui's standing authorization; source: Microsoft's Northwind sample database)
