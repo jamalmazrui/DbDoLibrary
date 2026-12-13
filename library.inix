@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-12. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-13. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -378,17 +378,17 @@ title=MLB
 kind=knowledge base
 offer=extra
 summary=Major League Baseball from 1871 on, with the Negro Leagues: every player, team season, batting, pitching and fielding line, manager, award, Hall of Fame ballot, postseason series and ballpark.
-version=2026.12.12.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MLB-2026.12.12.2/MLB.zip
-size=34309584
-sha256=4dee849dd986cd1e9c4ad30d2989b949eea5f9a8fca9677b80265e68c95b0ab9
-dbSize=143462400
-dbSha256=7ec4c93b36e5202f59785d8ca5922e5ddce1a0f5f7bf2fe0615ac1308710d73e
+version=2026.12.13.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MLB-2026.12.13.1/MLB.zip
+size=35324924
+sha256=8df3b41f6333eec48f1478a1600cd4f8cf12e97c28ffe01f82e7decc9151d369
+dbSize=149839872
+dbSha256=911c547b12c5eeb601556b8d4655c3ae48feace70edc8f47f2468c7f8d6f0411
 license=Creative Commons Attribution-ShareAlike 3.0 Unported
 licenseUrl=https://creativecommons.org/licenses/by-sa/3.0/
-source=The Lahman Baseball Database (SABR), through SABR's Lahman release and the Baseball Databank copy at github.com/aarbizu/baseballdatabank
+source=The Lahman Baseball Database (SABR), through SABR's Lahman release
 sourceUrl=https://sabr.org/lahman-database/
-notice=MLB, made for Jamal Mazrui from the Lahman Baseball Database (seasons 1871 to 2025), copyright Sean Lahman and SABR, through SABR's Lahman release and the Baseball Databank copy at github.com/aarbizu/baseballdatabank, under CC BY-SA 3.0; this database is shared under the same license. Negro Leagues statistics are licensed by the Lahman database from Seamheads.com. The ballparks and home games are based on Retrosheet's: the information used here was obtained free of charge from and is copyrighted by Retrosheet; interested parties may contact Retrosheet at www.retrosheet.org. Career summaries and the averages are worked out by the builder.
+notice=MLB, made for Jamal Mazrui from the Lahman Baseball Database (seasons 1871 to 2025), copyright Sean Lahman and SABR, through SABR's Lahman release, under CC BY-SA 3.0; this database is shared under the same license. Negro Leagues statistics are licensed by the Lahman database from Seamheads.com. The ballparks and home games are based on Retrosheet's: the information used here was obtained free of charge from and is copyrighted by Retrosheet; interested parties may contact Retrosheet at www.retrosheet.org. Career summaries and the averages are worked out by the builder.
 
 [MusicAwards]
 title=MusicAwards
