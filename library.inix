@@ -413,12 +413,12 @@ kind=trail
 offer=recommended
 ship=yes
 summary=100 great albums of ten genres and the musicians who made them.
-version=2026.12.11.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.12.11.1/MusicTrail.zip
-size=79953
-sha256=fcbe49d4408f63f7ea65902b155e591f93130e46618a390fb8569053d05889b6
+version=2026.12.13.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.12.13.1/MusicTrail.zip
+size=79490
+sha256=025a73f5b2f86398dd717719dec4d8bb962b204dcbe2457f2fb0ff5c54ac4e2c
 dbSize=339968
-dbSha256=5c5b03e2d22caf9ea36719d1ba93c49ebc58fba408c6cfc68c494ed0cd06255a
+dbSha256=4af623b9ea1215183b00f4f42bfcbd5b8896d2831c3e629fce608e0b28e230e7
 license=MIT License (DbDo)
 source=DbDo, by Jamal Mazrui
 
