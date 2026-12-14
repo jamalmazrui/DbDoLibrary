@@ -379,7 +379,7 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
 
-**Holds:** 43 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 62 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
