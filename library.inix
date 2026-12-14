@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-13. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-14. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -452,6 +452,22 @@ dbSize=233472
 dbSha256=7630871ee455ec92239c4edd97967698f40cc9e2ba656341a5b50413bba2b86b
 license=A widely shared sample database, included under Jamal Mazrui's standing authorization
 source=Microsoft's Northwind sample database
+
+[OpenKnowledge]
+title=OpenKnowledge
+kind=knowledge base
+offer=extra
+summary=Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
+version=2026.12.14.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.1/OpenKnowledge.zip
+size=23996
+sha256=c006498ca4d6e0fefd44ae16ff1283030a877b089ddf93e4d8a12f7224e3d82c
+dbSize=131072
+dbSha256=7560bcffcc4920bf276502377d6a456de5559794b94c2dd2ce07f4fb10bfd243
+license=CC BY-SA 4.0
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Jamal Mazrui's Open Knowledge directory
+sourceUrl=https://JamalMazrui.github.io/OpenKnowledge/
 
 [RadioTrail]
 title=RadioTrail
