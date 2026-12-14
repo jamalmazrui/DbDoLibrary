@@ -375,19 +375,19 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 **Version:** 2026.12.13.1
 
-### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.1/OpenKnowledge.zip) {#db-openknowledge}
+### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.2/OpenKnowledge.zip) {#db-openknowledge}
 
 Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
 
-**Holds:** 30 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 43 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 131 KB unzipped
+**Size:** 147 KB unzipped
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
-**Version:** 2026.12.14.1
+**Version:** 2026.12.14.2
 
 ### [RollingStones](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RollingStones-2026.12.13.1/RollingStones.zip) {#db-rollingstones}
 
@@ -821,6 +821,6 @@ Largest first, by size unzipped.
 - [chinook](#db-chinook) (254 KB)
 - [northwind](#db-northwind) (233 KB)
 - [BlindSkills](#db-blindskills) (205 KB)
+- [OpenKnowledge](#db-openknowledge) (147 KB)
 - [BookTrail](#db-booktrail) (131 KB)
-- [OpenKnowledge](#db-openknowledge) (131 KB)
 - [ContactTrail](#db-contacttrail) (119 KB)
