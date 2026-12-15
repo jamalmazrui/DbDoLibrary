@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 281 MB download that unzips to 1018 MB; the largest, [OpenGov](#db-opengov), unzips to 226 MB.
+- Together they are a 273 MB download that unzips to 999 MB; the largest, [OpenGov](#db-opengov), unzips to 206 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -389,19 +389,19 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 **Version:** 2026.12.13.1
 
-### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.14.2/OpenGov.zip) {#db-opengov}
+### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.15.3/OpenGov.zip) {#db-opengov}
 
-About 900 public documents on open, digital and accountable government, from OMB, GAO, NIST, GSA, the FCC, the Open Government Partnership and others, searched by full text.
+Nearly 900 public documents on open, digital and accountable government, from OMB, GAO, NIST, GSA, the FCC, the Open Government Partnership and others, searched by full text.
 
-**Holds:** 927 records in 2 tables, searched by full text; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 892 records in 2 tables, searched by full text; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** Public domain US government works, openly licensed works, and nonprofit public material, each under its own terms
 
-**Size:** 226 MB unzipped
+**Size:** 206 MB unzipped
 
 **Source:** [Jamal Mazrui's opengov_doc collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.14.2
+**Version:** 2026.12.15.3
 
 ### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.5/OpenKnowledge.zip) {#db-openknowledge}
 
@@ -829,7 +829,7 @@ What to carry away, the words DbDo uses, and the help built in.
 
 Largest first, by size unzipped.
 
-- [OpenGov](#db-opengov) (226 MB)
+- [OpenGov](#db-opengov) (206 MB)
 - [TalkingBookTopics](#db-talkingbooktopics) (152 MB)
 - [MLB](#db-mlb) (150 MB)
 - [AccessICT](#db-accessict) (114 MB)
