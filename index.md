@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 273 MB download that unzips to 999 MB; the largest, [OpenGov](#db-opengov), unzips to 206 MB.
+- Together they are a 222 MB download that unzips to 850 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -389,33 +389,33 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 **Version:** 2026.12.13.1
 
-### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.15.3/OpenGov.zip) {#db-opengov}
+### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.15.4/OpenGov.zip) {#db-opengov}
 
-Nearly 900 public documents on open, digital and accountable government, from OMB, GAO, NIST, GSA, the FCC, the Open Government Partnership and others, searched by full text.
+About 140 current public documents on open, digital and accountable government: laws and circulars in force, lasting GAO and NIST guides, plain language and usability materials, and recent broadband work, searched by full text.
 
-**Holds:** 892 records in 2 tables, searched by full text; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 159 records in 2 tables, searched by full text; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** Public domain US government works, openly licensed works, and nonprofit public material, each under its own terms
 
-**Size:** 206 MB unzipped
+**Size:** 58 MB unzipped
 
 **Source:** [Jamal Mazrui's opengov_doc collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.15.3
+**Version:** 2026.12.15.4
 
-### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.5/OpenKnowledge.zip) {#db-openknowledge}
+### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.15.1/OpenKnowledge.zip) {#db-openknowledge}
 
 Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
 
-**Holds:** 72 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 77 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 176 KB unzipped
+**Size:** 180 KB unzipped
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
-**Version:** 2026.12.14.5
+**Version:** 2026.12.15.1
 
 ### [Queen](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Queen-2026.12.14.1/Queen.zip) {#db-queen}
 
@@ -829,11 +829,11 @@ What to carry away, the words DbDo uses, and the help built in.
 
 Largest first, by size unzipped.
 
-- [OpenGov](#db-opengov) (206 MB)
 - [TalkingBookTopics](#db-talkingbooktopics) (152 MB)
 - [MLB](#db-mlb) (150 MB)
 - [AccessICT](#db-accessict) (114 MB)
 - [AmericanPlaces](#db-americanplaces) (67 MB)
+- [OpenGov](#db-opengov) (58 MB)
 - [RollingStones](#db-rollingstones) (42 MB)
 - [RadioTrail](#db-radiotrail) (41 MB)
 - [DisabilityEmployment](#db-disabilityemployment) (31 MB)
@@ -869,6 +869,6 @@ Largest first, by size unzipped.
 - [chinook](#db-chinook) (254 KB)
 - [northwind](#db-northwind) (233 KB)
 - [BlindSkills](#db-blindskills) (205 KB)
-- [OpenKnowledge](#db-openknowledge) (176 KB)
+- [OpenKnowledge](#db-openknowledge) (180 KB)
 - [BookTrail](#db-booktrail) (131 KB)
 - [ContactTrail](#db-contacttrail) (119 KB)
