@@ -1,6 +1,6 @@
 ---
 title: "DbDo Library"
-subtitle: "A Directory of 42 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
+subtitle: "A Directory of 43 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
 description: "Free knowledgebases and trails, ready-made databases for DbDo, each heading a direct download, with what each holds, its size, license and source, and the spoken tutorials that teach DbDo."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -17,7 +17,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-DbDo Library is a directory of 42 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
+DbDo Library is a directory of 43 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
 
 Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order, among them what it holds and does: its records and tables, and the views, reports and saved searches it carries. 6 of them come with DbDo itself; the rest are a download away.
 
@@ -33,7 +33,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - [By the Numbers](#by-the-numbers)
 - [Getting DbDo](#getting-the-app)
 - [Getting a Database](#getting-a-database)
-- [Knowledgebases (34)](#kind-knowledgebase)
+- [Knowledgebases (35)](#kind-knowledgebase)
 - [Trails (6)](#kind-trail)
 - [Samples (2)](#kind-sample)
 - [DbDo Tutorials (10)](#tutorials)
@@ -43,11 +43,11 @@ The databases belong to their sources, under the licenses each names. This direc
 
 ## By the Numbers {#by-the-numbers}
 
-- 42 databases in 3 groups: 34 knowledgebases, 6 trails, 2 samples.
-- 6 databases come with DbDo; the other 36 are downloaded from inside it or from this page.
-- Together they are a 201 MB download that unzips to 793 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
-- 7 databases are searched by whole words with full-text search.
-- Together they carry 263 views, 0 reports and 216 saved searches and scripts, each one a key or a menu away in DbDo.
+- 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
+- 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
+- Together they are a 281 MB download that unzips to 1018 MB; the largest, [OpenGov](#db-opengov), unzips to 226 MB.
+- 8 databases are searched by whole words with full-text search.
+- Together they carry 266 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -63,7 +63,7 @@ Each heading below links to a database's zip file. There are two ways to bring o
 - **Copy its address, then paste it.** On a database's heading, press Shift+F10 for the browser's context menu and choose Copy link (in Chrome, Copy link address). In DbDo, press Control+Shift+G for Get Database, paste the address into Source path or url with Control+V, and press Control+Enter. DbDo downloads the database, checks it and opens it.
 - **Download it, then install it.** Press Enter on a database's heading to download its zip file. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the zip you downloaded. DbDo checks the database, copies it into its own folder and opens it.
 
-## Knowledgebases (34) {#kind-knowledgebase}
+## Knowledgebases (35) {#kind-knowledgebase}
 
 Collections to search and read, most of them searched by whole words with full-text search.
 
@@ -389,11 +389,25 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 **Version:** 2026.12.13.1
 
-### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.4/OpenKnowledge.zip) {#db-openknowledge}
+### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.14.2/OpenGov.zip) {#db-opengov}
+
+About 900 public documents on open, digital and accountable government, from OMB, GAO, NIST, GSA, the FCC, the Open Government Partnership and others, searched by full text.
+
+**Holds:** 927 records in 2 tables, searched by full text; 3 views, 1 saved search or script, and statistics and graphics examples.
+
+**License:** Public domain US government works, openly licensed works, and nonprofit public material, each under its own terms
+
+**Size:** 226 MB unzipped
+
+**Source:** [Jamal Mazrui's opengov_doc collection](https://github.com/JamalMazrui/DbDo)
+
+**Version:** 2026.12.14.2
+
+### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.5/OpenKnowledge.zip) {#db-openknowledge}
 
 Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
 
-**Holds:** 71 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 72 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -401,7 +415,7 @@ Large English collections of books, recordings, encyclopedias, textbooks, lesson
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
-**Version:** 2026.12.14.4
+**Version:** 2026.12.14.5
 
 ### [Queen](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Queen-2026.12.14.1/Queen.zip) {#db-queen}
 
@@ -796,6 +810,7 @@ What to carry away, the words DbDo uses, and the help built in.
 - [MusicTrail](#db-musictrail)
 - [NFBResolutions](#db-nfbresolutions)
 - [northwind](#db-northwind)
+- [OpenGov](#db-opengov)
 - [OpenKnowledge](#db-openknowledge)
 - [Queen](#db-queen)
 - [RadioTrail](#db-radiotrail)
@@ -814,6 +829,7 @@ What to carry away, the words DbDo uses, and the help built in.
 
 Largest first, by size unzipped.
 
+- [OpenGov](#db-opengov) (226 MB)
 - [TalkingBookTopics](#db-talkingbooktopics) (152 MB)
 - [MLB](#db-mlb) (150 MB)
 - [AccessICT](#db-accessict) (114 MB)
