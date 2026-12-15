@@ -360,18 +360,18 @@ notice=Releases, tracks, recordings, songs, credits and events from MusicBrainz 
 title=LifeSkills
 kind=knowledge base
 offer=recommended
-summary=Free, secular practice in planning, learning, careers, money, stress and more: 14 practice paths and 48 free sources.
-version=2026.12.13.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.13.1/LifeSkills.zip
-size=74878
-sha256=0a9dc003e849c58fa30d8cc591804a06100d45ea3802ea1641eebb0b053954eb
-dbSize=389120
-dbSha256=e2ed8d744a4744ac3aec0ed0eaf62cdf15fa57b855bba2aecb26c4c30d185c4a
+summary=Free, secular practice in planning, learning, careers, money, stress and more: 14 practice paths, 48 free sources and 12 open readings in full.
+version=2026.12.14.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.14.1/LifeSkills.zip
+size=1630051
+sha256=6fcc39624301c05912ed7cbe0ae55171f9004e32c3b85ebbec77164537b37bb4
+dbSize=4120576
+dbSha256=c7757c28b1e6dd409d339de3424db332819dce5298ed6826ac32a9d75717ffe1
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's LifeSkills catalogue
 sourceUrl=https://github.com/JamalMazrui/DbDo
-notice=LifeSkills, by Jamal Mazrui: its paths, summaries and exercises are original, shared under CC BY-SA 4.0. Each source belongs to its publisher; the database holds only its title, credits and link.
+notice=LifeSkills, by Jamal Mazrui: its paths, summaries and exercises are original, shared under CC BY-SA 4.0. Each source belongs to its publisher; the database holds only its title, credits and link. The readings are the exception: each is public domain or openly licensed, and holds its full text under the license named with it.
 
 [MichaelJackson]
 title=MichaelJackson
