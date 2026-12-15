@@ -151,25 +151,25 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.13.1/BestBooks.zip) {#db-bestbooks}
+### [BestBooks](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.15.1/BestBooks.zip) {#db-bestbooks}
 
 The books Publishers Weekly and TIME named the best of the year, each linked to the lists that chose it, with a status to keep your own reading list.
 
 **Holds:** 226 records in 3 tables, searched by full text; 14 views, 5 saved searches and scripts, and statistics and graphics examples.
 
-**License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database](https://creativecommons.org/licenses/by-sa/4.0/)
+**License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 541 KB unzipped
+**Size:** 598 KB unzipped
 
 **Source:** [Publishers Weekly's Best Books lists and TIME's lists of the best books of the year](https://best-books.publishersweekly.com/pw/best-books/2026/top-10)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.15.1
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.13.1/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 564 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 565 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -177,7 +177,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.15.1
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.13.1/BlindSkills.zip) {#db-blindskills}
 
@@ -193,7 +193,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Version:** 2026.12.13.1
 
-### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.13.5/BlindVibeCoding.zip) {#db-blindvibecoding}
+### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.15.1/BlindVibeCoding.zip) {#db-blindvibecoding}
 
 A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
 
@@ -205,7 +205,7 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 **Source:** [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.13.5
+**Version:** 2026.12.15.1
 
 ### [BookAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.13.1/BookAwards.zip) {#db-bookawards}
 
@@ -861,7 +861,7 @@ Largest first, by size unzipped.
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [TechTraining](#db-techtraining) (1.4 MB)
 - [BlindCreations](#db-blindcreations) (643 KB)
-- [BestBooks](#db-bestbooks) (541 KB)
+- [BestBooks](#db-bestbooks) (598 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
 - [RecipeTrail](#db-recipetrail) (348 KB)
