@@ -403,19 +403,19 @@ About 140 current public documents on open, digital and accountable government: 
 
 **Version:** 2026.12.15.4
 
-### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.15.1/OpenKnowledge.zip) {#db-openknowledge}
+### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.15.2/OpenKnowledge.zip) {#db-openknowledge}
 
-Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
+Large English collections of books, recordings, encyclopedias, textbooks, lessons, research, historic places and public records that anyone may download, reuse and share, each with what reuse asks.
 
 **Holds:** 82 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 180 KB unzipped
+**Size:** 193 KB unzipped
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
-**Version:** 2026.12.15.1
+**Version:** 2026.12.15.2
 
 ### [Queen](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Queen-2026.12.14.1/Queen.zip) {#db-queen}
 
@@ -869,6 +869,6 @@ Largest first, by size unzipped.
 - [chinook](#db-chinook) (254 KB)
 - [northwind](#db-northwind) (233 KB)
 - [BlindSkills](#db-blindskills) (205 KB)
-- [OpenKnowledge](#db-openknowledge) (180 KB)
+- [OpenKnowledge](#db-openknowledge) (193 KB)
 - [BookTrail](#db-booktrail) (131 KB)
 - [ContactTrail](#db-contacttrail) (119 KB)
