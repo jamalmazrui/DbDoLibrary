@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-14. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-15. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -470,17 +470,33 @@ dbSha256=7630871ee455ec92239c4edd97967698f40cc9e2ba656341a5b50413bba2b86b
 license=A widely shared sample database, included under Jamal Mazrui's standing authorization
 source=Microsoft's Northwind sample database
 
+[OpenGov]
+title=OpenGov
+kind=knowledge base
+offer=extra
+summary=About 900 public documents on open, digital and accountable government, from OMB, GAO, NIST, GSA, the FCC, the Open Government Partnership and others, searched by full text.
+version=2026.12.14.2
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.14.2/OpenGov.zip
+size=79405891
+sha256=b48798de1341b741522e6a6ac109da0bdc4d3c6a6204072780df45a50a7e1376
+dbSize=225615872
+dbSha256=6144f9083136d17546b7a62d8c5646d7f2a39236f70addafb3525af91f3c0310
+license=Public domain US government works, openly licensed works, and nonprofit public material, each under its own terms
+source=Jamal Mazrui's opengov_doc collection
+sourceUrl=https://github.com/JamalMazrui/DbDo
+notice=OpenGov holds public documents from Jamal Mazrui's opengov_doc collection: US federal government works, which are in the public domain in the United States; works whose own text gives an open license, such as Creative Commons, the Open Government Licence or the GNU MIT License, which applies to each; and public reports of the Open Government Partnership and the Benton Institute, shared for their public purpose. Company papers and works marked all rights reserved are left out.
+
 [OpenKnowledge]
 title=OpenKnowledge
 kind=knowledge base
 offer=extra
 summary=Large English collections of books, recordings, encyclopedias, textbooks, lessons, research and public records that anyone may download, reuse and share, each with what reuse asks.
-version=2026.12.14.4
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.4/OpenKnowledge.zip
-size=36623
-sha256=66e1af67e5680ececabbbb69db1ea7e605bf8444ee714f1ec63972f75e31eff9
+version=2026.12.14.5
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.14.5/OpenKnowledge.zip
+size=36780
+sha256=00a22d1dc52d02abacaca18c0507b1017da481966ef798f903a217cf8f8fff3e
 dbSize=176128
-dbSha256=255e82897b17c36ea2256f7964a134b025a540cca242c26cc9b20c627e927b38
+dbSha256=8d6fde85b11d25bb70517ef00391f9cd600583e68a2f395abf0292f1312348d9
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Open Knowledge directory
