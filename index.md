@@ -407,7 +407,7 @@ About 140 current public documents on open, digital and accountable government: 
 
 Large collections from around the world, cataloged in English, of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, pictures and films that anyone may download, reuse and share, each with what reuse asks.
 
-**Holds:** 106 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 107 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
