@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-15. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-16. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -491,12 +491,12 @@ title=OpenKnowledge
 kind=knowledge base
 offer=extra
 summary=Large collections from around the world, cataloged in English, of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, pictures and films that anyone may download, reuse and share, each with what reuse asks.
-version=2026.12.15.3
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.15.3/OpenKnowledge.zip
-size=47188
-sha256=1636559a9f115af7037ab2dd225408999773c080bb6dad73f1388c3f32fe527d
-dbSize=212992
-dbSha256=fc50a09341ca8bf57e3ce01cc0ca3573ccda0d2b03b945ac6b25487e45bcba25
+version=2026.12.16.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.16.1/OpenKnowledge.zip
+size=48145
+sha256=52aa934535bf62bdbbf1b71e748dc551135977eb9401e50b92d0a27c6affd4ef
+dbSize=217088
+dbSha256=36d40d13351d701e21028f9ed5a57e0d713cc4d7d0597baafe2906e6841f44b0
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Open Knowledge directory
