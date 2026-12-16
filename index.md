@@ -151,7 +151,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.15.1/BestBooks.zip) {#db-bestbooks}
+### [BestBooks](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.16.1/BestBooks.zip) {#db-bestbooks}
 
 The books Publishers Weekly and TIME named the best of the year, each linked to the lists that chose it, with a status to keep your own reading list.
 
@@ -159,11 +159,11 @@ The books Publishers Weekly and TIME named the best of the year, each linked to 
 
 **License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 598 KB unzipped
+**Size:** 831 KB unzipped
 
 **Source:** [Publishers Weekly's Best Books lists and TIME's lists of the best books of the year](https://best-books.publishersweekly.com/pw/best-books/2026/top-10)
 
-**Version:** 2026.12.15.1
+**Version:** 2026.12.16.1
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
 
@@ -403,7 +403,7 @@ About 140 current public documents on open, digital and accountable government: 
 
 **Version:** 2026.12.15.4
 
-### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.16.1/OpenKnowledge.zip) {#db-openknowledge}
+### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.16.2/OpenKnowledge.zip) {#db-openknowledge}
 
 Large collections from around the world, cataloged in English, of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, pictures and films that anyone may download, reuse and share, each with what reuse asks.
 
@@ -415,7 +415,7 @@ Large collections from around the world, cataloged in English, of books, recordi
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
-**Version:** 2026.12.16.1
+**Version:** 2026.12.16.2
 
 ### [Queen](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Queen-2026.12.14.1/Queen.zip) {#db-queen}
 
@@ -860,8 +860,8 @@ Largest first, by size unzipped.
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [TechTraining](#db-techtraining) (1.4 MB)
+- [BestBooks](#db-bestbooks) (831 KB)
 - [BlindCreations](#db-blindcreations) (643 KB)
-- [BestBooks](#db-bestbooks) (598 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
 - [RecipeTrail](#db-recipetrail) (348 KB)
