@@ -120,6 +120,23 @@ source=Publishers Weekly's Best Books lists and TIME's lists of the best books o
 sourceUrl=https://best-books.publishersweekly.com/pw/best-books/2026/top-10
 notice=BestBooks records which books Publishers Weekly and TIME named the best of the year, with links to their lists, and holds none of their text. Each book's summary is its publisher's description, as Google Books, Open Library or Apple Books gives it, and remains the publisher's. Made for Jamal Mazrui by ChatGPT, then by Claude for DbDo.
 
+[BestBooks2026]
+title=BestBooks2026
+kind=knowledge base
+offer=extra
+summary=The books Publishers Weekly and TIME named the best of 2026, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
+version=2026.12.16.3
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.3/BestBooks2026.zip
+size=300292
+sha256=3331c3a32680e77ece591461f187de91de88ec345d7a418c37c993213d198d56
+dbSize=1028096
+dbSha256=adb2a55116fa439c388c96ac964338440ba95012e7efb83dc39980a492096aab
+license=CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's
+licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
+source=Publishers Weekly's Best Books lists and TIME's lists of the best books of the year
+sourceUrl=https://best-books.publishersweekly.com/pw/best-books/2026/top-10
+notice=BestBooks2026 records which books Publishers Weekly and TIME named the best of the year, ranked by the open method its round-up report explains, with links to their lists, and holds none of their text. Each book's summary is its publisher's description, as Google Books, Open Library or Apple Books gives it, and remains the publisher's. Made for Jamal Mazrui by ChatGPT, then by Claude for DbDo.
+
 [BlindCreations]
 title=BlindCreations
 kind=knowledge base
