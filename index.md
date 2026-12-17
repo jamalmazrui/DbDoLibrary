@@ -1,6 +1,6 @@
 ---
 title: "DbDo Library"
-subtitle: "A Directory of 43 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
+subtitle: "A Directory of 44 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
 description: "Free knowledgebases and trails, ready-made databases for DbDo, each heading a direct download, with what each holds, its size, license and source, and the spoken tutorials that teach DbDo."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -17,7 +17,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-DbDo Library is a directory of 43 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
+DbDo Library is a directory of 44 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
 
 Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order, among them what it holds and does: its records and tables, and the views, reports and saved searches it carries. 6 of them come with DbDo itself; the rest are a download away.
 
@@ -33,7 +33,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - [By the Numbers](#by-the-numbers)
 - [Getting DbDo](#getting-the-app)
 - [Getting a Database](#getting-a-database)
-- [Knowledgebases (35)](#kind-knowledgebase)
+- [Knowledgebases (36)](#kind-knowledgebase)
 - [Trails (6)](#kind-trail)
 - [Samples (2)](#kind-sample)
 - [DbDo Tutorials (10)](#tutorials)
@@ -43,11 +43,11 @@ The databases belong to their sources, under the licenses each names. This direc
 
 ## By the Numbers {#by-the-numbers}
 
-- 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
-- 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 222 MB download that unzips to 850 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- 44 databases in 3 groups: 36 knowledgebases, 6 trails, 2 samples.
+- 6 databases come with DbDo; the other 38 are downloaded from inside it or from this page.
+- Together they are a 222 MB download that unzips to 851 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 252 views, 0 reports and 212 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 266 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -63,7 +63,7 @@ Each heading below links to a database's zip file. There are two ways to bring o
 - **Copy its address, then paste it.** On a database's heading, press Shift+F10 for the browser's context menu and choose Copy link (in Chrome, Copy link address). In DbDo, press Control+Shift+G for Get Database, paste the address into Source path or url with Control+V, and press Control+Enter. DbDo downloads the database, checks it and opens it.
 - **Download it, then install it.** Press Enter on a database's heading to download its zip file. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the zip you downloaded. DbDo checks the database, copies it into its own folder and opens it.
 
-## Knowledgebases (35) {#kind-knowledgebase}
+## Knowledgebases (36) {#kind-knowledgebase}
 
 Collections to search and read, most of them searched by whole words with full-text search.
 
@@ -162,6 +162,20 @@ The books Publishers Weekly and TIME named the best of the year, each linked to 
 **Source:** [Publishers Weekly's Best Books lists and TIME's lists of the best books of the year](https://best-books.publishersweekly.com/pw/best-books/2026/top-10)
 
 **Version:** 2026.12.16.1
+
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.3/BestBooks2026.zip) {#db-bestbooks2026}
+
+The books Publishers Weekly and TIME named the best of 2026, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
+
+**Holds:** 226 records in 3 tables, searched by full text; 14 views, 5 saved searches and scripts, and statistics and graphics examples.
+
+**License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's](https://creativecommons.org/licenses/by-sa/4.0/)
+
+**Size:** 1.0 MB unzipped
+
+**Source:** [Publishers Weekly's Best Books lists and TIME's lists of the best books of the year](https://best-books.publishersweekly.com/pw/best-books/2026/top-10)
+
+**Version:** 2026.12.16.3
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
 
@@ -786,6 +800,7 @@ What to carry away, the words DbDo uses, and the help built in.
 - [ArtAwards](#db-artawards)
 - [Beatles](#db-beatles)
 - [BestBooks](#db-bestbooks)
+- [BestBooks2026](#db-bestbooks2026)
 - [BlindCreations](#db-blindcreations)
 - [BlindSkills](#db-blindskills)
 - [BlindVibeCoding](#db-blindvibecoding)
@@ -858,6 +873,7 @@ Largest first, by size unzipped.
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [TechTraining](#db-techtraining) (1.4 MB)
+- [BestBooks2026](#db-bestbooks2026) (1.0 MB)
 - [BestBooks](#db-bestbooks) (831 KB)
 - [BlindCreations](#db-blindcreations) (643 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
