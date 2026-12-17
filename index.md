@@ -47,7 +47,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
 - Together they are a 222 MB download that unzips to 850 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 266 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 252 views, 0 reports and 212 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -154,8 +154,6 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 ### [BestBooks](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.16.1/BestBooks.zip) {#db-bestbooks}
 
 The books Publishers Weekly and TIME named the best of the year, each linked to the lists that chose it, with a status to keep your own reading list.
-
-**Holds:** 226 records in 3 tables, searched by full text; 14 views, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's](https://creativecommons.org/licenses/by-sa/4.0/)
 
