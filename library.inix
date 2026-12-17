@@ -124,17 +124,17 @@ notice=BestBooks records which books Publishers Weekly and TIME named the best o
 title=BestBooks2026
 kind=knowledge base
 offer=extra
-summary=The books qualifying year-end lists named the best of 2026, from Publishers Weekly, TIME, The Atlantic, The New Yorker and ABC Arts, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
-version=2026.12.16.5
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.5/BestBooks2026.zip
-size=183361
-sha256=192a7125ffc269c3e4f720abf79e67ff603346ddc5bab0347e20a65aa25998cf
-dbSize=856064
-dbSha256=ecb3426b99f267874c4f83f8a41a69628c0e61a2f66cb266acab52ce16d70183
+summary=The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
+version=2026.12.16.6
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.6/BestBooks2026.zip
+size=197380
+sha256=4c7eae394cbcb3d82fab1b0a46934bd5c679d5bf95cb8793a28c20bea318b52c
+dbSize=913408
+dbSha256=821064d647c7b8248f174dbbe68c21c3abcd502f957987ccc5103fd16d64e8e9
 license=CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
-source=Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia)
-sourceUrl=https://best-books.publishersweekly.com/pw/best-books/2026
+source=Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent
+sourceUrl=https://JamalMazrui.github.io/BestBooks2026/
 notice=BestBooks2026 records works chosen by qualifying year-end sources, ranked under the method in its report. Original topics serve as public summaries; edition links are searches or catalog records, not guarantees of accessibility.
 
 [BlindCreations]
