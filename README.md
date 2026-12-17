@@ -39,8 +39,8 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
   74 records in 3 tables, searched by full text; 4 views, 5 saved searches and scripts, and statistics and graphics examples.
 - **NFBResolutions** -- The resolutions of the National Federation of the Blind's conventions, its official policy year by year, searched by full text. (2.0 MB download; version 2026.12.13.1; license: [Public policy statements of the National Federation of the Blind, shared as the public documents they are meant to be](https://nfb.org/resolutions); source: [The National Federation of the Blind's resolutions pages and its Braille Monitor](https://nfb.org/resolutions))
   1,274 records in 4 tables, searched by full text; 7 views, 5 saved searches and scripts, and statistics and graphics examples.
-- **TechTraining** -- About 1,170 free audio and video presentations on technology and accessibility, ready to play. (426 KB download; version 2026.12.17.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Tech Training directory)
-  1,237 records in 1 table, searched by full text; 4 views, 2 saved searches and scripts, and statistics and graphics examples.
+- **TechTraining** -- About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable. (671 KB download; version 2026.12.17.2; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Tech Training directory)
+  1,237 records in 1 table, searched by full text; 4 views, 3 saved searches and scripts, and statistics and graphics examples.
 
 ## Extras (27)
 
