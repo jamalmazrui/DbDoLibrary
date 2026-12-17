@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-16. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-17. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -125,12 +125,12 @@ title=BestBooks2026
 kind=knowledge base
 offer=extra
 summary=The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
-version=2026.12.16.6
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.6/BestBooks2026.zip
-size=197380
-sha256=4c7eae394cbcb3d82fab1b0a46934bd5c679d5bf95cb8793a28c20bea318b52c
-dbSize=913408
-dbSha256=821064d647c7b8248f174dbbe68c21c3abcd502f957987ccc5103fd16d64e8e9
+version=2026.12.16.8
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.8/BestBooks2026.zip
+size=255662
+sha256=c9cfcc478e87b35d9880bad7ea79805a24540c3c1d242ce2465dea8d556edcdc
+dbSize=1163264
+dbSha256=50c41541251803bf9e88ac9439f867973f431dc30fa0fb91229cd653b39e58d0
 license=CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent
