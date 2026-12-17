@@ -47,7 +47,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - 6 databases come with DbDo; the other 38 are downloaded from inside it or from this page.
 - Together they are a 222 MB download that unzips to 851 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 266 views, 0 reports and 219 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 266 views, 0 reports and 212 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -163,19 +163,19 @@ The books Publishers Weekly and TIME named the best of the year, each linked to 
 
 **Version:** 2026.12.16.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.5/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.6/BestBooks2026.zip) {#db-bestbooks2026}
 
-The books qualifying year-end lists named the best of 2026, from Publishers Weekly, TIME, The Atlantic, The New Yorker and ABC Arts, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
+The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 431 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 551 records in 3 tables, searched by full text; 14 views.
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 856 KB unzipped
+**Size:** 913 KB unzipped
 
-**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia)](https://best-books.publishersweekly.com/pw/best-books/2026)
+**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.16.5
+**Version:** 2026.12.16.6
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
 
@@ -873,7 +873,7 @@ Largest first, by size unzipped.
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [TechTraining](#db-techtraining) (1.4 MB)
-- [BestBooks2026](#db-bestbooks2026) (856 KB)
+- [BestBooks2026](#db-bestbooks2026) (913 KB)
 - [BestBooks](#db-bestbooks) (831 KB)
 - [BlindCreations](#db-blindcreations) (643 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
