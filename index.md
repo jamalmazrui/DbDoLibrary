@@ -177,7 +177,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Version:** 2026.12.16.8
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.3/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
@@ -185,11 +185,11 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 643 KB unzipped
+**Size:** 647 KB unzipped
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.15.1
+**Version:** 2026.12.17.3
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.13.1/BlindSkills.zip) {#db-blindskills}
 
@@ -515,7 +515,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.13.1/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.1/TechTraining.zip) {#db-techtraining}
 
 About 1,170 free audio and video presentations on technology and accessibility, ready to play.
 
@@ -523,11 +523,11 @@ About 1,170 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.4 MB unzipped
+**Size:** 1.5 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -872,10 +872,10 @@ Largest first, by size unzipped.
 - [SportsAwards](#db-sportsawards) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
-- [TechTraining](#db-techtraining) (1.4 MB)
+- [TechTraining](#db-techtraining) (1.5 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.2 MB)
 - [BestBooks](#db-bestbooks) (831 KB)
-- [BlindCreations](#db-blindcreations) (643 KB)
+- [BlindCreations](#db-blindcreations) (647 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
 - [RecipeTrail](#db-recipetrail) (348 KB)
