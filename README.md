@@ -25,7 +25,7 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
   359 records in 2 tables, searched by full text; 3 views, 3 saved searches and scripts, and statistics and graphics examples.
 - **AliMazrui** -- Writings by and about Ali Mazrui, political scientist: essays, family newsletters, poems and tributes, searched by full text. (6.9 MB download; version 2026.12.13.1; license: [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/); source: [The Ali Mazrui Sharable Collection, by Jamal Mazrui](https://github.com/JamalMazrui/AliMazrui))
   162 records in 2 tables, searched by full text; 3 views, 4 saved searches and scripts, and statistics and graphics examples.
-- **BlindCreations** -- About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people. (157 KB download; version 2026.12.15.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories)
+- **BlindCreations** -- About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people. (159 KB download; version 2026.12.17.3; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories)
   573 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
 - **BlindSkills** -- 84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking. (38 KB download; version 2026.12.13.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Blind Skills directory)
   83 records in 1 table; 4 views, 4 saved searches and scripts, and statistics and graphics examples.
@@ -39,7 +39,7 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
   74 records in 3 tables, searched by full text; 4 views, 5 saved searches and scripts, and statistics and graphics examples.
 - **NFBResolutions** -- The resolutions of the National Federation of the Blind's conventions, its official policy year by year, searched by full text. (2.0 MB download; version 2026.12.13.1; license: [Public policy statements of the National Federation of the Blind, shared as the public documents they are meant to be](https://nfb.org/resolutions); source: [The National Federation of the Blind's resolutions pages and its Braille Monitor](https://nfb.org/resolutions))
   1,274 records in 4 tables, searched by full text; 7 views, 5 saved searches and scripts, and statistics and graphics examples.
-- **TechTraining** -- About 1,170 free audio and video presentations on technology and accessibility, ready to play. (400 KB download; version 2026.12.13.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Tech Training directory)
+- **TechTraining** -- About 1,170 free audio and video presentations on technology and accessibility, ready to play. (426 KB download; version 2026.12.17.1; license: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); source: Jamal Mazrui's Tech Training directory)
   1,237 records in 1 table, searched by full text; 4 views, 2 saved searches and scripts, and statistics and graphics examples.
 
 ## Extras (27)
