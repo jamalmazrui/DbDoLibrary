@@ -136,6 +136,7 @@ licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent
 sourceUrl=https://JamalMazrui.github.io/BestBooks2026/
 notice=BestBooks2026 records works chosen by qualifying year-end sources, ranked under the method in its report. Original topics serve as public summaries; edition links are searches or catalog records, not guarantees of accessibility.
+formerly=BestBooks
 
 [BlindCreations]
 title=BlindCreations
@@ -656,16 +657,17 @@ source=Talking Book Topics, National Library Service for the Blind and Print Dis
 title=TechTraining
 kind=knowledge base
 offer=recommended
-summary=About 1,170 free audio and video presentations on technology and accessibility, ready to play.
-version=2026.12.17.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.1/TechTraining.zip
-size=426305
-sha256=2d5751b3fbb95bc41eade7e57e460839d0f95c89a4e3024227077bfec2e735d2
-dbSize=1523712
-dbSha256=be1ca00ca321823bae076035080f5337861fd86a2e8e4226f5a0ee637088bae5
+summary=About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
+version=2026.12.17.2
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.2/TechTraining.zip
+size=670946
+sha256=b06df566ab535b2bb562f3df54f1acf2eb9a56727d95414b5dd7149759c567eb
+dbSize=2052096
+dbSha256=5e2f2e6fa3ee6281955c9206c2518d9871a4b765898e14a614b395bdb9950c0c
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Tech Training directory
+notice=Published transcripts and captions remain their publishers' work, each presentation linking to its publisher; other transcripts were made by speech recognition and may have wrong words.
 
 [Tupac]
 title=Tupac
