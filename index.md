@@ -45,9 +45,9 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 44 databases in 3 groups: 36 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 38 are downloaded from inside it or from this page.
-- Together they are a 222 MB download that unzips to 851 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 222 MB download that unzips to 852 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 266 views, 0 reports and 212 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 266 views, 0 reports and 219 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -163,25 +163,25 @@ The books Publishers Weekly and TIME named the best of the year, each linked to 
 
 **Version:** 2026.12.16.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.6/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.8/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 551 records in 3 tables, searched by full text; 14 views.
+**Holds:** 551 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 913 KB unzipped
+**Size:** 1.2 MB unzipped
 
 **Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.16.6
+**Version:** 2026.12.16.8
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 565 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 568 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -519,7 +519,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 About 1,170 free audio and video presentations on technology and accessibility, ready to play.
 
-**Holds:** 1,167 records in 1 table, searched by full text; 4 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,237 records in 1 table, searched by full text; 4 views, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -873,7 +873,7 @@ Largest first, by size unzipped.
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [TechTraining](#db-techtraining) (1.4 MB)
-- [BestBooks2026](#db-bestbooks2026) (913 KB)
+- [BestBooks2026](#db-bestbooks2026) (1.2 MB)
 - [BestBooks](#db-bestbooks) (831 KB)
 - [BlindCreations](#db-blindcreations) (643 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
