@@ -163,19 +163,19 @@ The books Publishers Weekly and TIME named the best of the year, each linked to 
 
 **Version:** 2026.12.16.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.4/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.5/BestBooks2026.zip) {#db-bestbooks2026}
 
-The books Publishers Weekly and TIME named the best of 2026, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
+The books qualifying year-end lists named the best of 2026, from Publishers Weekly, TIME, The Atlantic, The New Yorker and ABC Arts, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 406 records in 3 tables, searched by full text; 14 views.
+**Holds:** 431 records in 3 tables, searched by full text; 14 views.
 
-**License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's](https://creativecommons.org/licenses/by-sa/4.0/)
+**License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
 **Size:** 856 KB unzipped
 
-**Source:** [Publishers Weekly's Best Books lists and TIME's lists of the best books of the year](https://best-books.publishersweekly.com/pw/best-books/2026/top-10)
+**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia)](https://best-books.publishersweekly.com/pw/best-books/2026)
 
-**Version:** 2026.12.16.4
+**Version:** 2026.12.16.5
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.15.1/BlindCreations.zip) {#db-blindcreations}
 
