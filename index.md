@@ -45,9 +45,9 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 44 databases in 3 groups: 36 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 38 are downloaded from inside it or from this page.
-- Together they are a 222 MB download that unzips to 852 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 222 MB download that unzips to 853 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 266 views, 0 reports and 219 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -177,11 +177,11 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Version:** 2026.12.16.8
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.3/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.4/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 575 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 583 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -189,7 +189,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.17.3
+**Version:** 2026.12.17.4
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.13.1/BlindSkills.zip) {#db-blindskills}
 
@@ -515,19 +515,19 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.1/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.3/TechTraining.zip) {#db-techtraining}
 
-About 1,170 free audio and video presentations on technology and accessibility, ready to play.
+About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
-**Holds:** 1,237 records in 1 table, searched by full text; 4 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,237 records in 1 table, searched by full text; 4 views, 3 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.5 MB unzipped
+**Size:** 2.4 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.17.1
+**Version:** 2026.12.17.3
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -871,8 +871,8 @@ Largest first, by size unzipped.
 - [Eagles](#db-eagles) (3.4 MB)
 - [SportsAwards](#db-sportsawards) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
+- [TechTraining](#db-techtraining) (2.4 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
-- [TechTraining](#db-techtraining) (1.5 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.2 MB)
 - [BestBooks](#db-bestbooks) (831 KB)
 - [BlindCreations](#db-blindcreations) (647 KB)
