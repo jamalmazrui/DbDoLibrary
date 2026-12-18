@@ -103,23 +103,6 @@ source=The Beatles Bible, Wikipedia, thebeatles.com, Open Library, JPGR, YouTube
 sourceUrl=https://www.beatlesbible.com
 notice=Facts gathered from The Beatles Bible (beatlesbible.com), Wikipedia (CC BY-SA 4.0), thebeatles.com, Open Library, JPGR and YouTube, and checked against MusicBrainz (CC0). Each record's url is its source. Notes are written for DbDo.
 
-[BestBooks]
-title=BestBooks
-kind=knowledge base
-offer=extra
-summary=The books Publishers Weekly and TIME named the best of the year, each linked to the lists that chose it, with a status to keep your own reading list.
-version=2026.12.16.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.16.1/BestBooks.zip
-size=229451
-sha256=444104eb00b968871eeff95d830ce79ede62223601f3cac37d9cf1d934fc5da1
-dbSize=831488
-dbSha256=24b5cee0bbd279ba967a1473c7b97465b60316fe58d02a91aec8e6a1014cf259
-license=CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's
-licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
-source=Publishers Weekly's Best Books lists and TIME's lists of the best books of the year
-sourceUrl=https://best-books.publishersweekly.com/pw/best-books/2026/top-10
-notice=BestBooks records which books Publishers Weekly and TIME named the best of the year, with links to their lists, and holds none of their text. Each book's summary is its publisher's description, as Google Books, Open Library or Apple Books gives it, and remains the publisher's. Made for Jamal Mazrui by ChatGPT, then by Claude for DbDo.
-
 [BestBooks2026]
 title=BestBooks2026
 kind=knowledge base
@@ -658,12 +641,12 @@ title=TechTraining
 kind=knowledge base
 offer=recommended
 summary=About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
-version=2026.12.17.5
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.5/TechTraining.zip
-size=1451057
-sha256=940aa638bc5e0ed5e4235262660651c6412074c0125f2a5ba11b30029544b13b
-dbSize=3739648
-dbSha256=41ca92bc8bc381ab7eea972cb092bfcd687c31d0b93ea305c3e62e34e5effd9d
+version=2026.12.17.6
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.6/TechTraining.zip
+size=1800882
+sha256=bf3b11446729e0c24fd7ab3f96cb43437b1c3e83bc34b158b9d1a558e92780d8
+dbSize=4558848
+dbSha256=33d47d7bf28954666590b098782ea2f038978b7c3cdc36d91392e6b731cfcc3c
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Tech Training directory
