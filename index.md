@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.18.4/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.1/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -515,7 +515,7 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.18.4
+**Version:** 2026.12.19.1
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
