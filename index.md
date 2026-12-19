@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 225 MB download that unzips to 858 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 233 MB download that unzips to 877 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -151,7 +151,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.8/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.19.1/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
@@ -163,7 +163,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.16.8
+**Version:** 2026.12.19.1
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.7/BlindCreations.zip) {#db-blindcreations}
 
@@ -319,19 +319,19 @@ Led Zeppelin's whole music career: releases, tracks, recordings, songs and their
 
 **Version:** 2026.12.14.2
 
-### [LifeSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.14.1/LifeSkills.zip) {#db-lifeskills}
+### [LifeSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.19.2/LifeSkills.zip) {#db-lifeskills}
 
 Free, secular practice in planning, learning, careers, money, stress and more: 14 practice paths, 48 free sources and 12 open readings in full.
 
-**Holds:** 74 records in 3 tables, searched by full text; 4 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 96 records in 3 tables, searched by full text; 4 views, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 4.1 MB unzipped
+**Size:** 22 MB unzipped
 
 **Source:** [Jamal Mazrui's LifeSkills catalogue](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.14.1
+**Version:** 2026.12.19.2
 
 ### [MichaelJackson](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MichaelJackson-2026.12.13.1/MichaelJackson.zip) {#db-michaeljackson}
 
@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.2/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.6/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -511,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 7.7 MB unzipped
+**Size:** 8.9 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.19.2
+**Version:** 2026.12.19.6
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -545,7 +545,7 @@ Van Morrison's whole music career, from Them on: releases, tracks, recordings, s
 
 **Version:** 2026.12.14.1
 
-### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.17.1/WCAG.zip) {#db-wcag}
+### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.19.1/WCAG.zip) {#db-wcag}
 
 WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text.
 
@@ -559,7 +559,7 @@ WCAG 2.2, the official web accessibility guidelines, with the W3C documents that
 
 **Source:** [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag)
 
-**Version:** 2026.12.17.1
+**Version:** 2026.12.19.1
 
 ## Trails (6) {#kind-trail}
 
@@ -838,16 +838,17 @@ Largest first, by size unzipped.
 - [RadioTrail](#db-radiotrail) (41 MB)
 - [DisabilityEmployment](#db-disabilityemployment) (31 MB)
 - [Beatles](#db-beatles) (24 MB)
+- [LifeSkills](#db-lifeskills) (22 MB)
 - [AliMazrui](#db-alimazrui) (18 MB)
 - [ScienceAwards](#db-scienceawards) (18 MB)
 - [Queen](#db-queen) (14 MB)
 - [MichaelJackson](#db-michaeljackson) (14 MB)
 - [VanMorrison](#db-vanmorrison) (12 MB)
 - [Doors](#db-doors) (9.3 MB)
+- [TechTraining](#db-techtraining) (8.9 MB)
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
 - [NFBResolutions](#db-nfbresolutions) (8.4 MB)
 - [JournalismAwards](#db-journalismawards) (8.2 MB)
-- [TechTraining](#db-techtraining) (7.7 MB)
 - [BookAwards](#db-bookawards) (7.5 MB)
 - [WCAG](#db-wcag) (6.7 MB)
 - [FilmAwards](#db-filmawards) (6.3 MB)
@@ -855,7 +856,6 @@ Largest first, by size unzipped.
 - [ACBResolutions](#db-acbresolutions) (5.2 MB)
 - [MusicAwards](#db-musicawards) (5.2 MB)
 - [LedZeppelin](#db-ledzeppelin) (4.6 MB)
-- [LifeSkills](#db-lifeskills) (4.1 MB)
 - [SportsAwards](#db-sportsawards) (3.4 MB)
 - [Eagles](#db-eagles) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
