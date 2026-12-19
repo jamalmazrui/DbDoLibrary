@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 224 MB download that unzips to 857 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 225 MB download that unzips to 858 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.1/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.2/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -511,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 7.0 MB unzipped
+**Size:** 7.7 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.19.1
+**Version:** 2026.12.19.2
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -847,8 +847,8 @@ Largest first, by size unzipped.
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
 - [NFBResolutions](#db-nfbresolutions) (8.4 MB)
 - [JournalismAwards](#db-journalismawards) (8.2 MB)
+- [TechTraining](#db-techtraining) (7.7 MB)
 - [BookAwards](#db-bookawards) (7.5 MB)
-- [TechTraining](#db-techtraining) (7.0 MB)
 - [WCAG](#db-wcag) (6.7 MB)
 - [FilmAwards](#db-filmawards) (6.3 MB)
 - [Tupac](#db-tupac) (6.0 MB)
