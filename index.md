@@ -1,6 +1,6 @@
 ---
 title: "DbDo Library"
-subtitle: "A Directory of 44 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
+subtitle: "A Directory of 43 Free Databases for DbDo, the Database Program Built for Working by Ear or by Touch"
 description: "Free knowledgebases and trails, ready-made databases for DbDo, each heading a direct download, with what each holds, its size, license and source, and the spoken tutorials that teach DbDo."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -17,7 +17,7 @@ keywords:
 
 ## Introduction {#introduction}
 
-DbDo Library is a directory of 44 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
+DbDo Library is a directory of 43 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
 
 Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order, among them what it holds and does: its records and tables, and the views, reports and saved searches it carries. 6 of them come with DbDo itself; the rest are a download away.
 
@@ -33,7 +33,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - [By the Numbers](#by-the-numbers)
 - [Getting DbDo](#getting-the-app)
 - [Getting a Database](#getting-a-database)
-- [Knowledgebases (36)](#kind-knowledgebase)
+- [Knowledgebases (35)](#kind-knowledgebase)
 - [Trails (6)](#kind-trail)
 - [Samples (2)](#kind-sample)
 - [DbDo Tutorials (10)](#tutorials)
@@ -43,9 +43,9 @@ The databases belong to their sources, under the licenses each names. This direc
 
 ## By the Numbers {#by-the-numbers}
 
-- 44 databases in 3 groups: 36 knowledgebases, 6 trails, 2 samples.
-- 6 databases come with DbDo; the other 38 are downloaded from inside it or from this page.
-- Together they are a 223 MB download that unzips to 854 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
+- 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
+- Together they are a 224 MB download that unzips to 857 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -63,7 +63,7 @@ Each heading below links to a database's zip file. There are two ways to bring o
 - **Copy its address, then paste it.** On a database's heading, press Shift+F10 for the browser's context menu and choose Copy link (in Chrome, Copy link address). In DbDo, press Control+Shift+G for Get Database, paste the address into Source path or url with Control+V, and press Control+Enter. DbDo downloads the database, checks it and opens it.
 - **Download it, then install it.** Press Enter on a database's heading to download its zip file. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the zip you downloaded. DbDo checks the database, copies it into its own folder and opens it.
 
-## Knowledgebases (36) {#kind-knowledgebase}
+## Knowledgebases (35) {#kind-knowledgebase}
 
 Collections to search and read, most of them searched by whole words with full-text search.
 
@@ -123,7 +123,7 @@ Every state, county, city, town and ZIP code area of the United States and Puert
 
 **Version:** 2026.12.13.1
 
-### [ArtAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ArtAwards-2026.12.13.1/ArtAwards.zip) {#db-artawards}
+### [ArtAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ArtAwards-2026.12.17.1/ArtAwards.zip) {#db-artawards}
 
 Artists who won a top prize in painting, sculpture, craft, photography, illustration, cartooning or architecture, each win linked to its prize.
 
@@ -135,7 +135,7 @@ Artists who won a top prize in painting, sculpture, craft, photography, illustra
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [Beatles](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Beatles-2026.12.13.1/Beatles.zip) {#db-beatles}
 
@@ -151,18 +151,6 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks-2026.12.16.1/BestBooks.zip) {#db-bestbooks}
-
-The books Publishers Weekly and TIME named the best of the year, each linked to the lists that chose it, with a status to keep your own reading list.
-
-**License:** [CC BY-SA 4.0: the choices are facts about published lists; the topics and notes were written for this database; each summary is its publisher's description, in the publisher's words, and stays the publisher's](https://creativecommons.org/licenses/by-sa/4.0/)
-
-**Size:** 831 KB unzipped
-
-**Source:** [Publishers Weekly's Best Books lists and TIME's lists of the best books of the year](https://best-books.publishersweekly.com/pw/best-books/2026/top-10)
-
-**Version:** 2026.12.16.1
-
 ### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.16.8/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
@@ -177,7 +165,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Version:** 2026.12.16.8
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.5/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.7/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
@@ -189,9 +177,9 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.17.5
+**Version:** 2026.12.17.7
 
-### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.13.1/BlindSkills.zip) {#db-blindskills}
+### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.17.2/BlindSkills.zip) {#db-blindskills}
 
 84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
 
@@ -203,9 +191,9 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Source:** Jamal Mazrui's Blind Skills directory
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.2
 
-### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.17.2/BlindVibeCoding.zip) {#db-blindvibecoding}
+### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.18.1/BlindVibeCoding.zip) {#db-blindvibecoding}
 
 A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
 
@@ -217,9 +205,9 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 **Source:** [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.17.2
+**Version:** 2026.12.18.1
 
-### [BookAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.13.1/BookAwards.zip) {#db-bookawards}
+### [BookAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.17.1/BookAwards.zip) {#db-bookawards}
 
 English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery, the National Book Award or another top book prize, each win linked to its prize.
 
@@ -231,7 +219,7 @@ English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery,
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [DescribedFilms](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DescribedFilms-2026.12.13.1/DescribedFilms.zip) {#db-describedfilms}
 
@@ -289,7 +277,7 @@ The Eagles' whole music career: releases, tracks, recordings, songs and their wr
 
 **Version:** 2026.12.14.1
 
-### [FilmAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/FilmAwards-2026.12.13.1/FilmAwards.zip) {#db-filmawards}
+### [FilmAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/FilmAwards-2026.12.17.1/FilmAwards.zip) {#db-filmawards}
 
 English-language films that won Best Picture at the Oscars, the BAFTAs or the Golden Globes, or another top film prize, each win linked to its prize.
 
@@ -301,9 +289,9 @@ English-language films that won Best Picture at the Oscars, the BAFTAs or the Go
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
-### [JournalismAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JournalismAwards-2026.12.13.1/JournalismAwards.zip) {#db-journalismawards}
+### [JournalismAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JournalismAwards-2026.12.17.1/JournalismAwards.zip) {#db-journalismawards}
 
 Journalists and newsrooms that won a Pulitzer Prize or another top prize for English-language journalism, each win with its outlet and citation.
 
@@ -311,11 +299,11 @@ Journalists and newsrooms that won a Pulitzer Prize or another top prize for Eng
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 8.1 MB unzipped
+**Size:** 8.2 MB unzipped
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [LedZeppelin](https://github.com/JamalMazrui/DbDoLibrary/releases/download/LedZeppelin-2026.12.14.2/LedZeppelin.zip) {#db-ledzeppelin}
 
@@ -359,7 +347,7 @@ Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: r
 
 **Version:** 2026.12.13.1
 
-### [MLB](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MLB-2026.12.13.2/MLB.zip) {#db-mlb}
+### [MLB](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MLB-2026.12.17.1/MLB.zip) {#db-mlb}
 
 Major League Baseball from 1871 on, with the Negro Leagues: every player, team season, batting, pitching and fielding line, manager, award, Hall of Fame ballot, postseason series and ballpark.
 
@@ -369,11 +357,11 @@ Major League Baseball from 1871 on, with the Negro Leagues: every player, team s
 
 **Size:** 150 MB unzipped
 
-**Source:** [The Lahman Baseball Database (SABR), through SABR's Lahman release](https://sabr.org/lahman-database/)
+**Source:** [The Lahman Baseball Database (SABR), through the cache, from an earlier build](https://sabr.org/lahman-database/)
 
-**Version:** 2026.12.13.2
+**Version:** 2026.12.17.1
 
-### [MusicAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicAwards-2026.12.13.1/MusicAwards.zip) {#db-musicawards}
+### [MusicAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicAwards-2026.12.17.1/MusicAwards.zip) {#db-musicawards}
 
 English-language songs, recordings and albums that won a Grammy or another top music prize, each win linked to its prize.
 
@@ -381,11 +369,11 @@ English-language songs, recordings and albums that won a Grammy or another top m
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 5.1 MB unzipped
+**Size:** 5.2 MB unzipped
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [NFBResolutions](https://github.com/JamalMazrui/DbDoLibrary/releases/download/NFBResolutions-2026.12.13.1/NFBResolutions.zip) {#db-nfbresolutions}
 
@@ -415,7 +403,7 @@ About 140 current public documents on open, digital and accountable government: 
 
 **Version:** 2026.12.15.4
 
-### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.16.3/OpenKnowledge.zip) {#db-openknowledge}
+### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.17.2/OpenKnowledge.zip) {#db-openknowledge}
 
 Large collections from around the world, cataloged in English, of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, pictures and films that anyone may download, reuse and share, each with what reuse asks.
 
@@ -427,7 +415,7 @@ Large collections from around the world, cataloged in English, of books, recordi
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
-**Version:** 2026.12.16.3
+**Version:** 2026.12.17.2
 
 ### [Queen](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Queen-2026.12.14.1/Queen.zip) {#db-queen}
 
@@ -457,7 +445,7 @@ The Rolling Stones' whole music career: releases, tracks, recordings, songs and 
 
 **Version:** 2026.12.14.1
 
-### [ScienceAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ScienceAwards-2026.12.13.1/ScienceAwards.zip) {#db-scienceawards}
+### [ScienceAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ScienceAwards-2026.12.17.1/ScienceAwards.zip) {#db-scienceawards}
 
 Scientists who won a Nobel Prize, the Fields Medal, the Turing Award or another top prize in the natural or social sciences, mathematics, medicine or computing, each win with its citation.
 
@@ -465,11 +453,11 @@ Scientists who won a Nobel Prize, the Fields Medal, the Turing Award or another 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 17 MB unzipped
+**Size:** 18 MB unzipped
 
 **Source:** [the Nobel Prize's open data and the prizes' official winners' lists, Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [SpeechImpact](https://github.com/JamalMazrui/DbDoLibrary/releases/download/SpeechImpact-2026.12.13.1/SpeechImpact.zip) {#db-speechimpact}
 
@@ -485,7 +473,7 @@ Speeches with a documented effect on what followed, from Roosevelt to Johnson: t
 
 **Version:** 2026.12.13.1
 
-### [SportsAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/SportsAwards-2026.12.13.1/SportsAwards.zip) {#db-sportsawards}
+### [SportsAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/SportsAwards-2026.12.17.1/SportsAwards.zip) {#db-sportsawards}
 
 Athletes who won a most valuable player award or another top sports prize, from the NBA and the NFL to the Ballon d'Or, each win linked.
 
@@ -497,7 +485,7 @@ Athletes who won a most valuable player award or another top sports prize, from 
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [TalkingBookTopics](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TalkingBookTopics-2026.12.13.1/TalkingBookTopics.zip) {#db-talkingbooktopics}
 
@@ -515,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.17.5/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.18.4/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -523,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 3.7 MB unzipped
+**Size:** 7.0 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.17.5
+**Version:** 2026.12.18.4
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -557,7 +545,7 @@ Van Morrison's whole music career, from Them on: releases, tracks, recordings, s
 
 **Version:** 2026.12.14.1
 
-### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.13.1/WCAG.zip) {#db-wcag}
+### [WCAG](https://github.com/JamalMazrui/DbDoLibrary/releases/download/WCAG-2026.12.17.1/WCAG.zip) {#db-wcag}
 
 WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text.
 
@@ -571,13 +559,13 @@ WCAG 2.2, the official web accessibility guidelines, with the W3C documents that
 
 **Source:** [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ## Trails (6) {#kind-trail}
 
 Databases for your own records, each with examples to show the way: a job search, books, music, radio and more.
 
-### [BookTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookTrail-2026.12.13.1/BookTrail.zip) {#db-booktrail}
+### [BookTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookTrail-2026.12.17.1/BookTrail.zip) {#db-booktrail}
 
 Your own book catalog of what you have read, are reading and mean to read.
 
@@ -591,9 +579,9 @@ Your own book catalog of what you have read, are reading and mean to read.
 
 **Source:** DbDo, by Jamal Mazrui
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
-### [ContactTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ContactTrail-2026.12.13.1/ContactTrail.zip) {#db-contacttrail}
+### [ContactTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/ContactTrail-2026.12.17.1/ContactTrail.zip) {#db-contacttrail}
 
 Your own address book of people and groups; JobTrail already keeps the contacts of a job search.
 
@@ -601,13 +589,13 @@ Your own address book of people and groups; JobTrail already keeps the contacts 
 
 **License:** MIT License (DbDo)
 
-**Size:** 119 KB unzipped
+**Size:** 123 KB unzipped
 
 **Source:** DbDo, by Jamal Mazrui
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
-### [JobTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.12.13.1/JobTrail.zip) {#db-jobtrail}
+### [JobTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.12.17.1/JobTrail.zip) {#db-jobtrail}
 
 Your own job search tracker for applications, contacts and the work search record.
 
@@ -621,7 +609,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Source:** DbDo, by Jamal Mazrui
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ### [MusicTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.12.13.2/MusicTrail.zip) {#db-musictrail}
 
@@ -639,7 +627,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.13.2
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.13.1/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.17.1/RadioTrail.zip) {#db-radiotrail}
 
 About 18,700 English-language internet radio stations to find by name, place or genre and play.
 
@@ -653,9 +641,9 @@ About 18,700 English-language internet radio stations to find by name, place or 
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
-### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.13.1/RecipeTrail.zip) {#db-recipetrail}
+### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.17.1/RecipeTrail.zip) {#db-recipetrail}
 
 Recipes of the Swahili coast of Mombasa, Kenya, and of Yorkshire, England, with a shopping list made from the recipes you mark.
 
@@ -663,17 +651,17 @@ Recipes of the Swahili coast of Mombasa, Kenya, and of Yorkshire, England, with 
 
 **License:** [CC BY-SA 4.0 for the recipes from the Wikibooks Cookbook; public domain for those from the 1905 cookery book; DbDo's MIT License for the rest](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 348 KB unzipped
+**Size:** 352 KB unzipped
 
 **Source:** [The Wikibooks Cookbook, and The "Ideal" Cookery Book (1905) through Project Gutenberg](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ## Samples (2) {#kind-sample}
 
 The sample databases many SQL lessons use, for practicing queries.
 
-### [chinook](https://github.com/JamalMazrui/DbDoLibrary/releases/download/chinook-2026.12.13.1/chinook.zip) {#db-chinook}
+### [chinook](https://github.com/JamalMazrui/DbDoLibrary/releases/download/chinook-2026.12.17.1/chinook.zip) {#db-chinook}
 
 The sample music store database that many SQL tutorials use, for practicing queries.
 
@@ -681,13 +669,13 @@ The sample music store database that many SQL tutorials use, for practicing quer
 
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
-**Size:** 254 KB unzipped
+**Size:** 262 KB unzipped
 
 **Source:** The Chinook sample database
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
-### [northwind](https://github.com/JamalMazrui/DbDoLibrary/releases/download/northwind-2026.12.13.1/northwind.zip) {#db-northwind}
+### [northwind](https://github.com/JamalMazrui/DbDoLibrary/releases/download/northwind-2026.12.17.1/northwind.zip) {#db-northwind}
 
 The sample trading company database that many SQL tutorials use, for practicing queries.
 
@@ -699,7 +687,7 @@ The sample trading company database that many SQL tutorials use, for practicing 
 
 **Source:** Microsoft's Northwind sample database
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.17.1
 
 ## DbDo Tutorials (10) {#tutorials}
 
@@ -799,7 +787,6 @@ What to carry away, the words DbDo uses, and the help built in.
 - [AmericanPlaces](#db-americanplaces)
 - [ArtAwards](#db-artawards)
 - [Beatles](#db-beatles)
-- [BestBooks](#db-bestbooks)
 - [BestBooks2026](#db-bestbooks2026)
 - [BlindCreations](#db-blindcreations)
 - [BlindSkills](#db-blindskills)
@@ -852,37 +839,36 @@ Largest first, by size unzipped.
 - [DisabilityEmployment](#db-disabilityemployment) (31 MB)
 - [Beatles](#db-beatles) (24 MB)
 - [AliMazrui](#db-alimazrui) (18 MB)
-- [ScienceAwards](#db-scienceawards) (17 MB)
+- [ScienceAwards](#db-scienceawards) (18 MB)
 - [Queen](#db-queen) (14 MB)
 - [MichaelJackson](#db-michaeljackson) (14 MB)
 - [VanMorrison](#db-vanmorrison) (12 MB)
 - [Doors](#db-doors) (9.3 MB)
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
 - [NFBResolutions](#db-nfbresolutions) (8.4 MB)
-- [JournalismAwards](#db-journalismawards) (8.1 MB)
+- [JournalismAwards](#db-journalismawards) (8.2 MB)
 - [BookAwards](#db-bookawards) (7.5 MB)
+- [TechTraining](#db-techtraining) (7.0 MB)
 - [WCAG](#db-wcag) (6.7 MB)
 - [FilmAwards](#db-filmawards) (6.3 MB)
 - [Tupac](#db-tupac) (6.0 MB)
 - [ACBResolutions](#db-acbresolutions) (5.2 MB)
-- [MusicAwards](#db-musicawards) (5.1 MB)
+- [MusicAwards](#db-musicawards) (5.2 MB)
 - [LedZeppelin](#db-ledzeppelin) (4.6 MB)
 - [LifeSkills](#db-lifeskills) (4.1 MB)
-- [TechTraining](#db-techtraining) (3.7 MB)
-- [Eagles](#db-eagles) (3.4 MB)
 - [SportsAwards](#db-sportsawards) (3.4 MB)
+- [Eagles](#db-eagles) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.2 MB)
-- [BestBooks](#db-bestbooks) (831 KB)
 - [BlindCreations](#db-blindcreations) (664 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
-- [RecipeTrail](#db-recipetrail) (348 KB)
+- [RecipeTrail](#db-recipetrail) (352 KB)
 - [MusicTrail](#db-musictrail) (344 KB)
-- [chinook](#db-chinook) (254 KB)
+- [chinook](#db-chinook) (262 KB)
 - [northwind](#db-northwind) (233 KB)
 - [OpenKnowledge](#db-openknowledge) (221 KB)
 - [BlindSkills](#db-blindskills) (205 KB)
 - [BookTrail](#db-booktrail) (131 KB)
-- [ContactTrail](#db-contacttrail) (119 KB)
+- [ContactTrail](#db-contacttrail) (123 KB)
