@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 234 MB download that unzips to 880 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 235 MB download that unzips to 880 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -81,7 +81,7 @@ The resolutions of the American Council of the Blind's conventions, its official
 
 **Version:** 2026.12.13.1
 
-### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.13.1/AccessICT.zip) {#db-accessict}
+### [AccessICT](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AccessICT-2026.12.20.1/AccessICT.zip) {#db-accessict}
 
 Over 300 free guides, checklists and standards on accessible technology, searched by full text.
 
@@ -93,7 +93,7 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 **Source:** [Jamal Mazrui's Access ICT collection](https://github.com/JamalMazrui/AccessICT)
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.20.1
 
 ### [AliMazrui](https://github.com/JamalMazrui/DbDoLibrary/releases/download/AliMazrui-2026.12.13.1/AliMazrui.zip) {#db-alimazrui}
 
@@ -151,19 +151,19 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.19.3/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.20.1/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 596 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 615 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.3 MB unzipped
+**Size:** 1.4 MB unzipped
 
-**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian](https://JamalMazrui.github.io/BestBooks2026/)
+**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian; Chicago Sun-Times and WBEZ](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.19.3
+**Version:** 2026.12.20.1
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.7/BlindCreations.zip) {#db-blindcreations}
 
@@ -235,7 +235,7 @@ About 10,000 English movies with audio description and the services that carry t
 
 **Version:** 2026.12.13.1
 
-### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.13.1/DisabilityEmployment.zip) {#db-disabilityemployment}
+### [DisabilityEmployment](https://github.com/JamalMazrui/DbDoLibrary/releases/download/DisabilityEmployment-2026.12.20.1/DisabilityEmployment.zip) {#db-disabilityemployment}
 
 Over 450 publications on the employment of people with disabilities, searched by full text.
 
@@ -247,7 +247,7 @@ Over 450 publications on the employment of people with disabilities, searched by
 
 **Source:** Jamal Mazrui's Disability Employment collection
 
-**Version:** 2026.12.13.1
+**Version:** 2026.12.20.1
 
 ### [Doors](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Doors-2026.12.14.1/Doors.zip) {#db-doors}
 
@@ -319,7 +319,7 @@ Led Zeppelin's whole music career: releases, tracks, recordings, songs and their
 
 **Version:** 2026.12.14.2
 
-### [LifeSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.19.2/LifeSkills.zip) {#db-lifeskills}
+### [LifeSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/LifeSkills-2026.12.20.1/LifeSkills.zip) {#db-lifeskills}
 
 Free, secular practice in planning, learning, careers, money, stress and more: 14 practice paths, 48 free sources and 12 open readings in full.
 
@@ -331,7 +331,7 @@ Free, secular practice in planning, learning, careers, money, stress and more: 1
 
 **Source:** [Jamal Mazrui's LifeSkills catalogue](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.19.2
+**Version:** 2026.12.20.1
 
 ### [MichaelJackson](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MichaelJackson-2026.12.13.1/MichaelJackson.zip) {#db-michaeljackson}
 
@@ -389,7 +389,7 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 **Version:** 2026.12.13.1
 
-### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.15.4/OpenGov.zip) {#db-opengov}
+### [OpenGov](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenGov-2026.12.20.1/OpenGov.zip) {#db-opengov}
 
 About 140 current public documents on open, digital and accountable government: laws and circulars in force, lasting GAO and NIST guides, plain language and usability materials, and recent broadband work, searched by full text.
 
@@ -401,7 +401,7 @@ About 140 current public documents on open, digital and accountable government: 
 
 **Source:** [Jamal Mazrui's opengov_doc collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.15.4
+**Version:** 2026.12.20.1
 
 ### [OpenKnowledge](https://github.com/JamalMazrui/DbDoLibrary/releases/download/OpenKnowledge-2026.12.17.2/OpenKnowledge.zip) {#db-openknowledge}
 
@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.3/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.4/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -515,7 +515,7 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.20.3
+**Version:** 2026.12.20.4
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -860,7 +860,7 @@ Largest first, by size unzipped.
 - [Eagles](#db-eagles) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
-- [BestBooks2026](#db-bestbooks2026) (1.3 MB)
+- [BestBooks2026](#db-bestbooks2026) (1.4 MB)
 - [BlindCreations](#db-blindcreations) (664 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
