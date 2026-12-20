@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 233 MB download that unzips to 877 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 234 MB download that unzips to 880 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -151,19 +151,19 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.19.1/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.19.3/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 551 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 596 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.2 MB unzipped
+**Size:** 1.3 MB unzipped
 
-**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent](https://JamalMazrui.github.io/BestBooks2026/)
+**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.19.1
+**Version:** 2026.12.19.3
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.7/BlindCreations.zip) {#db-blindcreations}
 
@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.6/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.3/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -511,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 8.9 MB unzipped
+**Size:** 12 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.19.6
+**Version:** 2026.12.20.3
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -595,7 +595,7 @@ Your own address book of people and groups; JobTrail already keeps the contacts 
 
 **Version:** 2026.12.17.1
 
-### [JobTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.12.17.1/JobTrail.zip) {#db-jobtrail}
+### [JobTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/JobTrail-2026.12.19.1/JobTrail.zip) {#db-jobtrail}
 
 Your own job search tracker for applications, contacts and the work search record.
 
@@ -609,7 +609,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Source:** DbDo, by Jamal Mazrui
 
-**Version:** 2026.12.17.1
+**Version:** 2026.12.19.1
 
 ### [MusicTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/MusicTrail-2026.12.13.2/MusicTrail.zip) {#db-musictrail}
 
@@ -844,8 +844,8 @@ Largest first, by size unzipped.
 - [Queen](#db-queen) (14 MB)
 - [MichaelJackson](#db-michaeljackson) (14 MB)
 - [VanMorrison](#db-vanmorrison) (12 MB)
+- [TechTraining](#db-techtraining) (12 MB)
 - [Doors](#db-doors) (9.3 MB)
-- [TechTraining](#db-techtraining) (8.9 MB)
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
 - [NFBResolutions](#db-nfbresolutions) (8.4 MB)
 - [JournalismAwards](#db-journalismawards) (8.2 MB)
@@ -860,7 +860,7 @@ Largest first, by size unzipped.
 - [Eagles](#db-eagles) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
-- [BestBooks2026](#db-bestbooks2026) (1.2 MB)
+- [BestBooks2026](#db-bestbooks2026) (1.3 MB)
 - [BlindCreations](#db-blindcreations) (664 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
