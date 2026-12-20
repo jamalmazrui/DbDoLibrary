@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-19. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-20. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -641,12 +641,12 @@ title=TechTraining
 kind=knowledge base
 offer=recommended
 summary=About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
-version=2026.12.19.13
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.19.13/TechTraining.zip
-size=4642875
-sha256=a41893ea0e048dd799fbad44a132ca59dd16cb393d6ebd5d4ffb7da6f756ca06
-dbSize=11177984
-dbSha256=f333dc9844880e694e9be3131eb0f3d14dfd567d6f2c1da7fb981a6cf34188a1
+version=2026.12.20.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.1/TechTraining.zip
+size=4731924
+sha256=83543c2e709c8faaf7e0462f9e6b19a057d93caab8977cfaf1478d80b69185ab
+dbSize=11382784
+dbSha256=597e583026d77e4c6b46518f1c4cbcb8c23f6c27515fbd028a7ace6578cc0f03
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Tech Training directory
