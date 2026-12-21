@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.20.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.21.1/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.21.2/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -511,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 17 MB
+**Size:** 18 MB
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.21.1
+**Version:** 2026.12.21.2
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.20.1/Tupac.zip) {#db-tupac}
 
@@ -840,8 +840,8 @@ Largest first.
 - [Beatles](#db-beatles) (24 MB)
 - [LifeSkills](#db-lifeskills) (22 MB)
 - [ScienceAwards](#db-scienceawards) (18 MB)
+- [TechTraining](#db-techtraining) (18 MB)
 - [AliMazrui](#db-alimazrui) (18 MB)
-- [TechTraining](#db-techtraining) (17 MB)
 - [Queen](#db-queen) (14 MB)
 - [MichaelJackson](#db-michaeljackson) (14 MB)
 - [VanMorrison](#db-vanmorrison) (12 MB)
