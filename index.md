@@ -47,7 +47,7 @@ The databases belong to their sources, under the licenses each names. This direc
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
 - Together they are a 236 MB download that unzips to 883 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 262 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -507,7 +507,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
-**Holds:** 1,237 records in 1 table, searched by full text; 4 views, 3 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,237 records in 1 table, searched by full text.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
