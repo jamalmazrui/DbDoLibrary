@@ -45,9 +45,9 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 236 MB download that unzips to 883 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 237 MB download that unzips to 885 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
-- Together they carry 262 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -151,7 +151,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.13.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.20.1/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.20.2/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
@@ -163,7 +163,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian; Chicago Sun-Times and WBEZ](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.20.1
+**Version:** 2026.12.20.2
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.17.7/BlindCreations.zip) {#db-blindcreations}
 
@@ -503,19 +503,19 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.8/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.9/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
-**Holds:** 1,237 records in 1 table, searched by full text.
+**Holds:** 1,237 records in 1 table, searched by full text; 4 views, 3 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 15 MB unzipped
+**Size:** 16 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.20.8
+**Version:** 2026.12.20.9
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -841,7 +841,7 @@ Largest first, by size unzipped.
 - [LifeSkills](#db-lifeskills) (22 MB)
 - [AliMazrui](#db-alimazrui) (18 MB)
 - [ScienceAwards](#db-scienceawards) (18 MB)
-- [TechTraining](#db-techtraining) (15 MB)
+- [TechTraining](#db-techtraining) (16 MB)
 - [Queen](#db-queen) (14 MB)
 - [MichaelJackson](#db-michaeljackson) (14 MB)
 - [VanMorrison](#db-vanmorrison) (12 MB)
