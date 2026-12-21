@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 235 MB download that unzips to 881 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they are a 236 MB download that unzips to 883 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -179,21 +179,21 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Version:** 2026.12.17.7
 
-### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.17.2/BlindSkills.zip) {#db-blindskills}
+### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.20.1/BlindSkills.zip) {#db-blindskills}
 
 84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
 
-**Holds:** 83 records in 1 table; 4 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 83 records in 1 table, searched by full text; 4 views, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 205 KB unzipped
+**Size:** 741 KB unzipped
 
 **Source:** Jamal Mazrui's Blind Skills directory
 
-**Version:** 2026.12.17.2
+**Version:** 2026.12.20.1
 
-### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.18.1/BlindVibeCoding.zip) {#db-blindvibecoding}
+### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.20.1/BlindVibeCoding.zip) {#db-blindvibecoding}
 
 A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
 
@@ -201,11 +201,11 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.6 MB unzipped
+**Size:** 1.7 MB unzipped
 
 **Source:** [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.18.1
+**Version:** 2026.12.20.1
 
 ### [BookAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.17.1/BookAwards.zip) {#db-bookawards}
 
@@ -503,7 +503,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.13.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.5/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.8/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -511,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 13 MB unzipped
+**Size:** 15 MB unzipped
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.20.5
+**Version:** 2026.12.20.8
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.14.1/Tupac.zip) {#db-tupac}
 
@@ -841,9 +841,9 @@ Largest first, by size unzipped.
 - [LifeSkills](#db-lifeskills) (22 MB)
 - [AliMazrui](#db-alimazrui) (18 MB)
 - [ScienceAwards](#db-scienceawards) (18 MB)
+- [TechTraining](#db-techtraining) (15 MB)
 - [Queen](#db-queen) (14 MB)
 - [MichaelJackson](#db-michaeljackson) (14 MB)
-- [TechTraining](#db-techtraining) (13 MB)
 - [VanMorrison](#db-vanmorrison) (12 MB)
 - [Doors](#db-doors) (9.3 MB)
 - [DescribedFilms](#db-describedfilms) (8.8 MB)
@@ -859,8 +859,9 @@ Largest first, by size unzipped.
 - [SportsAwards](#db-sportsawards) (3.4 MB)
 - [Eagles](#db-eagles) (3.4 MB)
 - [ArtAwards](#db-artawards) (2.9 MB)
-- [BlindVibeCoding](#db-blindvibecoding) (1.6 MB)
+- [BlindVibeCoding](#db-blindvibecoding) (1.7 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.4 MB)
+- [BlindSkills](#db-blindskills) (741 KB)
 - [BlindCreations](#db-blindcreations) (664 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (352 KB)
@@ -869,6 +870,5 @@ Largest first, by size unzipped.
 - [chinook](#db-chinook) (262 KB)
 - [northwind](#db-northwind) (233 KB)
 - [OpenKnowledge](#db-openknowledge) (221 KB)
-- [BlindSkills](#db-blindskills) (205 KB)
 - [BookTrail](#db-booktrail) (131 KB)
 - [ContactTrail](#db-contacttrail) (123 KB)
