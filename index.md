@@ -19,7 +19,7 @@ keywords:
 
 DbDo Library is a directory of 43 free databases for DbDo, a database program for Windows designed for people who use a screen reader, by ear through speech or by touch through braille. Some are knowledgebases, collections to search and read such as talking books, accessibility guidelines and audio-described films. Others are ready-made databases for your own records, such as a job search, books you read and internet radio stations to play.
 
-Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file, zipped. Under it comes a sentence on what it holds, then its facts in alphabetical order, among them what it holds and does: its records and tables, and the views, reports and saved searches it carries. 6 of them come with DbDo itself; the rest are a download away.
+Each database is one file that carries everything it needs: its tables, its saved searches and reports, and the notices its sources ask for. Every heading below is a direct download of that file. Under it comes a sentence on what it holds, then its facts in alphabetical order, among them what it holds and does: its records and tables, and the views, reports and saved searches it carries. 6 of them come with DbDo itself; the rest are a download away.
 
 In DbDo, Control+Shift+O, Open Template Database, lists every one, marked not installed until you have it; choose one, and DbDo downloads it and opens it. Control+Shift+G, Get Database, also installs, updates and removes them, and brings in a database anyone shares by its path or web address.
 
@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they are a 237 MB download that unzips to 886 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), unzips to 152 MB.
+- Together they come to 887 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), is 152 MB.
 - 8 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 0 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -58,10 +58,10 @@ A database here is a SQLite file, so any program that reads SQLite can open it t
 
 ## Getting a Database {#getting-a-database}
 
-Each heading below links to a database's zip file. There are two ways to bring one into DbDo:
+Each heading below links to a database's download. There are two ways to bring one into DbDo:
 
 - **Copy its address, then paste it.** On a database's heading, press Shift+F10 for the browser's context menu and choose Copy link (in Chrome, Copy link address). In DbDo, press Control+Shift+G for Get Database, paste the address into Source path or url with Control+V, and press Control+Enter. DbDo downloads the database, checks it and opens it.
-- **Download it, then install it.** Press Enter on a database's heading to download its zip file. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the zip you downloaded. DbDo checks the database, copies it into its own folder and opens it.
+- **Download it, then install it.** Press Enter on a database's heading to download it. In DbDo, press Control+Shift+G for Get Database, choose Browse local file, and pick the file you downloaded. DbDo checks the database, copies it into its own folder and opens it.
 
 ## Knowledgebases (35) {#kind-knowledgebase}
 
@@ -75,7 +75,7 @@ The resolutions of the American Council of the Blind's conventions, its official
 
 **License:** [Public policy statements of the American Council of the Blind, shared as the public documents they are meant to be](https://www.acb.org/resolutions)
 
-**Size:** 5.2 MB unzipped
+**Size:** 5.2 MB
 
 **Source:** [The American Council of the Blind's resolutions pages and its Braille Forum](https://www.acb.org/resolutions)
 
@@ -89,7 +89,7 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 **License:** Public guidance from government agencies and nonprofits, shared for their educational purposes
 
-**Size:** 114 MB unzipped
+**Size:** 114 MB
 
 **Source:** [Jamal Mazrui's Access ICT collection](https://github.com/JamalMazrui/AccessICT)
 
@@ -103,7 +103,7 @@ Writings by and about Ali Mazrui, political scientist: essays, family newsletter
 
 **License:** [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
 
-**Size:** 18 MB unzipped
+**Size:** 18 MB
 
 **Source:** [The Ali Mazrui Sharable Collection, by Jamal Mazrui](https://github.com/JamalMazrui/AliMazrui)
 
@@ -117,7 +117,7 @@ Every state, county, city, town and ZIP code area of the United States and Puert
 
 **License:** [Public domain: works of the U.S. government, from the Census Bureau](https://www.usa.gov/government-copyright)
 
-**Size:** 67 MB unzipped
+**Size:** 67 MB
 
 **Source:** [U.S. Census Bureau: Gazetteer files and population estimates](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html)
 
@@ -131,7 +131,7 @@ Artists who won a top prize in painting, sculpture, craft, photography, illustra
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 3.0 MB unzipped
+**Size:** 3.0 MB
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -145,13 +145,13 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **License:** [Facts and links only; no source's writing is copied. Wikipedia facts under CC BY-SA 4.0; MusicBrainz data CC0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 24 MB unzipped
+**Size:** 24 MB
 
 **Source:** [The Beatles Bible, Wikipedia, thebeatles.com, Open Library, JPGR, YouTube and MusicBrainz](https://www.beatlesbible.com)
 
 **Version:** 2026.12.20.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.20.3/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.21.1/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
@@ -159,11 +159,11 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.4 MB unzipped
+**Size:** 1.5 MB
 
 **Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian; Chicago Sun-Times and WBEZ](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.20.3
+**Version:** 2026.12.21.1
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.20.1/BlindCreations.zip) {#db-blindcreations}
 
@@ -173,7 +173,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 664 KB unzipped
+**Size:** 664 KB
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
@@ -187,7 +187,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 745 KB unzipped
+**Size:** 745 KB
 
 **Source:** Jamal Mazrui's Blind Skills directory
 
@@ -201,7 +201,7 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 1.7 MB unzipped
+**Size:** 1.7 MB
 
 **Source:** [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo)
 
@@ -215,7 +215,7 @@ English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery,
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 7.6 MB unzipped
+**Size:** 7.6 MB
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -229,7 +229,7 @@ About 10,000 English movies with audio description and the services that carry t
 
 **License:** Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource
 
-**Size:** 8.8 MB unzipped
+**Size:** 8.8 MB
 
 **Source:** [The Audio Description Project of the American Council of the Blind](https://adp.acb.org)
 
@@ -243,7 +243,7 @@ Over 450 publications on the employment of people with disabilities, searched by
 
 **License:** Public documents from government agencies and nonprofits, shared for their educational purposes
 
-**Size:** 31 MB unzipped
+**Size:** 31 MB
 
 **Source:** Jamal Mazrui's Disability Employment collection
 
@@ -257,7 +257,7 @@ The Doors' whole music career: releases, tracks, recordings, songs and their wri
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 9.3 MB unzipped
+**Size:** 9.3 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -271,7 +271,7 @@ The Eagles' whole music career: releases, tracks, recordings, songs and their wr
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 3.4 MB unzipped
+**Size:** 3.4 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -285,7 +285,7 @@ English-language films that won Best Picture at the Oscars, the BAFTAs or the Go
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 6.4 MB unzipped
+**Size:** 6.4 MB
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -299,7 +299,7 @@ Journalists and newsrooms that won a Pulitzer Prize or another top prize for Eng
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 8.3 MB unzipped
+**Size:** 8.3 MB
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -313,7 +313,7 @@ Led Zeppelin's whole music career: releases, tracks, recordings, songs and their
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 4.6 MB unzipped
+**Size:** 4.6 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -327,7 +327,7 @@ Free, secular practice in planning, learning, careers, money, stress and more: 1
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 22 MB unzipped
+**Size:** 22 MB
 
 **Source:** [Jamal Mazrui's LifeSkills catalogue](https://github.com/JamalMazrui/DbDo)
 
@@ -341,7 +341,7 @@ Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: r
 
 **License:** [CC0 1.0 for the MusicBrainz data; facts from Wikipedia under CC BY-SA 4.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 14 MB unzipped
+**Size:** 14 MB
 
 **Source:** [MusicBrainz, Wikipedia and YouTube](https://musicbrainz.org)
 
@@ -355,7 +355,7 @@ Major League Baseball from 1871 on, with the Negro Leagues: every player, team s
 
 **License:** [Creative Commons Attribution-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/)
 
-**Size:** 150 MB unzipped
+**Size:** 150 MB
 
 **Source:** [The Lahman Baseball Database (SABR), through the cache, from an earlier build](https://sabr.org/lahman-database/)
 
@@ -369,7 +369,7 @@ English-language songs, recordings and albums that won a Grammy or another top m
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 5.2 MB unzipped
+**Size:** 5.2 MB
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -383,7 +383,7 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 **License:** [Public policy statements of the National Federation of the Blind, shared as the public documents they are meant to be](https://nfb.org/resolutions)
 
-**Size:** 8.4 MB unzipped
+**Size:** 8.4 MB
 
 **Source:** [The National Federation of the Blind's resolutions pages and its Braille Monitor](https://nfb.org/resolutions)
 
@@ -397,7 +397,7 @@ About 140 current public documents on open, digital and accountable government: 
 
 **License:** Public domain US government works, openly licensed works, and nonprofit public material, each under its own terms
 
-**Size:** 58 MB unzipped
+**Size:** 58 MB
 
 **Source:** [Jamal Mazrui's opengov_doc collection](https://github.com/JamalMazrui/DbDo)
 
@@ -411,7 +411,7 @@ Large collections from around the world, cataloged in English, of books, recordi
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 221 KB unzipped
+**Size:** 221 KB
 
 **Source:** [Jamal Mazrui's Open Knowledge directory](https://JamalMazrui.github.io/OpenKnowledge/)
 
@@ -425,7 +425,7 @@ Queen's whole music career: releases, tracks, recordings, songs and their writer
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 14 MB unzipped
+**Size:** 14 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -439,7 +439,7 @@ The Rolling Stones' whole music career: releases, tracks, recordings, songs and 
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 42 MB unzipped
+**Size:** 42 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -453,7 +453,7 @@ Scientists who won a Nobel Prize, the Fields Medal, the Turing Award or another 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 18 MB unzipped
+**Size:** 18 MB
 
 **Source:** [the Nobel Prize's open data and the prizes' official winners' lists, Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -467,7 +467,7 @@ Speeches with a documented effect on what followed, from Roosevelt to Johnson: t
 
 **License:** [CC BY-SA 4.0 for the summaries; the speech texts are U.S. government works in the public domain](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 537 KB unzipped
+**Size:** 537 KB
 
 **Source:** [Presidential libraries, the National Archives, the State Department's Office of the Historian, the Miller Center and the Internet Archive](https://data.millercenter.org/)
 
@@ -481,7 +481,7 @@ Athletes who won a most valuable player award or another top sports prize, from 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 3.4 MB unzipped
+**Size:** 3.4 MB
 
 **Source:** [Wikipedia's lists of prize winners and Wikidata, first gathered by ChatGPT for Jamal Mazrui](https://www.wikidata.org/)
 
@@ -497,13 +497,13 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **License:** Public domain (a U.S. government work of the National Library Service)
 
-**Size:** 152 MB unzipped
+**Size:** 152 MB
 
 **Source:** Talking Book Topics, National Library Service for the Blind and Print Disabled
 
 **Version:** 2026.12.20.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.10/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.21.1/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
@@ -511,11 +511,11 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 17 MB unzipped
+**Size:** 17 MB
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.20.10
+**Version:** 2026.12.21.1
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.20.1/Tupac.zip) {#db-tupac}
 
@@ -525,7 +525,7 @@ Tupac Shakur's whole music career, with Thug Life: releases, tracks, recordings,
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 6.0 MB unzipped
+**Size:** 6.0 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -539,7 +539,7 @@ Van Morrison's whole music career, from Them on: releases, tracks, recordings, s
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Size:** 12 MB unzipped
+**Size:** 12 MB
 
 **Source:** [MusicBrainz](https://musicbrainz.org)
 
@@ -555,7 +555,7 @@ WCAG 2.2, the official web accessibility guidelines, with the W3C documents that
 
 **License:** [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/)
 
-**Size:** 6.7 MB unzipped
+**Size:** 6.7 MB
 
 **Source:** [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag)
 
@@ -575,7 +575,7 @@ Your own book catalog of what you have read, are reading and mean to read.
 
 **License:** MIT License (DbDo)
 
-**Size:** 131 KB unzipped
+**Size:** 131 KB
 
 **Source:** DbDo, by Jamal Mazrui
 
@@ -589,7 +589,7 @@ Your own address book of people and groups; JobTrail already keeps the contacts 
 
 **License:** MIT License (DbDo)
 
-**Size:** 123 KB unzipped
+**Size:** 123 KB
 
 **Source:** DbDo, by Jamal Mazrui
 
@@ -605,7 +605,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **License:** MIT License (DbDo)
 
-**Size:** 352 KB unzipped
+**Size:** 352 KB
 
 **Source:** DbDo, by Jamal Mazrui
 
@@ -621,7 +621,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **License:** MIT License (DbDo)
 
-**Size:** 344 KB unzipped
+**Size:** 344 KB
 
 **Source:** DbDo, by Jamal Mazrui
 
@@ -637,7 +637,7 @@ About 18,700 English-language internet radio stations to find by name, place or 
 
 **License:** Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 
-**Size:** 41 MB unzipped
+**Size:** 41 MB
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
@@ -651,7 +651,7 @@ Recipes of the Swahili coast of Mombasa, Kenya, and of Yorkshire, England, with 
 
 **License:** [CC BY-SA 4.0 for the recipes from the Wikibooks Cookbook; public domain for those from the 1905 cookery book; DbDo's MIT License for the rest](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 352 KB unzipped
+**Size:** 352 KB
 
 **Source:** [The Wikibooks Cookbook, and The "Ideal" Cookery Book (1905) through Project Gutenberg](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents)
 
@@ -669,7 +669,7 @@ The sample music store database that many SQL tutorials use, for practicing quer
 
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
-**Size:** 262 KB unzipped
+**Size:** 262 KB
 
 **Source:** The Chinook sample database
 
@@ -683,7 +683,7 @@ The sample trading company database that many SQL tutorials use, for practicing 
 
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
-**Size:** 233 KB unzipped
+**Size:** 233 KB
 
 **Source:** Microsoft's Northwind sample database
 
@@ -827,7 +827,7 @@ What to carry away, the words DbDo uses, and the help built in.
 
 ## Appendix B: Databases by Size {#appendix-b-databases-by-size}
 
-Largest first, by size unzipped.
+Largest first.
 
 - [TalkingBookTopics](#db-talkingbooktopics) (152 MB)
 - [MLB](#db-mlb) (150 MB)
@@ -860,7 +860,7 @@ Largest first, by size unzipped.
 - [Eagles](#db-eagles) (3.4 MB)
 - [ArtAwards](#db-artawards) (3.0 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.7 MB)
-- [BestBooks2026](#db-bestbooks2026) (1.4 MB)
+- [BestBooks2026](#db-bestbooks2026) (1.5 MB)
 - [BlindSkills](#db-blindskills) (745 KB)
 - [BlindCreations](#db-blindcreations) (664 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
