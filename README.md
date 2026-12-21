@@ -14,7 +14,7 @@ The public databases [DbDo](https://github.com/JamalMazrui/DbDo) can install, ea
   18,660 records in 1 table, searched by full text; 6 views, 4 saved searches and scripts, and statistics and graphics examples.
 - **TalkingBookTopics** -- Some sixty thousand talking books the National Library Service announced since 1997, searched by full text. (43.1 MB download; version 2026.12.21.1; license: Public domain (a U.S. government work of the National Library Service); source: Talking Book Topics, National Library Service for the Blind and Print Disabled)
   95,979 records in 5 tables, searched by full text; 5 views, 9 saved searches and scripts, and statistics and graphics examples.
-- **WCAG** -- WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text. (1.6 MB download; version 2026.12.21.1; license: [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/); source: [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag))
+- **WCAG** -- WCAG 2.2, the official web accessibility guidelines, with the W3C documents that explain them, searched by full text. (1.6 MB download; version 2026.12.21.2; license: [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/); source: [W3C, Web Content Accessibility Guidelines (WCAG) 2.2 and its supporting documents, from the W3C's wcag repository](https://github.com/w3c/wcag))
   681 records in 6 tables, searched by full text; 11 views, 4 saved searches and scripts, and statistics and graphics examples.
 
 ## Recommended (11)
