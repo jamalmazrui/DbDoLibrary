@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-20. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-21. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -108,12 +108,12 @@ title=BestBooks2026
 kind=knowledge base
 offer=extra
 summary=The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
-version=2026.12.20.3
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.20.3/BestBooks2026.zip
-size=325122
-sha256=b546083688a7d9662ea1ef19c6248b3c82be822e73c74f1a1d9207c2345735dd
-dbSize=1421312
-dbSha256=1556b758f0970ab1cc66193372da778f7c7df4bab4b1ee7545fd163117541cff
+version=2026.12.21.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.21.1/BestBooks2026.zip
+size=365310
+sha256=70c5657da20f6092d6de768ed810b7700dfbfa112be003476e8640a55f03f130
+dbSize=1490944
+dbSha256=fac33e6c70a37de7e0170d057a4d241cf21c8b13df4e872fc2bccf45c1c5712b
 license=CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian; Chicago Sun-Times and WBEZ
@@ -641,12 +641,12 @@ title=TechTraining
 kind=knowledge base
 offer=recommended
 summary=About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
-version=2026.12.20.10
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.20.10/TechTraining.zip
-size=7052785
-sha256=fe633f4757f8a27eac929c2ae8f9cf3d63808498556bbc4e159107596458ddb3
-dbSize=16711680
-dbSha256=f49891b99a575dce310de239a84e873d9f213e7119518ba3c0c910d7bfd887b6
+version=2026.12.21.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.21.1/TechTraining.zip
+size=7255140
+sha256=92873bfe0ca09cb3336e6d39f6eb771ca6af459e6e379ae686b2337c0b1c373a
+dbSize=17215488
+dbSha256=5256283b0a56390b11415156907ea2e0322e9e640fc4ce365d08330d3202aa05
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Tech Training directory
