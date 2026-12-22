@@ -151,7 +151,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 **Version:** 2026.12.21.1
 
-### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.21.2/BestBooks2026.zip) {#db-bestbooks2026}
+### [BestBooks2026](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BestBooks2026-2026.12.21.3/BestBooks2026.zip) {#db-bestbooks2026}
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
@@ -161,9 +161,9 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Size:** 1.6 MB
 
-**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian; Chicago Sun-Times and WBEZ](https://JamalMazrui.github.io/BestBooks2026/)
+**Source:** [Publishers Weekly; TIME; The Atlantic; The New Yorker; ABC Arts (Australia); The Independent; Amazon; The New York Times; The Guardian; Chicago Sun-Times and WBEZ; Slate; NPR](https://JamalMazrui.github.io/BestBooks2026/)
 
-**Version:** 2026.12.21.2
+**Version:** 2026.12.21.3
 
 ### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.21.2/BlindCreations.zip) {#db-blindcreations}
 
