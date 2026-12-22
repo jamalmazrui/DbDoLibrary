@@ -155,7 +155,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 615 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 625 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -165,7 +165,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Version:** 2026.12.21.2
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.21.1/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.21.2/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
@@ -173,11 +173,11 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 664 KB
+**Size:** 668 KB
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.21.1
+**Version:** 2026.12.21.2
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.21.3/BlindSkills.zip) {#db-blindskills}
 
@@ -193,7 +193,7 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Version:** 2026.12.21.3
 
-### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.21.2/BlindVibeCoding.zip) {#db-blindvibecoding}
+### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.21.3/BlindVibeCoding.zip) {#db-blindvibecoding}
 
 A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
 
@@ -205,7 +205,7 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 **Source:** [Jamal Mazrui's Blind Vibe Coding collection](https://github.com/JamalMazrui/DbDo)
 
-**Version:** 2026.12.21.2
+**Version:** 2026.12.21.3
 
 ### [BookAwards](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BookAwards-2026.12.21.1/BookAwards.zip) {#db-bookawards}
 
@@ -862,7 +862,7 @@ Largest first.
 - [BlindVibeCoding](#db-blindvibecoding) (1.7 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.6 MB)
 - [BlindSkills](#db-blindskills) (950 KB)
-- [BlindCreations](#db-blindcreations) (664 KB)
+- [BlindCreations](#db-blindcreations) (668 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (356 KB)
 - [RecipeTrail](#db-recipetrail) (352 KB)
