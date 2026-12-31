@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-21. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-30. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -140,7 +140,7 @@ source=Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presente
 title=BlindSkills
 kind=knowledge base
 offer=recommended
-summary=84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
+summary=Over 100 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
 version=2026.12.21.6
 url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.21.6/BlindSkills.zip
 size=622142
@@ -526,12 +526,12 @@ kind=trail
 offer=recommended
 ship=yes
 summary=About 18,700 English-language internet radio stations to find by name, place or genre and play.
-version=2026.12.21.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.21.1/RadioTrail.zip
-size=14803829
-sha256=225bdd94bcb388fbb388ce44c0e0e838440ddd9bbc0f97ba136565677ae9b4e7
-dbSize=41152512
-dbSha256=6edc193d358907e8689bb67c20b33d0050d844542f668860b2691e408e6b40c0
+version=2026.12.30.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.30.1/RadioTrail.zip
+size=14834124
+sha256=652ed89b6ad1eca9dd0acfde5974be5f74cef7e81a856e0054217a28b904dbe8
+dbSize=41205760
+dbSha256=31b93b1285c2a77b0e530dcc0ef00c6f3f6bc50a58514d8d92b53a9fd7819cf1
 license=Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 source=Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata
 sourceUrl=https://www.radio-browser.info/
