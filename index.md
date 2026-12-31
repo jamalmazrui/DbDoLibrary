@@ -45,7 +45,7 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they come to 902 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), is 152 MB.
+- Together they come to 903 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), is 152 MB.
 - 36 databases are searched by whole words with full-text search.
 - Together they carry 266 views, 68 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
@@ -165,7 +165,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 **Version:** 2026.12.21.3
 
-### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.21.2/BlindCreations.zip) {#db-blindcreations}
+### [BlindCreations](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.31.1/BlindCreations.zip) {#db-blindcreations}
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
@@ -173,11 +173,11 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 668 KB
+**Size:** 700 KB
 
 **Source:** Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
 
-**Version:** 2026.12.21.2
+**Version:** 2026.12.31.1
 
 ### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.21.6/BlindSkills.zip) {#db-blindskills}
 
@@ -627,7 +627,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.21.1
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.30.1/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.31.1/RadioTrail.zip) {#db-radiotrail}
 
 About 18,700 English-language internet radio stations to find by name, place or genre and play.
 
@@ -641,7 +641,7 @@ About 18,700 English-language internet radio stations to find by name, place or 
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.30.1
+**Version:** 2026.12.31.1
 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.21.1/RecipeTrail.zip) {#db-recipetrail}
 
@@ -862,7 +862,7 @@ Largest first.
 - [BlindVibeCoding](#db-blindvibecoding) (1.7 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.6 MB)
 - [BlindSkills](#db-blindskills) (1.5 MB)
-- [BlindCreations](#db-blindcreations) (668 KB)
+- [BlindCreations](#db-blindcreations) (700 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (356 KB)
 - [RecipeTrail](#db-recipetrail) (352 KB)
