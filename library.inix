@@ -1,5 +1,5 @@
 ; The DbDo library's registry: the public databases DbDo can install, update and reinstall.
-; Written by publishLibrary 2026-12-30. Each url is a GitHub release asset checked after it was published.
+; Written by publishLibrary 2026-12-31. Each url is a GitHub release asset checked after it was published.
 format=1
 app=DbDo
 
@@ -126,12 +126,12 @@ title=BlindCreations
 kind=knowledge base
 offer=recommended
 summary=About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
-version=2026.12.21.2
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.21.2/BlindCreations.zip
-size=163951
-sha256=abee8f947d33704d0fb8c36dd082ec3d94ba87359536239e02ec6f33afa3f381
-dbSize=667648
-dbSha256=0e24e54a5a595e6f9b8d9c819a4897ae9d61c4ba12d779fa0e13b20b6c35754a
+version=2026.12.31.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindCreations-2026.12.31.1/BlindCreations.zip
+size=171040
+sha256=9e3bc6da67d2b5d770805de8f4d3786b43a11ab4d8e55b353d029e5bb77eeb8a
+dbSize=700416
+dbSha256=2f3475d1427626e87bebe8c49fbd5bd310573e269abd0f3f36a4b7fe72ee0dbd
 license=CC BY-SA 4.0
 licenseUrl=https://creativecommons.org/licenses/by-sa/4.0/
 source=Jamal Mazrui's Blind Apps, Blind Books, Blind Creators and Blind Presenters directories
@@ -526,12 +526,12 @@ kind=trail
 offer=recommended
 ship=yes
 summary=About 18,700 English-language internet radio stations to find by name, place or genre and play.
-version=2026.12.30.1
-url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.30.1/RadioTrail.zip
-size=14834124
-sha256=652ed89b6ad1eca9dd0acfde5974be5f74cef7e81a856e0054217a28b904dbe8
-dbSize=41205760
-dbSha256=31b93b1285c2a77b0e530dcc0ef00c6f3f6bc50a58514d8d92b53a9fd7819cf1
+version=2026.12.31.1
+url=https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.31.1/RadioTrail.zip
+size=14847564
+sha256=14acbac632826746bca820af87b4fd9348cbe0e4e038a8735dce4ed3f04f4069
+dbSize=41226240
+dbSha256=1b4791a76df297415170c954987221fd01815c7ecabf65e7c519e2dc6ad68136
 license=Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 source=Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata
 sourceUrl=https://www.radio-browser.info/
