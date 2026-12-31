@@ -45,9 +45,9 @@ The databases belong to their sources, under the licenses each names. This direc
 
 - 43 databases in 3 groups: 35 knowledgebases, 6 trails, 2 samples.
 - 6 databases come with DbDo; the other 37 are downloaded from inside it or from this page.
-- Together they come to 901 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), is 152 MB.
-- 8 databases are searched by whole words with full-text search.
-- Together they carry 262 views, 0 reports and 217 saved searches and scripts, each one a key or a menu away in DbDo.
+- Together they come to 902 MB; the largest, [TalkingBookTopics](#db-talkingbooktopics), is 152 MB.
+- 36 databases are searched by whole words with full-text search.
+- Together they carry 266 views, 68 reports and 220 saved searches and scripts, each one a key or a menu away in DbDo.
 - 10 spoken tutorials run 45 minutes in all.
 
 ## Getting DbDo {#getting-the-app}
@@ -71,7 +71,7 @@ Collections to search and read, most of them searched by whole words with full-t
 
 The resolutions of the American Council of the Blind's conventions, its official policy year by year, searched by full text.
 
-**Holds:** 946 records in 4 tables, searched by full text; 7 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 946 records in 4 tables, searched by full text; 7 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [Public policy statements of the American Council of the Blind, shared as the public documents they are meant to be](https://www.acb.org/resolutions)
 
@@ -85,7 +85,7 @@ The resolutions of the American Council of the Blind's conventions, its official
 
 Over 300 free guides, checklists and standards on accessible technology, searched by full text.
 
-**Holds:** 359 records in 2 tables, searched by full text; 3 views, 3 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 359 records in 2 tables, searched by full text; 3 views, 1 report, 3 saved searches and scripts, and statistics and graphics examples.
 
 **License:** Public guidance from government agencies and nonprofits, shared for their educational purposes
 
@@ -99,7 +99,7 @@ Over 300 free guides, checklists and standards on accessible technology, searche
 
 Writings by and about Ali Mazrui, political scientist: essays, family newsletters, poems and tributes, searched by full text.
 
-**Holds:** 162 records in 2 tables, searched by full text; 3 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 162 records in 2 tables, searched by full text; 3 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
 
@@ -113,7 +113,7 @@ Writings by and about Ali Mazrui, political scientist: essays, family newsletter
 
 Every state, county, city, town and ZIP code area of the United States and Puerto Rico, with population, area, and the places nearest each, how far and which way.
 
-**Holds:** 69,415 records in 4 tables, searched by full text; 13 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 69,415 records in 4 tables, searched by full text; 13 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [Public domain: works of the U.S. government, from the Census Bureau](https://www.usa.gov/government-copyright)
 
@@ -127,7 +127,7 @@ Every state, county, city, town and ZIP code area of the United States and Puert
 
 Artists who won a top prize in painting, sculpture, craft, photography, illustration, cartooning or architecture, each win linked to its prize.
 
-**Holds:** 1,711 records in 3 tables, searched by full text; 6 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,711 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -141,7 +141,7 @@ Artists who won a top prize in painting, sculpture, craft, photography, illustra
 
 The Beatles' songs, releases in 44 markets, recordings and credits, people, and a dated history, all linked.
 
-**Holds:** 14,579 records in 8 tables, searched by full text; 10 views, 8 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 14,579 records in 8 tables, searched by full text; 10 views, 3 reports, 8 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [Facts and links only; no source's writing is copied. Wikipedia facts under CC BY-SA 4.0; MusicBrainz data CC0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -155,7 +155,7 @@ The Beatles' songs, releases in 44 markets, recordings and credits, people, and 
 
 The books qualifying year-end lists named the best of 2026, from several independent publications, ranked by an open method and each linked to the lists that chose it, with a status to keep your own reading list.
 
-**Holds:** 625 records in 3 tables, searched by full text; 14 views, 7 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 625 records in 3 tables, searched by full text; 14 views, 2 reports, 7 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0: original guide text and arrangement; source selections are factual data. Attributed Wikipedia text follows its source license.](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -169,7 +169,7 @@ The books qualifying year-end lists named the best of 2026, from several indepen
 
 About 200 apps, 100 books, 150 creators and 80 presentations, made by or for blind people.
 
-**Holds:** 589 records in 4 tables; 7 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 589 records in 4 tables; 7 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -179,25 +179,25 @@ About 200 apps, 100 books, 150 creators and 80 presentations, made by or for bli
 
 **Version:** 2026.12.21.2
 
-### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.21.3/BlindSkills.zip) {#db-blindskills}
+### [BlindSkills](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindSkills-2026.12.21.6/BlindSkills.zip) {#db-blindskills}
 
-84 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
+Over 100 free videos and podcast episodes that teach blindness skills, from cane travel to cooking.
 
-**Holds:** 83 records in 1 table, searched by full text; 4 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 103 records in 1 table, searched by full text; 4 views, 2 reports, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Size:** 950 KB
+**Size:** 1.5 MB
 
 **Source:** Jamal Mazrui's Blind Skills directory
 
-**Version:** 2026.12.21.3
+**Version:** 2026.12.21.6
 
 ### [BlindVibeCoding](https://github.com/JamalMazrui/DbDoLibrary/releases/download/BlindVibeCoding-2026.12.21.3/BlindVibeCoding.zip) {#db-blindvibecoding}
 
 A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 project files, 29 guidelines, 64 resources and 9 workflows.
 
-**Holds:** 346 records in 6 tables, searched by full text; 7 views, 6 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 346 records in 6 tables, searched by full text; 7 views, 3 reports, 6 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -211,7 +211,7 @@ A toolbox for building apps with AI by ear: 44 prompts, 188 agent skills, 12 pro
 
 English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery, the National Book Award or another top book prize, each win linked to its prize.
 
-**Holds:** 3,857 records in 4 tables, searched by full text; 8 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 3,857 records in 4 tables, searched by full text; 8 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -225,7 +225,7 @@ English-language books that won the Booker, the Pulitzer, the Hugo, the Newbery,
 
 About 10,000 English movies with audio description and the services that carry them.
 
-**Holds:** 27,539 records in 2 tables; 5 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 27,539 records in 2 tables; 5 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** Public listing by the American Council of the Blind's Audio Description Project, a charitable nonprofit's educational resource
 
@@ -239,7 +239,7 @@ About 10,000 English movies with audio description and the services that carry t
 
 Over 450 publications on the employment of people with disabilities, searched by full text.
 
-**Holds:** 557 records in 2 tables, searched by full text; 3 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 557 records in 2 tables, searched by full text; 3 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** Public documents from government agencies and nonprofits, shared for their educational purposes
 
@@ -253,7 +253,7 @@ Over 450 publications on the employment of people with disabilities, searched by
 
 The Doors' whole music career: releases, tracks, recordings, songs and their writers, the members and everyone credited, and concerts.
 
-**Holds:** 4,520 records in 6 tables, searched by full text; 6 views, 9 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 4,520 records in 6 tables, searched by full text; 6 views, 2 reports, 9 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -267,7 +267,7 @@ The Doors' whole music career: releases, tracks, recordings, songs and their wri
 
 The Eagles' whole music career: releases, tracks, recordings, songs and their writers, the members and everyone credited, and concerts.
 
-**Holds:** 1,679 records in 6 tables, searched by full text; 6 views, 10 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,679 records in 6 tables, searched by full text; 6 views, 2 reports, 10 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -281,7 +281,7 @@ The Eagles' whole music career: releases, tracks, recordings, songs and their wr
 
 English-language films that won Best Picture at the Oscars, the BAFTAs or the Golden Globes, or another top film prize, each win linked to its prize.
 
-**Holds:** 2,518 records in 4 tables, searched by full text; 8 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 2,518 records in 4 tables, searched by full text; 8 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -295,7 +295,7 @@ English-language films that won Best Picture at the Oscars, the BAFTAs or the Go
 
 Journalists and newsrooms that won a Pulitzer Prize or another top prize for English-language journalism, each win with its outlet and citation.
 
-**Holds:** 5,178 records in 3 tables, searched by full text; 5 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 5,178 records in 3 tables, searched by full text; 5 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -309,7 +309,7 @@ Journalists and newsrooms that won a Pulitzer Prize or another top prize for Eng
 
 Led Zeppelin's whole music career: releases, tracks, recordings, songs and their writers, everyone credited, every concert, recording sessions, official videos and books.
 
-**Holds:** 2,512 records in 8 tables, searched by full text; 9 views, 9 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 2,512 records in 8 tables, searched by full text; 9 views, 2 reports, 9 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -323,7 +323,7 @@ Led Zeppelin's whole music career: releases, tracks, recordings, songs and their
 
 Free, secular practice in planning, learning, careers, money, stress and more: 14 practice paths, 48 free sources and 12 open readings in full.
 
-**Holds:** 96 records in 3 tables, searched by full text; 4 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 96 records in 3 tables, searched by full text; 4 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -337,7 +337,7 @@ Free, secular practice in planning, learning, careers, money, stress and more: 1
 
 Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: releases, tracks, recordings, songs and credits.
 
-**Holds:** 8,891 records in 8 tables, searched by full text; 5 views, 10 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 8,891 records in 8 tables, searched by full text; 5 views, 2 reports, 10 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0 for the MusicBrainz data; facts from Wikipedia under CC BY-SA 4.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -351,7 +351,7 @@ Michael Jackson's whole music career, the Jackson 5 and the Jacksons included: r
 
 Major League Baseball from 1871 on, with the Negro Leagues: every player, team season, batting, pitching and fielding line, manager, award, Hall of Fame ballot, postseason series and ballpark.
 
-**Holds:** 453,468 records in 12 tables, searched by full text; 12 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 453,468 records in 12 tables, searched by full text; 12 views, 1 report, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [Creative Commons Attribution-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/)
 
@@ -365,7 +365,7 @@ Major League Baseball from 1871 on, with the Negro Leagues: every player, team s
 
 English-language songs, recordings and albums that won a Grammy or another top music prize, each win linked to its prize.
 
-**Holds:** 2,419 records in 4 tables, searched by full text; 8 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 2,419 records in 4 tables, searched by full text; 8 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -379,7 +379,7 @@ English-language songs, recordings and albums that won a Grammy or another top m
 
 The resolutions of the National Federation of the Blind's conventions, its official policy year by year, searched by full text.
 
-**Holds:** 1,274 records in 4 tables, searched by full text; 7 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,274 records in 4 tables, searched by full text; 7 views, 2 reports, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [Public policy statements of the National Federation of the Blind, shared as the public documents they are meant to be](https://nfb.org/resolutions)
 
@@ -393,7 +393,7 @@ The resolutions of the National Federation of the Blind's conventions, its offic
 
 About 140 current public documents on open, digital and accountable government: laws and circulars in force, lasting GAO and NIST guides, plain language and usability materials, and recent broadband work, searched by full text.
 
-**Holds:** 159 records in 2 tables, searched by full text; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 159 records in 2 tables, searched by full text; 3 views, 1 report, 1 saved search or script, and statistics and graphics examples.
 
 **License:** Public domain US government works, openly licensed works, and nonprofit public material, each under its own terms
 
@@ -407,7 +407,7 @@ About 140 current public documents on open, digital and accountable government: 
 
 Large collections from around the world, cataloged in English, of books, recordings, encyclopedias, textbooks, lessons, research, historic places, public records, data, maps, pictures and films that anyone may download, reuse and share, each with what reuse asks.
 
-**Holds:** 109 records in 1 table; 3 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 109 records in 1 table; 3 views, 1 report, 1 saved search or script, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -421,7 +421,7 @@ Large collections from around the world, cataloged in English, of books, recordi
 
 Queen's whole music career: releases, tracks, recordings, songs and their writers, everyone credited, every concert, recording sessions, official videos and books.
 
-**Holds:** 7,522 records in 8 tables, searched by full text; 9 views, 9 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 7,522 records in 8 tables, searched by full text; 9 views, 2 reports, 9 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -435,7 +435,7 @@ Queen's whole music career: releases, tracks, recordings, songs and their writer
 
 The Rolling Stones' whole music career: releases, tracks, recordings, songs and their writers, the members and everyone credited, and concerts.
 
-**Holds:** 27,036 records in 6 tables, searched by full text; 6 views, 9 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 27,036 records in 6 tables, searched by full text; 6 views, 2 reports, 9 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -449,7 +449,7 @@ The Rolling Stones' whole music career: releases, tracks, recordings, songs and 
 
 Scientists who won a Nobel Prize, the Fields Medal, the Turing Award or another top prize in the natural or social sciences, mathematics, medicine or computing, each win with its citation.
 
-**Holds:** 7,807 records in 3 tables, searched by full text; 6 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 7,807 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -463,7 +463,7 @@ Scientists who won a Nobel Prize, the Fields Medal, the Turing Award or another 
 
 Speeches with a documented effect on what followed, from Roosevelt to Johnson: the recording, the whole text, what each did and the evidence.
 
-**Holds:** 30 records in 2 tables, searched by full text; 3 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 30 records in 2 tables, searched by full text; 3 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0 for the summaries; the speech texts are U.S. government works in the public domain](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -477,7 +477,7 @@ Speeches with a documented effect on what followed, from Roosevelt to Johnson: t
 
 Athletes who won a most valuable player award or another top sports prize, from the NBA and the NFL to the Ballon d'Or, each win linked.
 
-**Holds:** 1,644 records in 3 tables, searched by full text; 6 views, 5 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 1,644 records in 3 tables, searched by full text; 6 views, 1 report, 5 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -493,7 +493,7 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Comes with DbDo:** yes
 
-**Holds:** 95,979 records in 5 tables, searched by full text; 5 views, 9 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 95,979 records in 5 tables, searched by full text; 5 views, 1 report, 9 saved searches and scripts, and statistics and graphics examples.
 
 **License:** Public domain (a U.S. government work of the National Library Service)
 
@@ -503,11 +503,11 @@ Some sixty thousand talking books the National Library Service announced since 1
 
 **Version:** 2026.12.21.1
 
-### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.21.19/TechTraining.zip) {#db-techtraining}
+### [TechTraining](https://github.com/JamalMazrui/DbDoLibrary/releases/download/TechTraining-2026.12.21.20/TechTraining.zip) {#db-techtraining}
 
 About 1,200 free audio and video presentations on technology and accessibility, ready to play, with transcripts, all searchable.
 
-**Holds:** 1,237 records in 1 table, searched by full text.
+**Holds:** 1,241 records in 1 table, searched by full text; 4 views, 1 report, 3 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -515,13 +515,13 @@ About 1,200 free audio and video presentations on technology and accessibility, 
 
 **Source:** Jamal Mazrui's Tech Training directory
 
-**Version:** 2026.12.21.19
+**Version:** 2026.12.21.20
 
 ### [Tupac](https://github.com/JamalMazrui/DbDoLibrary/releases/download/Tupac-2026.12.21.1/Tupac.zip) {#db-tupac}
 
 Tupac Shakur's whole music career, with Thug Life: releases, tracks, recordings, songs and their writers, everyone credited, and concerts.
 
-**Holds:** 3,145 records in 6 tables, searched by full text; 4 views, 8 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 3,145 records in 6 tables, searched by full text; 4 views, 2 reports, 8 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -535,7 +535,7 @@ Tupac Shakur's whole music career, with Thug Life: releases, tracks, recordings,
 
 Van Morrison's whole music career, from Them on: releases, tracks, recordings, songs and their writers, everyone credited, and concerts.
 
-**Holds:** 6,268 records in 6 tables, searched by full text; 5 views, 9 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 6,268 records in 6 tables, searched by full text; 5 views, 2 reports, 9 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
@@ -551,7 +551,7 @@ WCAG 2.2, the official web accessibility guidelines, with the W3C documents that
 
 **Comes with DbDo:** yes
 
-**Holds:** 681 records in 6 tables, searched by full text; 11 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 681 records in 6 tables, searched by full text; 11 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [W3C Document License (2023)](https://www.w3.org/copyright/document-license-2023/)
 
@@ -571,7 +571,7 @@ Your own book catalog of what you have read, are reading and mean to read.
 
 **Comes with DbDo:** yes
 
-**Holds:** 6 records in 1 table, searched by full text; 5 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 6 records in 1 table, searched by full text; 5 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** MIT License (DbDo)
 
@@ -585,7 +585,7 @@ Your own book catalog of what you have read, are reading and mean to read.
 
 Your own address book of people and groups; JobTrail already keeps the contacts of a job search.
 
-**Holds:** 16 records in 2 tables; 4 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 16 records in 2 tables; 4 views, 1 report, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** MIT License (DbDo)
 
@@ -601,7 +601,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Comes with DbDo:** yes
 
-**Holds:** 24 records in 5 tables, searched by full text; 5 views, 10 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 24 records in 5 tables, searched by full text; 5 views, 7 reports, 10 saved searches and scripts, and statistics and graphics examples.
 
 **License:** MIT License (DbDo)
 
@@ -617,7 +617,7 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Comes with DbDo:** yes
 
-**Holds:** 370 records in 2 tables; 6 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 370 records in 2 tables; 6 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** MIT License (DbDo)
 
@@ -627,13 +627,13 @@ Your own job search tracker for applications, contacts and the work search recor
 
 **Version:** 2026.12.21.1
 
-### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.21.1/RadioTrail.zip) {#db-radiotrail}
+### [RadioTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RadioTrail-2026.12.30.1/RadioTrail.zip) {#db-radiotrail}
 
 About 18,700 English-language internet radio stations to find by name, place or genre and play.
 
 **Comes with DbDo:** yes
 
-**Holds:** 18,660 records in 1 table, searched by full text; 6 views, 4 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 18,655 records in 1 table, searched by full text; 6 views, 3 reports, 4 saved searches and scripts, and statistics and graphics examples.
 
 **License:** Public domain (Radio Browser), CC0 (Wikidata), MIT (BlindRadio network list, IPRD); the MIT notices are in credits.md
 
@@ -641,13 +641,13 @@ About 18,700 English-language internet radio stations to find by name, place or 
 
 **Source:** [Radio Browser, SomaFM, iHeartRadio, BlindRadio's network list, IPRD and Wikidata](https://www.radio-browser.info/)
 
-**Version:** 2026.12.21.1
+**Version:** 2026.12.30.1
 
 ### [RecipeTrail](https://github.com/JamalMazrui/DbDoLibrary/releases/download/RecipeTrail-2026.12.21.1/RecipeTrail.zip) {#db-recipetrail}
 
 Recipes of the Swahili coast of Mombasa, Kenya, and of Yorkshire, England, with a shopping list made from the recipes you mark.
 
-**Holds:** 131 records in 2 tables, searched by full text; 5 views, 3 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 131 records in 2 tables, searched by full text; 5 views, 1 report, 3 saved searches and scripts, and statistics and graphics examples.
 
 **License:** [CC BY-SA 4.0 for the recipes from the Wikibooks Cookbook; public domain for those from the 1905 cookery book; DbDo's MIT License for the rest](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -665,7 +665,7 @@ The sample databases many SQL lessons use, for practicing queries.
 
 The sample music store database that many SQL tutorials use, for practicing queries.
 
-**Holds:** 158 records in 9 tables; 5 views, 1 saved search or script, and statistics and graphics examples.
+**Holds:** 158 records in 9 tables; 5 views, 1 report, 1 saved search or script, and statistics and graphics examples.
 
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
@@ -679,7 +679,7 @@ The sample music store database that many SQL tutorials use, for practicing quer
 
 The sample trading company database that many SQL tutorials use, for practicing queries.
 
-**Holds:** 101 records in 8 tables; 5 views, 2 saved searches and scripts, and statistics and graphics examples.
+**Holds:** 101 records in 8 tables; 5 views, 1 report, 2 saved searches and scripts, and statistics and graphics examples.
 
 **License:** A widely shared sample database, included under Jamal Mazrui's standing authorization
 
@@ -861,7 +861,7 @@ Largest first.
 - [ArtAwards](#db-artawards) (3.2 MB)
 - [BlindVibeCoding](#db-blindvibecoding) (1.7 MB)
 - [BestBooks2026](#db-bestbooks2026) (1.6 MB)
-- [BlindSkills](#db-blindskills) (950 KB)
+- [BlindSkills](#db-blindskills) (1.5 MB)
 - [BlindCreations](#db-blindcreations) (668 KB)
 - [SpeechImpact](#db-speechimpact) (537 KB)
 - [JobTrail](#db-jobtrail) (356 KB)
